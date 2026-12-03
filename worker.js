@@ -175,6 +175,10 @@ const TEXTOS = {
     verTodas: 'Ver todas',
     laHistoria: 'La historia',
     descargarCorto: 'Descargar',
+    ahoraTu: 'Ahora tú',
+    preguntaDelDia: 'La pregunta del día',
+    loQueEra: 'Lo que era',
+    esUnEjercicio: 'Es el ejercicio de vocabulario de Carmina.',
     sinPalabras: 'Muy pronto, la primera.',
     laProxima: 'La próxima sale el',
     noLaTienesGratis: '¿No la tienes? Descárgala gratis.',
@@ -321,9 +325,9 @@ async function rpc(env, funcion, cuerpo) {
 
 const ESTILO = `
   :root { color-scheme: light dark;
-    --papel:#FCFBF8; --tinta:#1F1B19; --suave:#6B625D; --carmin:#D32B37; --filete:#E7E1D8; --tarjeta:#F4EFE8; --azul:#2B5FC7; }
+    --papel:#FCFBF8; --tinta:#1F1B19; --suave:#6B625D; --carmin:#D32B37; --filete:#E7E1D8; --tarjeta:#F4EFE8; --azul:#2B5FC7; --bien:#2E7A4C; }
   @media (prefers-color-scheme: dark) {
-    :root { --papel:#16120F; --tinta:#EDE7DF; --suave:#A89E95; --carmin:#E9636E; --filete:#322C26; --tarjeta:#221C17; --azul:#86A9EE; } }
+    :root { --papel:#16120F; --tinta:#EDE7DF; --suave:#A89E95; --carmin:#E9636E; --filete:#322C26; --tarjeta:#221C17; --azul:#86A9EE; --bien:#6CC08F; } }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--papel); color:var(--tinta); padding:32px 22px;
     font:16.5px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
@@ -578,14 +582,17 @@ function botonesDeTienda(t, env, campana, ua) {
 /// tiene las dos. [inicio] es la portada con el origen de quien navega. Vacío
 /// sin tiendas.
 function pildoraDeDescarga(t, env, campana, ua, inicio = '/') {
-  if (/iPhone|iPad|iPod/.test(ua) && env.APP_STORE) {
-    return `<a class="pildora" data-tienda href="${esc(enlaceAppStore(env, campana))}">${t.descargarCorto}</a>`;
-  }
-  if (/Android/.test(ua) && env.GOOGLE_PLAY) {
-    return `<a class="pildora" data-tienda href="${esc(enlaceGooglePlay(env, campana))}">${t.descargarCorto}</a>`;
-  }
-  if (env.APP_STORE || env.GOOGLE_PLAY) return `<a class="pildora" href="${inicio}">${t.descargarCorto}</a>`;
-  return '';
+  const d = destinoDeDescarga(env, campana, ua, inicio);
+  return d ? `<a class="pildora"${d.tienda ? ' data-tienda' : ''} href="${d.href}">${t.descargarCorto}</a>` : '';
+}
+
+/// Adónde lleva «Descargar» a quien mira: su tienda, con la campaña, o la
+/// portada [inicio] en el ordenador. `href` ya va escapado. null sin tiendas.
+function destinoDeDescarga(env, campana, ua, inicio = '/') {
+  if (/iPhone|iPad|iPod/.test(ua) && env.APP_STORE) return { href: esc(enlaceAppStore(env, campana)), tienda: true };
+  if (/Android/.test(ua) && env.GOOGLE_PLAY) return { href: esc(enlaceGooglePlay(env, campana)), tienda: true };
+  if (env.APP_STORE || env.GOOGLE_PLAY) return { href: inicio, tienda: false };
+  return null;
 }
 
 function sinPagina(lang, estado) {
@@ -1090,7 +1097,7 @@ async function lasPalabras(request, env) {
     .filter((p) => p.fecha <= hoy)
     .sort((a, b) => b.fecha.localeCompare(a.fecha) || Number(b.enInstagram) - Number(a.enInstagram));
   const proxima = todas.filter((p) => p.fecha > hoy).sort((a, b) => a.fecha.localeCompare(b.fecha))[0];
-  return { publicadas, proxima: proxima || null, hoy };
+  return { publicadas, proxima: proxima || null, hoy, calendario };
 }
 
 /// El campo [campo] de la palabra en la lengua de la página: el italiano, si
@@ -1157,8 +1164,32 @@ function contarVisita(request, env, ctx, ruta, origen) {
   if (request.method !== 'GET' || !ctx || typeof ctx.waitUntil !== 'function') return;
   if (ROBOT.test(request.headers.get('user-agent') || '') || pedidaPorAdelantado(request)) return;
   ctx.waitUntil(
-    rpc(env, 'contar_visita_web', { p_ruta: ruta, p_origen: origen || null }).catch(() => null),
+    Promise.all([
+      rpc(env, 'contar_visita_web', { p_ruta: ruta, p_origen: origen || null }).catch(() => null),
+      contarLlegada(request, env, ruta, origen, 'visita'),
+    ]),
   );
+}
+
+/// **Con el país y la hora** (David, 1-dic-2026: «Robustece el análisis y
+/// flujo de la web»; `contar_llegada_web`, schema_carmina_web_llegadas.sql):
+/// la misma visita o el mismo toque, en una tabla aparte que guarda también
+/// el país que Cloudflare deduce de la conexión (`request.cf.country`, dos
+/// letras; ni la IP ni nada de quien entra) y la hora de México, que pone
+/// Supabase. El anuncio de México y el de Colombia llevan el mismo enlace:
+/// sólo el país los separa en la web. Va ADEMÁS de la cuenta de siempre, no
+/// en su lugar: si la tabla aún no existe, esta llamada falla sola y la otra
+/// sigue. [que]: 'visita', o la tienda del toque.
+const PAIS = /^[A-Z][A-Z0-9]$/;
+
+function contarLlegada(request, env, ruta, origen, que) {
+  const pais = String(request.cf?.country ?? '');
+  return rpc(env, 'contar_llegada_web', {
+    p_ruta: ruta,
+    p_origen: origen || null,
+    p_pais: PAIS.test(pais) ? pais : null,
+    p_que: que,
+  }).catch(() => null);
 }
 
 /// **Los toques en «Descargar», sin cookies** (David, 24-nov-2026:
@@ -1221,11 +1252,11 @@ async function contarToque(request, env) {
   }
   const ruta = pagina.origin === new URL(request.url).origin ? rutaContada(pagina.pathname) : null;
   if (tienda && ruta) {
-    await rpc(env, 'contar_toque_web', {
-      p_ruta: ruta,
-      p_origen: origenDe(pagina) || null,
-      p_tienda: tienda,
-    }).catch(() => null);
+    const origen = origenDe(pagina) || null;
+    await Promise.all([
+      rpc(env, 'contar_toque_web', { p_ruta: ruta, p_origen: origen, p_tienda: tienda }).catch(() => null),
+      contarLlegada(request, env, ruta, origen, tienda),
+    ]);
   }
   return nada();
 }
@@ -1298,7 +1329,27 @@ const ESTILO_PALABRAS = `
   .cursos .que { font:1.2rem/1.3 Georgia,"Times New Roman",serif; }
   .cursos a { color:var(--papel); font-weight:600; }
   .legales { font-size:.85rem; color:var(--suave); margin-top:26px; text-align:center; }
-  .legales a { color:var(--suave); }`;
+  .legales a { color:var(--suave); }
+  .ahora { --de-lengua:var(--carmin); border:1.5px solid var(--filete); border-radius:18px; padding:16px; margin:0 0 26px; }
+  .ahora.gr { --de-lengua:var(--azul); }
+  .ahora .rotulo { color:var(--de-lengua); }
+  .ahora .rotulo.suave { color:var(--suave); }
+  .ahora .enunciado { font:400 1.6rem/1.2 Georgia,"Times New Roman",serif; margin:0; }
+  .ahora .que { font-family:Georgia,"Times New Roman",serif; color:var(--de-lengua); margin:0 0 10px; }
+  .ahora .cita { margin:0 0 2px; }
+  .ahora .pasaje { font:1.05rem/1.5 Georgia,"Times New Roman",serif; margin:0 0 12px; }
+  .ahora mark { background:color-mix(in srgb, var(--de-lengua) 18%, transparent); color:inherit; border-radius:4px; padding:0 2px; }
+  .ahora .opciones { display:grid; gap:8px; }
+  .ahora .opciones button { display:flex; justify-content:space-between; gap:8px; text-align:left; background:var(--papel); color:var(--tinta);
+    border:1.5px solid var(--filete); border-radius:12px; padding:11px 14px; min-height:46px; }
+  .ahora .opciones button.es { border-color:var(--bien); color:var(--bien); }
+  .ahora .opciones button.es::after { content:"✓"; }
+  .ahora .opciones button.no { border-color:var(--carmin); color:var(--carmin); text-decoration:line-through; }
+  .ahora .era { border-top:1px solid var(--filete); margin-top:14px; padding-top:12px; font-size:.95rem; }
+  .ahora .era p { margin:0 0 6px; }
+  .ahora .era ol { margin:0 0 10px; padding-left:1.2rem; }
+  .ahora .tras a { color:var(--de-lengua); font-weight:600; white-space:nowrap; }
+  .ahora .griega { font-family:"Times New Roman",Times,serif; }`;
 
 // ---------- La ventana del boletín (27-oct-2026)
 //
@@ -1559,6 +1610,88 @@ ${parrafos(h.antes)}
 ${parrafos(h.despues)}</div>`;
 }
 
+/// **La pregunta del día, para contestarla** («Ahora tú», la maqueta 3,
+/// 24-nov-2026): la última que ya salió en Instagram (`preguntas` de
+/// calendario.json), con lo que la herramienta de la app dejó de ella
+/// (`preguntas.json`, de equipo/web_del_dia.py). Nadie llega a la web por una
+/// pregunta —su pie no manda a la bio—: sirve para que quien ya leyó la
+/// palabra haga algo más, y es el ejercicio de vocabulario de la app. Sin
+/// calendario o sin archivo, ninguna; la que no venga entera se salta.
+async function laPregunta(request, env, hoy, calendario) {
+  const archivo = await archivoDePalabras(request, env, 'preguntas.json');
+  const dias = fechasPorSlug(calendario?.preguntas);
+  const enteras = (Array.isArray(archivo?.preguntas) ? archivo.preguntas : []).filter(
+    (q) =>
+      q &&
+      typeof q.slug === 'string' &&
+      Boolean(dias[q.slug]) &&
+      dias[q.slug] <= hoy &&
+      LENGUAS.includes(q.lengua) &&
+      typeof q.enunciado === 'string' &&
+      Boolean(q.enunciado) &&
+      Array.isArray(q.opciones) &&
+      q.opciones.length === 4 &&
+      q.opciones.every((o) => typeof o === 'string' && o) &&
+      Number.isInteger(q.buena) &&
+      q.buena >= 0 &&
+      q.buena < 4,
+  );
+  enteras.sort((a, b) => dias[b.slug].localeCompare(dias[a.slug]));
+  return enteras[0] || null;
+}
+
+/// Al tocar una opción: la buena, marcada; la tocada, si no era, tachada; ya
+/// no se puede cambiar, y sale «Lo que era». Todo en la página: no se manda
+/// nada a nadie.
+const AHORA_JS = `(function () {
+  var caja = document.querySelector('[data-pregunta]');
+  if (!caja) return;
+  var buena = +caja.getAttribute('data-pregunta');
+  var botones = caja.querySelectorAll('.opciones button');
+  function contestar(k) {
+    for (var j = 0; j < botones.length; j++) {
+      if (j === buena) botones[j].className = 'es';
+      else if (j === k) botones[j].className = 'no';
+      botones[j].disabled = true;
+    }
+    caja.querySelector('.era').hidden = false;
+  }
+  for (var i = 0; i < botones.length; i++) {
+    (function (k) { botones[k].addEventListener('click', function () { contestar(k); }); })(i);
+  }
+})();`;
+
+/// Sólo en castellano: las opciones no están en italiano.
+function bloqueDeLaPregunta(q, { t, lang, env, ua, inicio }) {
+  if (!q || lang === 'it') return '';
+  const griega = q.lengua === 'griego';
+  const letra = griega ? ' griega' : '';
+  const texto = (x) => (typeof x === 'string' ? x : '');
+  // «¿qué significa en Jenofonte?», con su mayúscula.
+  const pregunta = texto(q.pregunta).replace(/^(¿?)(.)/, (_, abre, primera) => abre + primera.toUpperCase());
+  const verso = texto(q.verso);
+  const forma = texto(q.forma);
+  const donde = forma ? verso.indexOf(forma) : -1;
+  const pasaje =
+    donde < 0 ? esc(verso) : `${esc(verso.slice(0, donde))}<mark>${esc(forma)}</mark>${esc(verso.slice(donde + forma.length))}`;
+  const acepciones = (Array.isArray(q.acepciones) ? q.acepciones : []).filter((a) => typeof a === 'string' && a);
+  const d = destinoDeDescarga(env, `pregunta_${q.slug.replace(/-/g, '_')}`, ua, inicio);
+  const descarga = d ? ` <a${d.tienda ? ' data-tienda' : ''} href="${d.href}">${t.descargarCorto} ›</a>` : '';
+  return `<section class="ahora${griega ? ' gr' : ''}" data-pregunta="${q.buena}">
+<p class="rotulo">${t.ahoraTu} · ${t.preguntaDelDia} · ${griega ? t.griego : t.latin}</p>
+<p class="enunciado${letra}">${esc(q.enunciado)}</p>
+${pregunta ? `<p class="que">${esc(pregunta)}</p>` : ''}
+${texto(q.cita) ? `<p class="cita">${esc(q.cita)}</p>` : ''}
+${verso ? `<p class="pasaje${letra}">${pasaje}</p>` : ''}
+<div class="opciones">${q.opciones.map((o) => `<button type="button">${esc(o)}</button>`).join('')}</div>
+<div class="era" aria-live="polite" hidden><p class="rotulo suave">${t.loQueEra}</p>
+${texto(q.lo_que_era) ? `<p${griega ? ' class="griega"' : ''}>${esc(q.lo_que_era)}</p>` : ''}
+${acepciones.length ? `<ol>${acepciones.map((a) => `<li>${esc(a)}</li>`).join('')}</ol>` : ''}
+<p class="tras">${t.esUnEjercicio}${descarga}</p></div>
+</section>
+<script>${AHORA_JS}</script>`;
+}
+
 function bloqueDeLaApp(t, env, campana, ua) {
   return `<div class="app"><div class="icono" aria-hidden="true">C</div><div>
 <p>${t.palabrasApp}</p>
@@ -1593,7 +1726,8 @@ async function portadaDePalabras(request, env, ctx) {
   const pedida = url.searchParams.get('lengua');
   const filtro = LENGUAS.includes(pedida) ? pedida : '';
   const ua = request.headers.get('user-agent') || '';
-  const { publicadas, proxima, hoy } = await lasPalabras(request, env);
+  const { publicadas, proxima, hoy, calendario } = await lasPalabras(request, env);
+  const ahora = bloqueDeLaPregunta(await laPregunta(request, env, hoy, calendario), { t, lang, env, ua, inicio: conElOrigen(origen)('/') });
   const lista = filtro ? publicadas.filter((p) => p.lengua === filtro) : publicadas;
   contarVisita(request, env, ctx, '/palabras', origen);
 
@@ -1655,6 +1789,7 @@ async function portadaDePalabras(request, env, ctx) {
 ${filaDeFechas(lista, { t, lang, hoy, conOrigen })}
 ${grande}
 ${bloqueDeLaApp(t, env, campana, ua)}
+${ahora}
 ${resto.length || filtro ? `<div class="fila" id="todas"><p class="rotulo suave">${t.anteriores}</p>${filtroHtml}</div>` : ''}
 ${anteriores}
 ${proximaHtml}
@@ -1683,7 +1818,7 @@ async function paginaDePalabra(slug, request, env, ctx) {
   const lang = lengua(request);
   const t = TEXTOS[lang];
   const url = new URL(request.url);
-  const { publicadas, hoy } = await lasPalabras(request, env);
+  const { publicadas, hoy, calendario } = await lasPalabras(request, env);
   const p = publicadas.find((x) => x.slug === slug);
   if (!p) return sinPagina(lang, 404);
   const historias = await archivoDePalabras(request, env, 'historias.json');
@@ -1701,7 +1836,11 @@ async function paginaDePalabra(slug, request, env, ctx) {
   const enlace = `${url.origin}/p/${slug}`;
   const imagen = `${url.origin}/palabras/${slug}.png`;
   const palabra = dePalabra(p, 'palabra', lang) || dePalabra(p, 'lema', lang);
-  const titulo = `${palabra} — ${t.palabraDelDia} · Carmina`;
+  // **La palabra nuestra, en el título** (24-nov-2026): quien busca «de dónde
+  // viene gimnasio» escribe gimnasio, no γυμνάσιον. La trae la tabla del
+  // filólogo (columna `castellano`), por historias.json. Sólo en castellano.
+  const nuestra = lang !== 'it' && typeof historia?.castellano === 'string' ? historia.castellano.trim() : '';
+  const titulo = `${palabra}${nuestra ? ` · ${nuestra}` : ''} — ${t.palabraDelDia} · Carmina`;
   const definida = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'DefinedTerm',
@@ -1747,6 +1886,7 @@ ${filaDeFechas(publicadas, { t, lang, hoy, conOrigen, actual: slug })}
 <p class="linea"><strong${siGriega(p)}>${esc(dePalabra(p, 'lema', lang))}</strong>: ${esc(dePalabra(p, 'significado', lang))}. <span class="cita">${esc(dePalabra(p, 'cita', lang))}.</span></p>
 <div class="abrir-palabra">${botonAbrir(t, env, campana, `p/${slug}`, ua)}<p class="nota">${t.noLaTienesGratis}</p></div>
 ${conHistoria ? cuento.replace('<div class="historia">', '<div class="historia" data-leido>') : cuento}
+${bloqueDeLaPregunta(await laPregunta(request, env, hoy, calendario), { t, lang, env, ua, inicio: conOrigen('/') })}
 <div class="suscribirse"><span>${t.proximaEnTuCorreo}</span><a href="#boletin" data-boletin>${t.suscribirme} ›</a></div>
 ${mas}
 ${bloqueDeCursos(t)}

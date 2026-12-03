@@ -1,0 +1,1100 @@
+{
+ "nota": "Lo escribe equipo/web_del_dia.py con las tablas del filólogo. No se edita a mano.",
+ "preguntas": [
+  {
+   "slug": "histemi",
+   "lengua": "griego",
+   "autor": "Homero",
+   "enunciado": "ἵστημι, ἱστᾶσι",
+   "pregunta": "¿qué significa en Homero?",
+   "opciones": [
+    "incitar, animar, espolear",
+    "llegar a, alcanzar",
+    "estar en movimiento",
+    "poner en pie, levantar, colocar"
+   ],
+   "buena": 3,
+   "cita": "Homero · Odisea XVII, 552",
+   "verso": "ἀγχοῦ δʼ ἱστάμενος ἔπεα πτερόεντα προσηύδα",
+   "forma": "ἱστάμενος",
+   "lo_que_era": "ἱστάμενος: nominativo singular masculino · participio de presente medio-pasivo de ἵστημι, ἱστᾶσι.",
+   "acepciones": [
+    "poner en pie, levantar, colocar",
+    "detener, parar"
+   ]
+  },
+  {
+   "slug": "reliquus",
+   "lengua": "latin",
+   "autor": "César",
+   "enunciado": "rĕlĭquŭs, rĕlĭquă, rĕlĭquŭm",
+   "pregunta": "¿qué significa en César?",
+   "opciones": [
+    "necesario, inevitable",
+    "restante, que queda",
+    "ninguno, ningún",
+    "su, suyo, propio"
+   ],
+   "buena": 1,
+   "cita": "César · La guerra de las Galias IV, 32:5",
+   "verso": "… metendo occupatos subito adorti paucis interfectis reliquos incertis ordinibus perturbaverant simul equitatu atque …",
+   "forma": "reliquos",
+   "lo_que_era": "reliquos: acusativo plural masculino de rĕlĭquŭs, rĕlĭquă, rĕlĭquŭm.",
+   "acepciones": [
+    "restante, que queda",
+    "que aún falta"
+   ]
+  },
+  {
+   "slug": "orthos",
+   "lengua": "griego",
+   "autor": "Platón",
+   "enunciado": "ὀρθός, ή, όν",
+   "pregunta": "¿qué significa en Platón?",
+   "opciones": [
+    "peor, inferior",
+    "recto, derecho",
+    "capaz, poderoso",
+    "hábil, diestro"
+   ],
+   "buena": 1,
+   "cita": "Platón · Menón 97c",
+   "verso": "οὐδὲν ἄρα ἧττον ὠφέλιμόν ἐστιν ὀρθὴ δόξα ἐπιστήμης",
+   "forma": "ὀρθὴ",
+   "lo_que_era": "ὀρθὴ: nominativo singular femenino o vocativo singular femenino de ὀρθός, ή, όν.",
+   "acepciones": [
+    "recto, derecho",
+    "erguido, en pie"
+   ]
+  },
+  {
+   "slug": "corpus",
+   "lengua": "latin",
+   "autor": "Lucrecio",
+   "enunciado": "corpus, ŏrĭs",
+   "pregunta": "¿qué significa en Lucrecio?",
+   "opciones": [
+    "color, colorido",
+    "vapor, exhalación",
+    "cálculo, cuenta",
+    "cuerpo, sustancia"
+   ],
+   "buena": 3,
+   "cita": "Lucrecio · De rerum natura VI, 958",
+   "verso": "quandoquidem nihil est nisi raro corpore nexum",
+   "forma": "corpore",
+   "lo_que_era": "corpore: ablativo singular neutro de corpus, ŏrĭs.",
+   "acepciones": [
+    "cuerpo, sustancia",
+    "carne"
+   ]
+  },
+  {
+   "slug": "dystenos",
+   "lengua": "griego",
+   "autor": "Sófocles",
+   "enunciado": "δύστηνος, ον",
+   "pregunta": "¿qué significa en Sófocles?",
+   "opciones": [
+    "odiado, odioso",
+    "desdichado, infeliz, miserable",
+    "útil, provechoso, de buena calidad",
+    "famoso, ilustre, célebre"
+   ],
+   "buena": 1,
+   "cita": "Sófocles · Áyax 1191",
+   "verso": "δύστανον ὄνειδος Ἑλλάνων",
+   "forma": "δύστανον",
+   "lo_que_era": "δύστανον: acusativo singular masculino y femenino o nominativo singular neutro o vocativo singular neutro o acusativo singular neutro de δύστηνος, ον.",
+   "acepciones": [
+    "desdichado, infeliz, miserable",
+    "funesto"
+   ]
+  },
+  {
+   "slug": "infensus",
+   "lengua": "latin",
+   "autor": "Tácito",
+   "enunciado": "infensŭs, infensă, infensŭm",
+   "pregunta": "¿qué significa en Tácito?",
+   "opciones": [
+    "externo, exterior",
+    "ancho, extenso",
+    "oculto, escondido",
+    "hostil, enemigo"
+   ],
+   "buena": 3,
+   "cita": "Tácito · Anales XV, 56",
+   "verso": "… sive ut Neronis gratiam pararet qui infensus Senecae omnis ad eum opprimendum artes …",
+   "forma": "infensus",
+   "lo_que_era": "infensus: nominativo singular masculino de infensŭs, infensă, infensŭm.",
+   "acepciones": [
+    "hostil, enemigo",
+    "encolerizado, airado"
+   ]
+  },
+  {
+   "slug": "xylinos",
+   "lengua": "griego",
+   "autor": "Heródoto",
+   "enunciado": "ξῠ́λῐνος, η, ον",
+   "pregunta": "¿qué significa en Heródoto?",
+   "opciones": [
+    "del año pasado, viejo",
+    "de madera, hecho de leño",
+    "de frente, cara a cara",
+    "quieto, tranquilo, sosegado"
+   ],
+   "buena": 1,
+   "cita": "Heródoto · Historias IX, 66:3",
+   "verso": "… ταχίστην ἐτρόχαζε φεύγων οὔτε ἐς τὸ ξύλινον οὔτε ἐς τὸ Θηβαίων τεῖχος ἀλλʼ …",
+   "forma": "ξύλινον",
+   "lo_que_era": "ξύλινον: acusativo singular masculino o nominativo singular neutro o vocativo singular neutro o acusativo singular neutro de ξῠ́λῐνος, η, ον.",
+   "acepciones": [
+    "de madera, hecho de leño"
+   ]
+  },
+  {
+   "slug": "intellego",
+   "lengua": "latin",
+   "autor": "Cicerón",
+   "enunciado": "intellĕgō, intellexī, intellectum",
+   "pregunta": "¿qué significa en Cicerón?",
+   "opciones": [
+    "no querer, negarse a",
+    "responder, contestar",
+    "ser, existir, haber",
+    "entender, comprender"
+   ],
+   "buena": 3,
+   "cita": "Cicerón · Cartas a los familiares XIII, 67:2",
+   "verso": "… et me non sine causa laborare intellegeres et tu ipse eum dignum hospitio …",
+   "forma": "intellegeres",
+   "lo_que_era": "intellegeres: 2.ª persona del singular del imperfecto de subjuntivo de intellĕgō, intellexī, intellectum.",
+   "acepciones": [
+    "entender, comprender",
+    "darse cuenta de, advertir"
+   ]
+  },
+  {
+   "slug": "meter",
+   "lengua": "griego",
+   "autor": "Eurípides",
+   "enunciado": "μήτηρ, μητέρος",
+   "pregunta": "¿qué significa en Eurípides?",
+   "opciones": [
+    "mujer",
+    "madre",
+    "tiempo",
+    "altar"
+   ],
+   "buena": 1,
+   "cita": "Eurípides · Medea 1271",
+   "verso": "οἴμοι τί δράσω ποῖ φύγω μητρὸς χέρας",
+   "forma": "μητρὸς",
+   "lo_que_era": "μητρὸς: genitivo singular femenino de μήτηρ, μητέρος.",
+   "acepciones": [
+    "madre",
+    "(de animales) hembra que ha parido"
+   ]
+  },
+  {
+   "slug": "ager",
+   "lengua": "latin",
+   "autor": "Livio",
+   "enunciado": "ăger, grī",
+   "pregunta": "¿qué significa en Livio?",
+   "opciones": [
+    "deliberación, consulta",
+    "rey, monarca, soberano",
+    "campo, tierra de labor",
+    "esperanza, expectativa"
+   ],
+   "buena": 2,
+   "cita": "Livio · Desde la fundación de la ciudad XLIV, 10:7",
+   "verso": "… urbs abest adversus Pydnam posita fertilis agro",
+   "forma": "agro",
+   "lo_que_era": "agro: dativo singular masculino o ablativo singular masculino de ăger, grī.",
+   "acepciones": [
+    "campo, tierra de labor",
+    "heredad, finca"
+   ]
+  },
+  {
+   "slug": "naus",
+   "lengua": "griego",
+   "autor": "Tucídides",
+   "enunciado": "ναῦς, νεώς, ἡ",
+   "pregunta": "¿qué significa en Tucídides?",
+   "opciones": [
+    "el verano",
+    "cosa, asunto",
+    "paso estrecho",
+    "nave, barco"
+   ],
+   "buena": 3,
+   "cita": "Tucídides · Historia de la guerra del Peloponeso VIII, 87:1",
+   "verso": "… διαβολάς παρεσκευάζετο πορεύεσθαι ἐπὶ τὰς Φοινίσσας ναῦς ἐς Ἄσπενδον καὶ τὸν Λίχαν ξυμπορεύεσθαι …",
+   "forma": "ναῦς",
+   "lo_que_era": "ναῦς: nominativo singular femenino o acusativo plural femenino de ναῦς, νεώς, ἡ.",
+   "acepciones": [
+    "nave, barco"
+   ]
+  },
+  {
+   "slug": "avarus",
+   "lengua": "latin",
+   "autor": "Horacio",
+   "enunciado": "ăvārŭs, ăvāră, ăvārŭm",
+   "pregunta": "¿qué significa en Horacio?",
+   "opciones": [
+    "sin arte, inhábil",
+    "torcido, deforme",
+    "conocido, notorio",
+    "ávido, codicioso"
+   ],
+   "buena": 3,
+   "cita": "Horacio · Epístolas II, 1, 119",
+   "verso": "virtutes habeat sic collige vatis avarus",
+   "forma": "avarus",
+   "lo_que_era": "avarus: nominativo singular masculino de ăvārŭs, ăvāră, ăvārŭm.",
+   "acepciones": [
+    "ávido, codicioso",
+    "avaro, mezquino"
+   ]
+  },
+  {
+   "slug": "kakodaimon",
+   "lengua": "griego",
+   "autor": "Aristófanes",
+   "enunciado": "κακοδαίμων, ον",
+   "pregunta": "¿qué significa en Aristófanes?",
+   "opciones": [
+    "derecho, de la mano derecha",
+    "claro, evidente, manifiesto",
+    "más fuerte, superior, más poderoso",
+    "de mal hado, desventurado, desdichado"
+   ],
+   "buena": 3,
+   "cita": "Aristófanes · Los caballeros 1195",
+   "verso": "ὁρᾷς τάδʼ ὦ κακόδαιμον",
+   "forma": "κακόδαιμον",
+   "lo_que_era": "κακόδαιμον: nominativo singular neutro o vocativo singular masculino y femenino o vocativo singular neutro o acusativo singular neutro de κακοδαίμων, ον.",
+   "acepciones": [
+    "de mal hado, desventurado, desdichado",
+    "(como sustantivo) genio maligno"
+   ]
+  },
+  {
+   "slug": "tango",
+   "lengua": "latin",
+   "autor": "Ovidio",
+   "enunciado": "tangō, tĕtĭgī, tactum",
+   "pregunta": "¿qué significa en Ovidio?",
+   "opciones": [
+    "tomar, coger",
+    "dar, entregar",
+    "tocar, palpar",
+    "oír, escuchar"
+   ],
+   "buena": 2,
+   "cita": "Ovidio · Metamorfosis XV, 568",
+   "verso": "quae vidit tetigit nec iam sua lumina damnans",
+   "forma": "tetigit",
+   "lo_que_era": "tetigit: 3.ª persona del singular del perfecto de indicativo de tangō, tĕtĭgī, tactum.",
+   "acepciones": [
+    "tocar, palpar",
+    "llegar a, alcanzar (un lugar)"
+   ]
+  },
+  {
+   "slug": "dike",
+   "lengua": "griego",
+   "autor": "Esquilo",
+   "enunciado": "δίκη, ης, ἡ",
+   "pregunta": "¿qué significa en Esquilo?",
+   "opciones": [
+    "madre",
+    "hijo, hija",
+    "justicia",
+    "diosa"
+   ],
+   "buena": 2,
+   "cita": "Esquilo · Prometeo encadenado 9",
+   "verso": "ἁμαρτίας σφε δεῖ θεοῖς δοῦναι δίκην",
+   "forma": "δίκην",
+   "lo_que_era": "δίκην: acusativo singular femenino de δίκη, ης, ἡ.",
+   "acepciones": [
+    "justicia",
+    "derecho"
+   ]
+  },
+  {
+   "slug": "curro",
+   "lengua": "latin",
+   "autor": "Catulo",
+   "enunciado": "currō, cŭcurrī, cursum",
+   "pregunta": "¿qué significa en Catulo?",
+   "opciones": [
+    "ir, marchar",
+    "ser hecho",
+    "correr",
+    "buscar"
+   ],
+   "buena": 2,
+   "cita": "Catulo · Poemas LXIV, 376",
+   "verso": "currite ducentes subtegmina currite fusi",
+   "forma": "currite",
+   "lo_que_era": "currite: 2.ª persona del plural del imperativo de presente de currō, cŭcurrī, cursum.",
+   "acepciones": [
+    "correr",
+    "apresurarse"
+   ]
+  },
+  {
+   "slug": "strateuma",
+   "lengua": "griego",
+   "autor": "Jenofonte",
+   "enunciado": "στράτευμα, ατος, τό",
+   "pregunta": "¿qué significa en Jenofonte?",
+   "opciones": [
+    "paz, tiempo de paz",
+    "canto, relato cantado",
+    "expedición, campaña",
+    "gozo, deleite, placer"
+   ],
+   "buena": 2,
+   "cita": "Jenofonte · Anábasis I, 9:17",
+   "verso": "… τε πολλὰ δικαίως αὐτῷ διεχειρίζετο καὶ στρατεύματι ἀληθινῷ ἐχρήσατο καὶ γὰρ στρατηγοὶ καὶ …",
+   "forma": "στρατεύματι",
+   "lo_que_era": "στρατεύματι: dativo singular neutro de στράτευμα, ατος, τό.",
+   "acepciones": [
+    "expedición, campaña",
+    "ejército, tropa"
+   ]
+  },
+  {
+   "slug": "lupus",
+   "lengua": "latin",
+   "autor": "Fedro",
+   "enunciado": "lŭpus, ī",
+   "pregunta": "¿qué significa en Fedro?",
+   "opciones": [
+    "día",
+    "lobo",
+    "mujer",
+    "ratón"
+   ],
+   "buena": 1,
+   "cita": "Fedro · Fábulas I, 1, 1",
+   "verso": "Ad rivum eundem lupus et agnus venerant",
+   "forma": "lupus",
+   "lo_que_era": "lupus: nominativo singular masculino de lŭpus, ī.",
+   "acepciones": [
+    "lobo",
+    "el pez lobo"
+   ]
+  },
+  {
+   "slug": "hetairos",
+   "lengua": "griego",
+   "autor": "Homero",
+   "enunciado": "ἑταῖρος, ου, ὁ",
+   "pregunta": "¿qué significa en Homero?",
+   "opciones": [
+    "anciano, viejo",
+    "hijo",
+    "compañero, camarada",
+    "mujer"
+   ],
+   "buena": 2,
+   "cita": "Homero · Odisea IX, 92",
+   "verso": "οὐδʼ ἄρα Λωτοφάγοι μήδονθʼ ἑτάροισιν ὄλεθρον",
+   "forma": "ἑτάροισιν",
+   "lo_que_era": "ἑτάροισιν: dativo plural de ἑταῖρος, ου, ὁ.",
+   "acepciones": [
+    "compañero, camarada",
+    "amigo"
+   ]
+  },
+  {
+   "slug": "aura",
+   "lengua": "latin",
+   "autor": "Virgilio",
+   "enunciado": "aura, ae",
+   "pregunta": "¿qué significa en Virgilio?",
+   "opciones": [
+    "roca, peñasco",
+    "brisa, soplo de aire",
+    "campo labrado, sembrado, tierra de labor",
+    "filo, punta"
+   ],
+   "buena": 1,
+   "cita": "Virgilio · Eneida IX, 312",
+   "verso": "multa patri mandata dabat portanda sed aurae",
+   "forma": "aurae",
+   "lo_que_era": "aurae: genitivo singular femenino o dativo singular femenino o nominativo plural femenino o vocativo plural femenino de aura, ae.",
+   "acepciones": [
+    "brisa, soplo de aire",
+    "aire, viento"
+   ]
+  },
+  {
+   "slug": "time",
+   "lengua": "griego",
+   "autor": "Plutarco",
+   "enunciado": "τῑμή, ῆς, ἡ",
+   "pregunta": "¿qué significa en Plutarco?",
+   "opciones": [
+    "honor, estima, consideración",
+    "suerte, fortuna",
+    "voluntad, designio, propósito",
+    "casa, vivienda, edificio"
+   ],
+   "buena": 0,
+   "cita": "Plutarco · Vidas paralelas, Teseo 32:3",
+   "verso": "… Ἀφίδναις κρύψιν αὐτῆς ὅθεν ἐκείνῳ τε τιμαὶ ζῶντι παρὰ τῶν Τυνδαριδῶν ἐγένοντο καὶ …",
+   "forma": "τιμαὶ",
+   "lo_que_era": "τιμαὶ: nominativo plural femenino o vocativo plural femenino de τῑμή, ῆς, ἡ.",
+   "acepciones": [
+    "honor, estima, consideración",
+    "cargo, dignidad"
+   ]
+  },
+  {
+   "slug": "lectica",
+   "lengua": "latin",
+   "autor": "Suetonio",
+   "enunciado": "lectīca, ae",
+   "pregunta": "¿qué significa en Suetonio?",
+   "opciones": [
+    "dormitorio, alcoba",
+    "inscripción, rótulo",
+    "juego, diversión",
+    "litera"
+   ],
+   "buena": 3,
+   "cita": "Suetonio · Vidas de los doce Césares, El divino Augusto 29:3",
+   "verso": "… cum expeditione Cantabrica per nocturnum iter lecticam eius fulgur praestrinxisset seruumque praelucentem exanimasset",
+   "forma": "lecticam",
+   "lo_que_era": "lecticam: acusativo singular femenino de lectīca, ae.",
+   "acepciones": [
+    "litera",
+    "camilla"
+   ]
+  },
+  {
+   "slug": "arete",
+   "lengua": "griego",
+   "autor": "Aristóteles",
+   "enunciado": "ἀρετή, ῆς, ἡ",
+   "pregunta": "¿qué significa en Aristóteles?",
+   "opciones": [
+    "necesidad, fuerza",
+    "uso, costumbre",
+    "modo, manera",
+    "excelencia, virtud"
+   ],
+   "buena": 3,
+   "cita": "Aristóteles · Retórica III, 16, 5",
+   "verso": "παραδιηγεῖσθαι δὲ ὅσα εἰς τὴν σὴν ἀρετὴν φέρει οἷον ἐγὼ δʼ ἐνουθέτουν ἀεὶ …",
+   "forma": "ἀρετὴν",
+   "lo_que_era": "ἀρετὴν: acusativo singular femenino de ἀρετή, ῆς, ἡ.",
+   "acepciones": [
+    "excelencia, virtud",
+    "valor, hombría"
+   ]
+  },
+  {
+   "slug": "tener",
+   "lengua": "latin",
+   "autor": "Tibulo",
+   "enunciado": "tĕner, tĕnĕră, tĕnĕrŭm",
+   "pregunta": "¿qué significa en Tibulo?",
+   "opciones": [
+    "tierno, blando, delicado",
+    "blanco brillante, níveo",
+    "casto, puro",
+    "triste, afligido, sombrío"
+   ],
+   "buena": 0,
+   "cita": "Tibulo · Elegías de Tibulo I, 632",
+   "verso": "Parce precor tenero non illi sontica causa est",
+   "forma": "tenero",
+   "lo_que_era": "tenero: dativo singular masculino o ablativo singular masculino o dativo singular neutro o ablativo singular neutro de tĕner, tĕnĕră, tĕnĕrŭm.",
+   "acepciones": [
+    "tierno, blando, delicado",
+    "joven, de corta edad"
+   ]
+  },
+  {
+   "slug": "ochlos",
+   "lengua": "griego",
+   "autor": "Nuevo Testamento",
+   "enunciado": "ὄχλος, ου, ὁ",
+   "pregunta": "¿qué significa en el Nuevo Testamento?",
+   "opciones": [
+    "hermano",
+    "muchedumbre, gentío, turba",
+    "confianza, fe",
+    "corazón"
+   ],
+   "buena": 1,
+   "cita": "Nuevo Testamento · Evangelio de Marcos 5:24",
+   "verso": "… ἀπῆλθεν μετʼ αὐτοῦ Καὶ ἠκολούθει αὐτῷ ὄχλος πολύς καὶ συνέθλιβον αὐτόν",
+   "forma": "ὄχλος",
+   "lo_que_era": "ὄχλος: nominativo singular masculino de ὄχλος, ου, ὁ.",
+   "acepciones": [
+    "muchedumbre, gentío, turba",
+    "(despectivo) el vulgo"
+   ]
+  },
+  {
+   "slug": "arbitror",
+   "lengua": "latin",
+   "autor": "Cicerón",
+   "enunciado": "arbĭtror, arbĭtrātus sum",
+   "pregunta": "¿qué significa en Cicerón?",
+   "opciones": [
+    "hablar, decir",
+    "tener fuerza, ser fuerte",
+    "opinar, creer",
+    "usar, servirse de"
+   ],
+   "buena": 2,
+   "cita": "Cicerón · En defensa de Publio Sestio 25",
+   "verso": "… a summo imperio petendum esse auxilium arbitrabantur cum illi soli essent praeter furiosum …",
+   "forma": "arbitrabantur",
+   "lo_que_era": "arbitrabantur: 3.ª persona del plural del imperfecto de indicativo (deponente) de arbĭtror, arbĭtrātus sum.",
+   "acepciones": [
+    "opinar, creer",
+    "juzgar, considerar"
+   ]
+  },
+  {
+   "slug": "alektryon",
+   "lengua": "griego",
+   "autor": "Luciano",
+   "enunciado": "ἀλεκτρυών, όνος, ὁ, ἡ",
+   "pregunta": "¿qué significa en Luciano?",
+   "opciones": [
+    "caballo, yegua",
+    "gallo",
+    "águila",
+    "perro, perra"
+   ],
+   "buena": 1,
+   "cita": "Luciano · El sueño o el gallo 22",
+   "verso": "Ἀλεκτρυών ἐν εἰρήνῃ τε αὖ σὺ μὲν …",
+   "forma": "Ἀλεκτρυών",
+   "lo_que_era": "Ἀλεκτρυών: nominativo singular masculino y femenino de ἀλεκτρυών, όνος, ὁ, ἡ.",
+   "acepciones": [
+    "gallo",
+    "(en femenino) gallina"
+   ]
+  },
+  {
+   "slug": "lepus",
+   "lengua": "latin",
+   "autor": "Marcial",
+   "enunciado": "lĕpus, ŏrĭs",
+   "pregunta": "¿qué significa en Marcial?",
+   "opciones": [
+    "liebre",
+    "jabalí, verraco",
+    "león",
+    "presa, botín"
+   ],
+   "buena": 0,
+   "cita": "Marcial · Epigramas I, 48, 2",
+   "verso": "per quos praeda fugax itque reditque lepus",
+   "forma": "lepus",
+   "lo_que_era": "lepus: nominativo singular masculino o vocativo singular masculino de lĕpus, ŏrĭs.",
+   "acepciones": [
+    "liebre",
+    "(Lepus) la constelación de la Liebre"
+   ]
+  },
+  {
+   "slug": "athanatos",
+   "lengua": "griego",
+   "autor": "Hesíodo",
+   "enunciado": "ἀθάνατος, ον",
+   "pregunta": "¿qué significa en Hesíodo?",
+   "opciones": [
+    "de oro, dorado, áureo",
+    "fuerte, robusto, poderoso",
+    "ancho, amplio, extenso",
+    "inmortal, imperecedero"
+   ],
+   "buena": 3,
+   "cita": "Hesíodo · Teogonía 681",
+   "verso": "ῥιπῇ ὕπʼ ἀθανάτων ἔνοσις δʼ ἵκανε βαρεῖα",
+   "forma": "ἀθανάτων",
+   "lo_que_era": "ἀθανάτων: genitivo plural masculino y femenino o genitivo plural neutro de ἀθάνατος, ον.",
+   "acepciones": [
+    "inmortal, imperecedero",
+    "(οἱ ἀθάνατοι) los dioses"
+   ]
+  },
+  {
+   "slug": "ignavia",
+   "lengua": "latin",
+   "autor": "Salustio",
+   "enunciado": "ignāvĭa, ae",
+   "pregunta": "¿qué significa en Salustio?",
+   "opciones": [
+    "soberbia, altanería, orgullo",
+    "engaño, ardid, artimaña",
+    "inacción, pereza",
+    "confianza, fe"
+   ],
+   "buena": 2,
+   "cita": "Salustio · La guerra de Yugurta 31",
+   "verso": "… vostri defensores ut vobis animus ab ignavia atque socordia corruptus sit qui ne …",
+   "forma": "ignavia",
+   "lo_que_era": "ignavia: nominativo singular femenino o vocativo singular femenino o ablativo singular femenino de ignāvĭa, ae.",
+   "acepciones": [
+    "inacción, pereza",
+    "cobardía"
+   ]
+  },
+  {
+   "slug": "dikastes",
+   "lengua": "griego",
+   "autor": "Demóstenes",
+   "enunciado": "δῐκαστής, οῦ",
+   "pregunta": "¿qué significa en Demóstenes?",
+   "opciones": [
+    "juez, el que juzga",
+    "heraldo, mensajero público",
+    "general, jefe del ejército",
+    "esclavo, siervo"
+   ],
+   "buena": 0,
+   "cita": "Demóstenes · Sobre la corona 249",
+   "verso": "… τῶν ὀμωμοκότων καὶ γνόντων τὰ εὔορκα δικαστῶν",
+   "forma": "δικαστῶν",
+   "lo_que_era": "δικαστῶν: genitivo plural masculino de δῐκαστής, οῦ.",
+   "acepciones": [
+    "juez, el que juzga",
+    "(en Atenas) miembro del jurado"
+   ]
+  },
+  {
+   "slug": "vultus",
+   "lengua": "latin",
+   "autor": "Ovidio",
+   "enunciado": "vultus, ūs",
+   "pregunta": "¿qué significa en Ovidio?",
+   "opciones": [
+    "sangre",
+    "ayuda, socorro, auxilio",
+    "luz",
+    "rostro, semblante"
+   ],
+   "buena": 3,
+   "cita": "Ovidio · Arte de amar III, 606",
+   "verso": "Inque tuo vultu signa timentis habe",
+   "forma": "vultu",
+   "lo_que_era": "vultu: ablativo singular masculino de vultus, ūs.",
+   "acepciones": [
+    "rostro, semblante",
+    "expresión de la cara"
+   ]
+  },
+  {
+   "slug": "olbos",
+   "lengua": "griego",
+   "autor": "Píndaro",
+   "enunciado": "ὄλβος, ου, ὁ",
+   "pregunta": "¿qué significa en Píndaro?",
+   "opciones": [
+    "fatiga, esfuerzo",
+    "corona, guirnalda",
+    "dicha, prosperidad",
+    "fama, renombre, gloria"
+   ],
+   "buena": 2,
+   "cita": "Píndaro · Nemeas X, 13",
+   "verso": "θρέψε δʼ αἰχμὰν Ἀμφιτρύωνος ὁ δʼ ὄλβῳ φέρτατος",
+   "forma": "ὄλβῳ",
+   "lo_que_era": "ὄλβῳ: dativo singular masculino de ὄλβος, ου, ὁ.",
+   "acepciones": [
+    "dicha, prosperidad",
+    "riqueza"
+   ]
+  },
+  {
+   "slug": "nuncupo",
+   "lengua": "latin",
+   "autor": "Isidoro de Sevilla",
+   "enunciado": "nuncŭpō, nuncŭpāvī, nuncŭpātum",
+   "pregunta": "¿qué significa en Isidoro de Sevilla?",
+   "opciones": [
+    "nacer",
+    "llamar por su nombre, nombrar",
+    "hallar, encontrar",
+    "soler, acostumbrar"
+   ],
+   "buena": 1,
+   "cita": "Isidoro de Sevilla · Etimologías IX, 3:30",
+   "verso": "… qui mille praesunt quos nos millenarios nuncupamus et est Graecum nomen",
+   "forma": "nuncupamus",
+   "lo_que_era": "nuncupamus: 1.ª persona del plural del presente de indicativo de nuncŭpō, nuncŭpāvī, nuncŭpātum.",
+   "acepciones": [
+    "llamar por su nombre, nombrar",
+    "proclamar, declarar públicamente"
+   ]
+  },
+  {
+   "slug": "thysiasterion",
+   "lengua": "griego",
+   "autor": "Septuaginta",
+   "enunciado": "θῠσιαστήριον, ου, τό",
+   "pregunta": "¿qué significa en la Septuaginta?",
+   "opciones": [
+    "testimonio, prueba",
+    "reunión, agrupamiento",
+    "tribu, linaje",
+    "altar del sacrificio"
+   ],
+   "buena": 3,
+   "cita": "Septuaginta · Pentateuco, Génesis 33:20",
+   "verso": "καὶ ἔστησεν ἐκεῖ θυσιαστήριον καὶ ἐπεκαλέσατο τὸν θεὸν Ἰσραήλ",
+   "forma": "θυσιαστήριον",
+   "lo_que_era": "θυσιαστήριον: nominativo singular neutro o vocativo singular neutro o acusativo singular neutro de θῠσιαστήριον, ου, τό.",
+   "acepciones": [
+    "altar del sacrificio"
+   ]
+  },
+  {
+   "slug": "ocellus",
+   "lengua": "latin",
+   "autor": "Propercio",
+   "enunciado": "ŏcellus, ī",
+   "pregunta": "¿qué significa en Propercio?",
+   "opciones": [
+    "lágrima",
+    "umbral, dintel",
+    "ojito",
+    "señora, dueña de la casa"
+   ],
+   "buena": 2,
+   "cita": "Propercio · Elegías de Propercio I, 155",
+   "verso": "non tibi iam somnos non illa relinquet ocellos",
+   "forma": "ocellos",
+   "lo_que_era": "ocellos: acusativo plural masculino de ŏcellus, ī.",
+   "acepciones": [
+    "ojito",
+    "niña de mis ojos, expresión de cariño"
+   ]
+  },
+  {
+   "slug": "presbeutes",
+   "lengua": "griego",
+   "autor": "Polibio",
+   "enunciado": "πρεσβευτής, οῦ, ὁ",
+   "pregunta": "¿qué significa en Polibio?",
+   "opciones": [
+    "general, jefe del ejército",
+    "embajador, legado",
+    "jinete",
+    "campamento"
+   ],
+   "buena": 1,
+   "cita": "Polibio · Historias XVI, 25:4",
+   "verso": "… ἡμέραν ἐχρημάτισε τοῖς ἐκ τῆς Ῥώμης πρεσβευταῖς θεωρῶν δʼ αὐτοὺς καὶ τῆς προγεγενημένης …",
+   "forma": "πρεσβευταῖς",
+   "lo_que_era": "πρεσβευταῖς: dativo plural masculino de πρεσβευτής, οῦ, ὁ.",
+   "acepciones": [
+    "embajador, legado",
+    "(en plural) la embajada"
+   ]
+  },
+  {
+   "slug": "agmen",
+   "lengua": "latin",
+   "autor": "Livio",
+   "enunciado": "agmĕn, ĭnĭs",
+   "pregunta": "¿qué significa en Livio?",
+   "opciones": [
+    "columna en marcha",
+    "batalla, combate, pelea",
+    "presa, botín",
+    "protección, defensa"
+   ],
+   "buena": 0,
+   "cita": "Livio · Desde la fundación de la ciudad III, 8:8",
+   "verso": "… adpropinquare urbi non ausi cum circumacto agmine redirent quanto longius ab urbe hostium …",
+   "forma": "agmine",
+   "lo_que_era": "agmine: ablativo singular neutro de agmĕn, ĭnĭs.",
+   "acepciones": [
+    "columna en marcha",
+    "marcha, avance"
+   ]
+  },
+  {
+   "slug": "philema",
+   "lengua": "griego",
+   "autor": "Longo",
+   "enunciado": "φίλημα, ατος, τό",
+   "pregunta": "¿qué significa en Longo?",
+   "opciones": [
+    "ave, pájaro",
+    "boda, casamiento",
+    "beso",
+    "alimento, sustento, comida"
+   ],
+   "buena": 2,
+   "cita": "Longo · Dafnis y Cloe II, 10:2",
+   "verso": "… τὰς ἀγέλας κατήλαυνον ἐπειγόμενοι πρὸς τὰ φιλήματα καὶ ἰδόντες ἀλλήλους ἅμα μειδιάματι προσέδραμον",
+   "forma": "φιλήματα",
+   "lo_que_era": "φιλήματα: nominativo plural neutro o vocativo plural neutro o acusativo plural neutro de φίλημα, ατος, τό.",
+   "acepciones": [
+    "beso"
+   ]
+  },
+  {
+   "slug": "beatitudo",
+   "lengua": "latin",
+   "autor": "Boecio",
+   "enunciado": "bĕātĭtūdō, ĭnĭs",
+   "pregunta": "¿qué significa en Boecio?",
+   "opciones": [
+    "fortuna, suerte, azar",
+    "bienaventuranza, felicidad",
+    "necesidad, inevitabilidad",
+    "mérito, dignidad"
+   ],
+   "buena": 1,
+   "cita": "Boecio · La consolación de la filosofía III, pr. 10, 35",
+   "verso": "deum summi perfectique boni esse plenissimum Sed perfectum bonum ueram esse beatitudinem constituimus ueram igitur beatitudinem in summo deo sitam esse necesse est Accipio inquam nec est quod contradici ullo modo queat Sed",
+   "forma": "beatitudinem",
+   "lo_que_era": "beatitudinem: acusativo singular femenino de bĕātĭtūdō, ĭnĭs.",
+   "acepciones": [
+    "bienaventuranza, felicidad",
+    "dicha"
+   ]
+  },
+  {
+   "slug": "progonos",
+   "lengua": "griego",
+   "autor": "Isócrates",
+   "enunciado": "πρόγονος, ου, ὁ",
+   "pregunta": "¿qué significa en Isócrates?",
+   "opciones": [
+    "antepasado, ascendiente",
+    "ciudadano, miembro de la ciudad",
+    "vida, modo de vida",
+    "mente, entendimiento"
+   ],
+   "buena": 0,
+   "cita": "Isócrates · Discursos y cartas, Filipo 137",
+   "verso": "… τοῦτόν σε παρακαλεῖν ἀλλὰ καὶ τοὺς προγόνους καὶ τὴν τῶν βαρβάρων ἀνανδρίαν καὶ …",
+   "forma": "προγόνους",
+   "lo_que_era": "προγόνους: acusativo plural masculino de πρόγονος, ου, ὁ.",
+   "acepciones": [
+    "antepasado, ascendiente",
+    "(en plural) los mayores"
+   ]
+  },
+  {
+   "slug": "fenestra",
+   "lengua": "latin",
+   "autor": "Juvenal",
+   "enunciado": "fĕnestra, ae",
+   "pregunta": "¿qué significa en Juvenal?",
+   "opciones": [
+    "arca, cofre",
+    "oro",
+    "dedo",
+    "ventana, hueco de luz"
+   ],
+   "buena": 3,
+   "cita": "Juvenal · Sátiras III, 275",
+   "verso": "nocte patent vigiles te praetereunte fenestrae",
+   "forma": "fenestrae",
+   "lo_que_era": "fenestrae: genitivo singular femenino o dativo singular femenino o nominativo plural femenino o vocativo plural femenino de fĕnestra, ae.",
+   "acepciones": [
+    "ventana, hueco de luz",
+    "abertura, tronera"
+   ]
+  },
+  {
+   "slug": "boukolos",
+   "lengua": "griego",
+   "autor": "Teócrito",
+   "enunciado": "βουκόλος, ου, ὁ",
+   "pregunta": "¿qué significa en Teócrito?",
+   "opciones": [
+    "boyero, vaquero, pastor",
+    "cantor, aedo",
+    "novia, recién casada",
+    "muchacha, doncella"
+   ],
+   "buena": 0,
+   "cita": "Teócrito · Idilios IV, 37",
+   "verso": "μακρὸν ἀνάυσαν χὡ βουκόλος ἐξεγέλασσεν",
+   "forma": "βουκόλος",
+   "lo_que_era": "βουκόλος: nominativo singular masculino de βουκόλος, ου, ὁ.",
+   "acepciones": [
+    "boyero, vaquero, pastor"
+   ]
+  },
+  {
+   "slug": "classis",
+   "lengua": "latin",
+   "autor": "Cornelio Nepote",
+   "enunciado": "classis, ĭs",
+   "pregunta": "¿qué significa en Cornelio Nepote?",
+   "opciones": [
+    "batalla, combate, pelea",
+    "peligro, riesgo",
+    "ciudad",
+    "flota, escuadra"
+   ],
+   "buena": 3,
+   "cita": "Cornelio Nepote · Vidas, Lisandro 4",
+   "verso": "… satrapis regii nam cum Lysander praefectus classis in bello multa crudeliter avareque fecisset …",
+   "forma": "classis",
+   "lo_que_era": "classis: genitivo singular femenino o nominativo singular femenino o vocativo singular femenino de classis, ĭs.",
+   "acepciones": [
+    "flota, escuadra",
+    "clase censitaria"
+   ]
+  },
+  {
+   "slug": "keleuthos",
+   "lengua": "griego",
+   "autor": "Apolonio de Rodas",
+   "enunciado": "κέλευθος, ου, ἡ",
+   "pregunta": "¿qué significa en Apolonio de Rodas?",
+   "opciones": [
+    "promontorio, cabo",
+    "viento",
+    "camino, ruta, senda",
+    "ola, oleaje"
+   ],
+   "buena": 2,
+   "cita": "Apolonio de Rodas · Argonáuticas IV, 502",
+   "verso": "ἤ τʼ εἴη μετέπειτα κατερχομένοισι κέλευθος",
+   "forma": "κέλευθος",
+   "lo_que_era": "κέλευθος: nominativo singular femenino de κέλευθος, ου, ἡ.",
+   "acepciones": [
+    "camino, ruta, senda",
+    "viaje"
+   ]
+  },
+  {
+   "slug": "caro",
+   "lengua": "latin",
+   "autor": "Agustín de Hipona",
+   "enunciado": "cărō, carnĭs",
+   "pregunta": "¿qué significa en Agustín de Hipona?",
+   "opciones": [
+    "corazón",
+    "carne",
+    "voluntad, querer",
+    "muerte, fallecimiento"
+   ],
+   "buena": 1,
+   "cita": "Agustín de Hipona · Confesiones X, 31:46",
+   "verso": "… sed immunditiam cupiditatis scio Noe omne carnis genus quod cibo esset usui manducare …",
+   "forma": "carnis",
+   "lo_que_era": "carnis: genitivo singular femenino de cărō, carnĭs.",
+   "acepciones": [
+    "carne",
+    "pulpa de la fruta"
+   ]
+  },
+  {
+   "slug": "koinonikos",
+   "lengua": "griego",
+   "autor": "Marco Aurelio",
+   "enunciado": "κοινωνικός, ή, όν",
+   "pregunta": "¿qué significa en Marco Aurelio?",
+   "opciones": [
+    "justo, recto",
+    "común, social",
+    "intelectual, propio del intelecto",
+    "verdadero, cierto"
+   ],
+   "buena": 1,
+   "cita": "Marco Aurelio · Meditaciones VII, 64:1",
+   "verso": "… γὰρ καθὸ λογική ἐστιν οὔτε καθὸ κοινωνικὴ διαφθείρει αὐτήν ἐπὶ μέντοι τῶν πλείστων …",
+   "forma": "κοινωνικὴ",
+   "lo_que_era": "κοινωνικὴ: nominativo singular femenino o vocativo singular femenino de κοινωνικός, ή, όν.",
+   "acepciones": [
+    "común, social",
+    "(con genitivo) dispuesto a compartir algo"
+   ]
+  },
+  {
+   "slug": "rideo",
+   "lengua": "latin",
+   "autor": "Horacio",
+   "enunciado": "rīdĕō, rīsī, rīsum",
+   "pregunta": "¿qué significa en Horacio?",
+   "opciones": [
+    "reír, sonreír",
+    "alabar, elogiar",
+    "vivir, estar vivo",
+    "huir, darse a la fuga"
+   ],
+   "buena": 0,
+   "cita": "Horacio · Epístolas II, 1, 194",
+   "verso": "si foret in terris rideret Democritus seu",
+   "forma": "rideret",
+   "lo_que_era": "rideret: 3.ª persona del singular del imperfecto de subjuntivo de rīdĕō, rīsī, rīsum.",
+   "acepciones": [
+    "reír, sonreír",
+    "burlarse de, reírse de"
+   ]
+  },
+  {
+   "slug": "archiereus",
+   "lengua": "griego",
+   "autor": "Flavio Josefo",
+   "enunciado": "ἀρχιερεύς, έως, ὁ",
+   "pregunta": "¿qué significa en Flavio Josefo?",
+   "opciones": [
+    "rey, soberano",
+    "soldado",
+    "hermano",
+    "sumo sacerdote"
+   ],
+   "buena": 3,
+   "cita": "Flavio Josefo · Antigüedades judías III, 178",
+   "verso": "… ἐστί καὶ τοιοῦτος μὲν ὁ τοῦ ἀρχιερέως κόσμος ἐστί",
+   "forma": "ἀρχιερέως",
+   "lo_que_era": "ἀρχιερέως: genitivo singular masculino de ἀρχιερεύς, έως, ὁ.",
+   "acepciones": [
+    "sumo sacerdote",
+    "(en Roma) el Pontífice Máximo"
+   ]
+  },
+  {
+   "slug": "amnis",
+   "lengua": "latin",
+   "autor": "Quinto Curcio Rufo",
+   "enunciado": "amnis, ĭs",
+   "pregunta": "¿qué significa en Quinto Curcio Rufo?",
+   "opciones": [
+    "camino, ruta",
+    "tierra, suelo",
+    "río, corriente caudalosa",
+    "gente, pueblo, nación"
+   ],
+   "buena": 2,
+   "cita": "Quinto Curcio Rufo · Historias de Alejandro Magno V, 1:13",
+   "verso": "Ipsi amnes ex Armeniae montibus profluunt ac magno …",
+   "forma": "amnes",
+   "lo_que_era": "amnes: nominativo plural masculino o vocativo plural masculino o acusativo plural masculino de amnis, ĭs.",
+   "acepciones": [
+    "río, corriente caudalosa",
+    "agua corriente"
+   ]
+  }
+ ]
+}

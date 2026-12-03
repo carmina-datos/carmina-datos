@@ -134,7 +134,7 @@
       "lema": "γυμνάσιον, ου, τό",
       "clase": "sustantivo de la 2.ª declinación, neutro",
       "significado": "(en plural) ejercicios físicos; (en singular) gimnasio, la palestra pública",
-      "corto": "(en plural) ejercicios físicos",
+      "corto": "gimnasio",
       "forma": "γυμνασίου",
       "cita": "Aristófanes · Las aves 140",
       "renglon": 103433,
@@ -575,6 +575,20 @@
       "entrada": 41882
     },
     {
+      "slug": "spathe",
+      "lengua": "griego",
+      "fecha": "2027-01-29",
+      "palabra": "σπᾰ́θη",
+      "lema": "σπᾰ́θη, ης, ἡ",
+      "clase": "sustantivo de la 1.ª en -η",
+      "significado": "espátula del telar, la paleta plana con que se aprieta la trama; hoja ancha, espada",
+      "corto": "espátula del telar, la paleta plana con que se aprieta la trama",
+      "forma": "σπάθης",
+      "cita": "Esquilo · Las coéforas 232",
+      "renglon": 33963,
+      "entrada": 29990
+    },
+    {
       "slug": "mundus",
       "lengua": "latin",
       "fecha": "2027-01-31",
@@ -587,6 +601,20 @@
       "cita": "Séneca · Agamenón 827",
       "renglon": 327344,
       "entrada": 29980
+    },
+    {
+      "slug": "stomachos",
+      "lengua": "griego",
+      "fecha": "2027-02-02",
+      "palabra": "στόμᾰχος",
+      "lema": "στόμᾰχος, ου, ὁ",
+      "clase": "sustantivo de la 2.ª declinación",
+      "significado": "la boca de un órgano: la garganta, el esófago; el estómago",
+      "corto": "la boca de un órgano: la garganta, el esófago",
+      "forma": "στομάχους",
+      "cita": "Homero · Ilíada III, 292",
+      "renglon": 1780,
+      "entrada": 30337
     },
     {
       "slug": "senatus",
@@ -603,6 +631,20 @@
       "entrada": 43625
     },
     {
+      "slug": "kentron",
+      "lengua": "griego",
+      "fecha": "2027-02-06",
+      "palabra": "κέντρον",
+      "lema": "κέντρον, ου, τό",
+      "clase": "sustantivo de la 2.ª declinación, neutro",
+      "significado": "aguijón, punzón; aguijada de los bueyes; el centro del círculo",
+      "corto": "aguijón, punzón",
+      "forma": "κέντρα",
+      "cita": "Eurípides · Las bacantes 795",
+      "renglon": 69438,
+      "entrada": 17747
+    },
+    {
       "slug": "luna",
       "lengua": "latin",
       "fecha": "2027-02-08",
@@ -615,6 +657,20 @@
       "cita": "Horacio · Odas III, 19, 9",
       "renglon": 35701,
       "entrada": 27201
+    },
+    {
+      "slug": "eleemosyne",
+      "lengua": "griego",
+      "fecha": "2027-02-10",
+      "palabra": "ἐλεημοσύνη",
+      "lema": "ἐλεημοσύνη, ης, ἡ",
+      "clase": "sustantivo de la 1.ª en -η",
+      "significado": "compasión, misericordia; limosna, obra de caridad",
+      "corto": "compasión, misericordia",
+      "forma": "ἐλεημοσύνην",
+      "cita": "Nuevo Testamento · Evangelio de Mateo 6:3",
+      "renglon": 132546,
+      "entrada": 10526
     },
     {
       "slug": "speculum",
@@ -631,6 +687,20 @@
       "entrada": 44956
     },
     {
+      "slug": "eros",
+      "lengua": "griego",
+      "fecha": "2027-02-14",
+      "palabra": "ἔρως",
+      "lema": "ἔρως, ωτος, ὁ",
+      "clase": "sustantivo de la 3.ª declinación",
+      "significado": "amor, deseo; (con genitivo) ansia de algo; Eros, el dios del amor",
+      "corto": "amor, deseo",
+      "forma": "Ἔρωτι",
+      "cita": "Sófocles · Traquinias 441",
+      "renglon": 36255,
+      "entrada": 13282
+    },
+    {
       "slug": "casa",
       "lengua": "latin",
       "fecha": "2027-02-16",
@@ -643,6 +713,20 @@
       "cita": "Séneca · Fedra 1127",
       "renglon": 189284,
       "entrada": 6916
+    },
+    {
+      "slug": "symbolon",
+      "lengua": "griego",
+      "fecha": "2027-02-18",
+      "palabra": "σύμβολον",
+      "lema": "σύμβολον, ου, τό",
+      "clase": "sustantivo de la 2.ª declinación, neutro",
+      "significado": "señal, contraseña por la que se reconoce algo; prenda de reconocimiento, la mitad de un objeto partido; indicio, augurio; símbolo",
+      "corto": "señal, contraseña por la que se reconoce algo",
+      "forma": "σύμβολον",
+      "cita": "Esquilo · Agamenón 8",
+      "renglon": 32099,
+      "entrada": 30803
     },
     {
       "slug": "palatium",
@@ -659,6 +743,20 @@
       "entrada": 33438
     },
     {
+      "slug": "elektron",
+      "lengua": "griego",
+      "fecha": "2027-02-22",
+      "palabra": "ἤλεκτρον",
+      "lema": "ἤλεκτρον, ου, τό",
+      "clase": "sustantivo de la 2.ª declinación, neutro",
+      "significado": "electro, ámbar; y también la aleación de oro y plata",
+      "corto": "electro, ámbar",
+      "forma": "ἠλέκτρου",
+      "cita": "Homero · Odisea IV, 73",
+      "renglon": 17135,
+      "entrada": 14644
+    },
+    {
       "slug": "lupa",
       "lengua": "latin",
       "fecha": "2027-02-24",
@@ -671,6 +769,20 @@
       "cita": "Virgilio · Eneida VIII, 631",
       "renglon": 16211,
       "entrada": 27213
+    },
+    {
+      "slug": "eremos",
+      "lengua": "griego",
+      "fecha": "2027-02-26",
+      "palabra": "ἐρῆμος",
+      "lema": "ἐρῆμος, ον",
+      "clase": "adjetivo de dos terminaciones",
+      "significado": "desierto, despoblado, solitario; abandonado, privado de; (ἡ ἔρημος) el desierto",
+      "corto": "desierto, despoblado, solitario",
+      "forma": "ἔρημον",
+      "cita": "Nuevo Testamento · Evangelio de Marcos 1:12",
+      "renglon": 133485,
+      "entrada": 13158
     },
     {
       "slug": "rivalis",
@@ -687,6 +799,20 @@
       "entrada": 41796
     },
     {
+      "slug": "kybernetes",
+      "lengua": "griego",
+      "fecha": "2027-03-02",
+      "palabra": "κῠβερνήτης",
+      "lema": "κῠβερνήτης, ου",
+      "clase": "sustantivo masculino de la 1.ª en -ης",
+      "significado": "timonel, piloto de una nave; (figurado) el que gobierna",
+      "corto": "timonel, piloto de una nave",
+      "forma": "κυβερνήτην",
+      "cita": "Sófocles · Edipo rey 923",
+      "renglon": 40587,
+      "entrada": 18868
+    },
+    {
       "slug": "hostis",
       "lengua": "latin",
       "fecha": "2027-03-04",
@@ -699,6 +825,20 @@
       "cita": "Ovidio · Amores II, 10, 16",
       "renglon": 168255,
       "entrada": 21029
+    },
+    {
+      "slug": "kolpos",
+      "lengua": "griego",
+      "fecha": "2027-03-06",
+      "palabra": "κόλπος",
+      "lema": "κόλπος, ου, ὁ",
+      "clase": "sustantivo de la 2.ª declinación",
+      "significado": "seno, regazo; pecho; pliegue del vestido; golfo, ensenada",
+      "corto": "seno, regazo",
+      "forma": "κόλπον",
+      "cita": "Esquilo · Los persas 486",
+      "renglon": 29351,
+      "entrada": 18346
     },
     {
       "slug": "insula",
@@ -715,6 +855,20 @@
       "entrada": 24043
     },
     {
+      "slug": "entheos",
+      "lengua": "griego",
+      "fecha": "2027-03-10",
+      "palabra": "ἔνθεος",
+      "lema": "ἔνθεος, ον",
+      "clase": "adjetivo de dos terminaciones",
+      "significado": "lleno del dios, inspirado, poseído; (de una cosa) sagrada, divina",
+      "corto": "lleno del dios, inspirado, poseído",
+      "forma": "ἔνθεος",
+      "cita": "Eurípides · Hipólito 141",
+      "renglon": 50859,
+      "entrada": 11070
+    },
+    {
       "slug": "quaero",
       "lengua": "latin",
       "fecha": "2027-03-12",
@@ -727,6 +881,20 @@
       "cita": "Plauto · Los Menecmos 675",
       "renglon": 196148,
       "entrada": 39944
+    },
+    {
+      "slug": "obeliskos",
+      "lengua": "griego",
+      "fecha": "2027-03-14",
+      "palabra": "ὀβελίσκος",
+      "lema": "ὀβελίσκος, ου, ὁ",
+      "clase": "sustantivo de la 2.ª declinación",
+      "significado": "asador pequeño, broqueta; obelisco",
+      "corto": "asador pequeño, broqueta",
+      "forma": "ὀβελίσκον",
+      "cita": "Aristófanes · Las nubes 178",
+      "renglon": 98652,
+      "entrada": 22604
     },
     {
       "slug": "bellus",
@@ -743,6 +911,20 @@
       "entrada": 5150
     },
     {
+      "slug": "barbaros",
+      "lengua": "griego",
+      "fecha": "2027-03-18",
+      "palabra": "βάρβαρος",
+      "lema": "βάρβαρος, ον",
+      "clase": "adjetivo de dos terminaciones",
+      "significado": "extranjero, no griego; bárbaro; (tras las guerras médicas) tosco, inculto",
+      "corto": "extranjero, no griego",
+      "forma": "βάρβαρον",
+      "cita": "Sófocles · Áyax 1263",
+      "renglon": 39547,
+      "entrada": 6115
+    },
+    {
       "slug": "alumnus",
       "lengua": "latin",
       "fecha": "2027-03-20",
@@ -755,6 +937,20 @@
       "cita": "Séneca · Edipo 747",
       "renglon": 326158,
       "entrada": 2075
+    },
+    {
+      "slug": "ephemeros",
+      "lengua": "griego",
+      "fecha": "2027-03-22",
+      "palabra": "ἐφήμερος",
+      "lema": "ἐφήμερος, ον",
+      "clase": "adjetivo de dos terminaciones",
+      "significado": "que vive un solo día, efímero",
+      "corto": "que vive un solo día, efímero",
+      "forma": "ἐφήμεροι",
+      "cita": "Esquilo · Prometeo encadenado 255",
+      "renglon": 30184,
+      "entrada": 14286
     },
     {
       "slug": "villa",
@@ -771,6 +967,20 @@
       "entrada": 50939
     },
     {
+      "slug": "paradeisos",
+      "lengua": "griego",
+      "fecha": "2027-03-26",
+      "palabra": "παράδεισος",
+      "lema": "παράδεισος, ου, ὁ",
+      "clase": "sustantivo de la 2.ª declinación",
+      "significado": "parque, coto cercado (palabra persa que trajo Jenofonte); (en la Biblia) el jardín del Edén, el paraíso",
+      "corto": "parque, coto cercado (palabra persa que trajo Jenofonte)",
+      "forma": "παραδείσῳ",
+      "cita": "Nuevo Testamento · Evangelio de Lucas 23:43",
+      "renglon": 135230,
+      "entrada": 24569
+    },
+    {
       "slug": "focus",
       "lengua": "latin",
       "fecha": "2027-03-28",
@@ -783,6 +993,20 @@
       "cita": "Horacio · Odas I, 9, 5",
       "renglon": 33776,
       "entrada": 18483
+    },
+    {
+      "slug": "talanton",
+      "lengua": "griego",
+      "fecha": "2027-03-30",
+      "palabra": "τάλαντον",
+      "lema": "τάλαντον, ου, τό",
+      "clase": "sustantivo de la 2.ª declinación, neutro",
+      "significado": "balanza, platillo; (en plural) el par de platillos; talento (peso y suma de dinero)",
+      "corto": "balanza, platillo",
+      "forma": "τάλαντα",
+      "cita": "Homero · Ilíada VIII, 69",
+      "renglon": 4482,
+      "entrada": 32083
     },
     {
       "slug": "pontifex",
@@ -799,6 +1023,20 @@
       "entrada": 37021
     },
     {
+      "slug": "asylos",
+      "lengua": "griego",
+      "fecha": "2027-04-03",
+      "palabra": "ἄσυλος",
+      "lema": "ἄσυλος, ον",
+      "clase": "adjetivo de dos terminaciones",
+      "significado": "a salvo de violencia, inviolable, sagrado; (de un lugar) que da asilo",
+      "corto": "a salvo de violencia, inviolable, sagrado",
+      "forma": "ἄσυλον",
+      "cita": "Eurípides · Medea 387",
+      "renglon": 48647,
+      "entrada": 5297
+    },
+    {
       "slug": "moneta",
       "lengua": "latin",
       "fecha": "2027-04-05",
@@ -811,6 +1049,20 @@
       "cita": "Ovidio · Fastos I, 638",
       "renglon": 236513,
       "entrada": 29548
+    },
+    {
+      "slug": "problema",
+      "lengua": "griego",
+      "fecha": "2027-04-07",
+      "palabra": "πρόβλημα",
+      "lema": "πρόβλημα, ατος, τό",
+      "clase": "sustantivo de la 3.ª declinación, neutro",
+      "significado": "lo que sobresale: saliente, promontorio; lo que se pone delante: defensa, parapeto, escudo; lo que se propone: cuestión, problema",
+      "corto": "lo que sobresale: saliente, promontorio",
+      "forma": "προβλήματι",
+      "cita": "Esquilo · Los siete contra Tebas 540",
+      "renglon": 31547,
+      "entrada": 27411
     },
     {
       "slug": "pupula",
@@ -827,6 +1079,20 @@
       "entrada": 39614
     },
     {
+      "slug": "kathedra",
+      "lengua": "griego",
+      "fecha": "2027-04-11",
+      "palabra": "καθέδρα",
+      "lema": "καθέδρα, ας, ἡ",
+      "clase": "sustantivo de la 1.ª en -ᾱ, tras ε, ι o ρ",
+      "significado": "asiento; acción de estar sentado, inactividad",
+      "corto": "asiento",
+      "forma": "καθέδρας",
+      "cita": "Nuevo Testamento · Evangelio de Mateo 23:2",
+      "renglon": 133179,
+      "entrada": 16237
+    },
+    {
       "slug": "salus",
       "lengua": "latin",
       "fecha": "2027-04-13",
@@ -839,6 +1105,20 @@
       "cita": "Plauto · Casina 801",
       "renglon": 310173,
       "entrada": 42418
+    },
+    {
+      "slug": "mathema",
+      "lengua": "griego",
+      "fecha": "2027-04-15",
+      "palabra": "μάθημα",
+      "lema": "μάθημα, ατος, τό",
+      "clase": "sustantivo de la 3.ª declinación, neutro",
+      "significado": "lo aprendido, lección; conocimiento, ciencia; (en plural) las matemáticas",
+      "corto": "lo aprendido, lección",
+      "forma": "μάθημα",
+      "cita": "Aristófanes · Las aves 380",
+      "renglon": 103714,
+      "entrada": 20133
     },
     {
       "slug": "sinister",
@@ -855,6 +1135,20 @@
       "entrada": 44400
     },
     {
+      "slug": "tyrannos",
+      "lengua": "griego",
+      "fecha": "2027-04-19",
+      "palabra": "τῠ́ραννος",
+      "lema": "τῠ́ραννος, ου, ὁ",
+      "clase": "sustantivo de la 2.ª declinación",
+      "significado": "soberano absoluto, tirano (no sujeto a ley ni constitución); príncipe, miembro de la familia del soberano",
+      "corto": "soberano absoluto, tirano (no sujeto a ley ni constitución)",
+      "forma": "τύραννον",
+      "cita": "Sófocles · Edipo rey 873",
+      "renglon": 40544,
+      "entrada": 33308
+    },
+    {
       "slug": "formosus",
       "lengua": "latin",
       "fecha": "2027-04-21",
@@ -867,6 +1161,20 @@
       "cita": "Virgilio · Bucólicas II, 1",
       "renglon": 160156,
       "entrada": 18603
+    },
+    {
+      "slug": "biblion",
+      "lengua": "griego",
+      "fecha": "2027-04-23",
+      "palabra": "βιβλίον",
+      "lema": "βιβλίον, ου, τό",
+      "clase": "sustantivo de la 2.ª declinación, neutro",
+      "significado": "rollo escrito, escrito, carta; libro",
+      "corto": "rollo escrito, escrito, carta",
+      "forma": "βιβλίῳ",
+      "cita": "Platón · Filebo 38e",
+      "renglon": 299162,
+      "entrada": 6287
     },
     {
       "slug": "parabola",
@@ -883,6 +1191,20 @@
       "entrada": 33746
     },
     {
+      "slug": "kithara",
+      "lengua": "griego",
+      "fecha": "2027-04-27",
+      "palabra": "κιθάρα",
+      "lema": "κιθάρα, ας, ἡ",
+      "clase": "sustantivo de la 1.ª en -ᾱ, tras ε, ι o ρ",
+      "significado": "cítara, especie de lira",
+      "corto": "cítara, especie de lira",
+      "forma": "κιθάρᾳ",
+      "cita": "Varios · Antología Palatina VII, 159, 1",
+      "renglon": 266321,
+      "entrada": 17946
+    },
+    {
       "slug": "colloco",
       "lengua": "latin",
       "fecha": "2027-04-29",
@@ -895,6 +1217,20 @@
       "cita": "Catulo · Poemas LXI, 181",
       "renglon": 47645,
       "entrada": 9094
+    },
+    {
+      "slug": "labyrinthos",
+      "lengua": "griego",
+      "fecha": "2027-05-01",
+      "palabra": "λᾰβῠ́ρινθος",
+      "lema": "λᾰβῠ́ρινθος, ου, ὁ",
+      "clase": "sustantivo de la 2.ª declinación",
+      "significado": "laberinto, edificio de galerías intrincadas",
+      "corto": "laberinto, edificio de galerías intrincadas",
+      "forma": "λαβυρίνθου",
+      "cita": "Calímaco de Cirene · Himnos IV, 310",
+      "renglon": 275709,
+      "entrada": 19171
     },
     {
       "slug": "vulgus",
@@ -911,6 +1247,20 @@
       "entrada": 51422
     },
     {
+      "slug": "mechane",
+      "lengua": "griego",
+      "fecha": "2027-05-05",
+      "palabra": "μηχανή",
+      "lema": "μηχανή, ῆς, ἡ",
+      "clase": "sustantivo de la 1.ª en -η",
+      "significado": "máquina, artificio, ingenio; (en el teatro) la grúa; recurso, expediente, ardid",
+      "corto": "máquina, artificio, ingenio",
+      "forma": "μηχαναὶ",
+      "cita": "Hesíodo · Teogonía 146",
+      "renglon": 125861,
+      "entrada": 21220
+    },
+    {
       "slug": "computo",
       "lengua": "latin",
       "fecha": "2027-05-07",
@@ -923,6 +1273,20 @@
       "cita": "Plauto · El soldado fanfarrón 204",
       "renglon": 193622,
       "entrada": 9725
+    },
+    {
+      "slug": "narke",
+      "lengua": "griego",
+      "fecha": "2027-05-09",
+      "palabra": "νάρκη",
+      "lema": "νάρκη, ης, ἡ",
+      "clase": "sustantivo de la 1.ª en -η",
+      "significado": "entumecimiento, torpor, parálisis; (como pez) el torpedo, la raya eléctrica",
+      "corto": "entumecimiento, torpor, parálisis",
+      "forma": "νάρκη",
+      "cita": "Platón · Menón 84b",
+      "renglon": 307120,
+      "entrada": 21858
     },
     {
       "slug": "magister",
@@ -939,6 +1303,20 @@
       "entrada": 27601
     },
     {
+      "slug": "kleros",
+      "lengua": "griego",
+      "fecha": "2027-05-13",
+      "palabra": "κλῆρος",
+      "lema": "κλῆρος, ου, ὁ",
+      "clase": "sustantivo de la 2.ª declinación",
+      "significado": "suerte, china que se echa a suertes; sorteo; lote, parte adjudicada; herencia, heredad",
+      "corto": "suerte, china que se echa a suertes",
+      "forma": "κλῆρος",
+      "cita": "Nuevo Testamento · Hechos de los Apóstoles 1:26",
+      "renglon": 204225,
+      "entrada": 18095
+    },
+    {
       "slug": "plico",
       "lengua": "latin",
       "fecha": "2027-05-15",
@@ -953,6 +1331,20 @@
       "entrada": 36680
     },
     {
+      "slug": "automatos",
+      "lengua": "griego",
+      "fecha": "2027-05-17",
+      "palabra": "αὐτόματος",
+      "lema": "αὐτόματος, η, ον",
+      "clase": "adjetivo 2-1-2",
+      "significado": "que obra por su propia voluntad, espontáneo; que se mueve solo, automático",
+      "corto": "que obra por su propia voluntad, espontáneo",
+      "forma": "αὐτόματοι",
+      "cita": "Homero · Ilíada XVIII, 376",
+      "renglon": 11692,
+      "entrada": 5632
+    },
+    {
       "slug": "caballus",
       "lengua": "latin",
       "fecha": "2027-05-19",
@@ -965,6 +1357,20 @@
       "cita": "Horacio · Sátiras I, 6, 59",
       "renglon": 225828,
       "entrada": 5926
+    },
+    {
+      "slug": "apotheke",
+      "lengua": "griego",
+      "fecha": "2027-05-21",
+      "palabra": "ἀποθήκη",
+      "lema": "ἀποθήκη, ης, ἡ",
+      "clase": "sustantivo de la 1.ª en -η",
+      "significado": "almacén, granero, depósito; (en general) el sitio donde se guarda algo",
+      "corto": "almacén, granero, depósito",
+      "forma": "ἀποθῆκαί",
+      "cita": "Septuaginta · Pentateuco, Deuteronomio 28:5",
+      "renglon": 378927,
+      "entrada": 4052
     },
     {
       "slug": "civitas",

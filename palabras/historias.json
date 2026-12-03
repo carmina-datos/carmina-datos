@@ -13,7 +13,8 @@
     "Esas apariencias, idéai, son lo que se ve de alguien. Platón llamó así a lo que no se ve y se alcanza pensando; de ahí, siglos después, nuestra idea."
    ],
    "dato": "Idea viene de ἰδέα, de ἰδεῖν, «ver»: primero fue el aspecto de las cosas, lo que se ve. Platón llamó así a lo que no se ve y se alcanza pensando; antes, Teognis ya avisaba: «las apariencias engañan a menudo el juicio».",
-   "dato_it": "Idea viene da ἰδέα, da ἰδεῖν, «vedere»: prima fu l'aspetto delle cose, ciò che si vede. Platone chiamò così ciò che non si vede e si coglie col pensiero; già prima Teognide avvertiva: «spesso le apparenze ingannano il giudizio»."
+   "dato_it": "Idea viene da ἰδέα, da ἰδεῖν, «vedere»: prima fu l'aspetto delle cose, ciò che si vede. Platone chiamò così ciò che non si vede e si coglie col pensiero; già prima Teognide avvertiva: «spesso le apparenze ingannano il giudizio».",
+   "castellano": "idea"
   },
   "deliro": {
    "antes": [
@@ -27,7 +28,8 @@
     "Aquí dēlīrāre ya es nuestro delirar: los reyes se salen del surco y pagan los demás."
    ],
    "dato": "Delirar es salirse del surco: dē, «fuera de», y līra, el lomo de tierra del surco. La imagen es la del labrador; en latín ya es perder la cabeza.",
-   "dato_it": "Delirare è uscire dal solco: dē, «fuori da», e līra, il rialzo di terra del solco. L'immagine è quella del contadino; in latino è già perdere la testa."
+   "dato_it": "Delirare è uscire dal solco: dē, «fuori da», e līra, il rialzo di terra del solco. L'immagine è quella del contadino; in latino è già perdere la testa.",
+   "castellano": "delirar"
   },
   "pharmakon": {
    "antes": [
@@ -41,7 +43,8 @@
     "Aquí phármakon es remedio, y no se bebe: lo que protege a estos ancianos es callar. De esa palabra, que curaba y envenenaba, viene nuestro fármaco."
    ],
    "dato": "Fármaco viene de φάρμακον, que en griego era a la vez remedio y veneno, y también hechizo. Aquí es remedio: «hace tiempo que tengo el callar por remedio contra el daño».",
-   "dato_it": "Farmaco viene da φάρμακον, che in greco era insieme rimedio e veleno, e anche incantesimo. Qui è rimedio: «da tempo ho il tacere come rimedio contro il danno»."
+   "dato_it": "Farmaco viene da φάρμακον, che in greco era insieme rimedio e veleno, e anche incantesimo. Qui è rimedio: «da tempo ho il tacere come rimedio contro il danno».",
+   "castellano": "fármaco"
   },
   "basium": {
    "antes": [
@@ -55,7 +58,8 @@
     "Y sigue sumando miles y cientos, para luego embrollar la cuenta a propósito: si nadie sabe cuántos se dan, ningún envidioso puede echarles mal de ojo. Aquí bāsia son besos de amor. Esa palabra sobrevivió: por eso decimos beso, y no ósculo."
    ],
    "dato": "Beso viene de bāsium, una palabra que Virgilio, Horacio y Ovidio no escribieron nunca, y que tampoco sale en Plauto ni en Terencio. El primero que la escribe, que sepamos, es Catulo. Es la que sobrevivió: por eso decimos beso, y no ósculo.",
-   "dato_it": "Bacio viene da bāsium, una parola che Virgilio, Orazio e Ovidio non scrissero mai, e che non compare neppure in Plauto né in Terenzio. Il primo a scriverla, per quanto ne sappiamo, è Catullo. È quella che è sopravvissuta: per questo diciamo bacio, e non osculo."
+   "dato_it": "Bacio viene da bāsium, una parola che Virgilio, Orazio e Ovidio non scrissero mai, e che non compare neppure in Plauto né in Terenzio. Il primo a scriverla, per quanto ne sappiamo, è Catullo. È quella che è sopravvissuta: per questo diciamo bacio, e non osculo.",
+   "castellano": "beso"
   },
   "tragodia": {
    "antes": [
@@ -69,7 +73,8 @@
     "Aquí tragōdía es nuestra tragedia: un género de teatro. De la cabra sólo queda el nombre."
    ],
    "dato": "Tragedia viene de τραγῳδία, y ésta de τραγῳδός, «cantor del macho cabrío»: τράγος y ᾠδός. Por qué una cabra, se discute: los antiguos decían que el premio era un macho cabrío; otros suponen coros vestidos de cabra.",
-   "dato_it": "Tragedia viene da τραγῳδία, e questa da τραγῳδός, «cantore del capro»: τράγος e ᾠδός. Perché un capro, è discusso: gli antichi dicevano che il premio era un capro; altri suppongono cori travestiti da capri."
+   "dato_it": "Tragedia viene da τραγῳδία, e questa da τραγῳδός, «cantore del capro»: τράγος e ᾠδός. Perché un capro, è discusso: gli antichi dicevano che il premio era un capro; altri suppongono cori travestiti da capri.",
+   "castellano": "tragedia"
   },
   "papilio": {
    "antes": [
@@ -83,7 +88,8 @@
     "Una metamorfosis tras otra: el gusano se hizo mariposa, y la mariposa, pabellón."
    ],
    "dato": "Pabellón viene de pāpiliō, «mariposa». En el latín tardío la palabra pasó a nombrar también la tienda de campaña, por el parecido, dice Isidoro de Sevilla; de ahí el pabellón, y el italiano padiglione.",
-   "dato_it": "Padiglione viene da pāpiliō, «farfalla». Nel latino tardo la parola passò a indicare anche la tenda da campo, per la somiglianza, dice Isidoro di Siviglia; da qui il padiglione, e lo spagnolo pabellón."
+   "dato_it": "Padiglione viene da pāpiliō, «farfalla». Nel latino tardo la parola passò a indicare anche la tenda da campo, per la somiglianza, dice Isidoro di Siviglia; da qui il padiglione, e lo spagnolo pabellón.",
+   "castellano": "pabellón"
   },
   "angelos": {
    "antes": [
@@ -97,7 +103,8 @@
     "Aquí ángelos es mensajera: según un comentario antiguo, porque el ruiseñor anuncia la primavera. La Biblia griega llamó así a los mensajeros de Dios; pasó al latín, y de ahí nuestro ángel."
    ],
    "dato": "Ángel viene de ἄγγελος, «mensajero». Antes de que la Biblia griega llamara así a los enviados de Dios, lo eran los heraldos, los poetas y las aves de los augurios: aquí, en Sófocles, el ruiseñor es «mensajero de Zeus».",
-   "dato_it": "Angelo viene da ἄγγελος, «messaggero». Prima che la Bibbia greca chiamasse così gli inviati di Dio, lo erano gli araldi, i poeti e gli uccelli degli àuguri: qui, in Sofocle, l'usignolo è «messaggero di Zeus»."
+   "dato_it": "Angelo viene da ἄγγελος, «messaggero». Prima che la Bibbia greca chiamasse così gli inviati di Dio, lo erano gli araldi, i poeti e gli uccelli degli àuguri: qui, in Sofocle, l'usignolo è «messaggero di Zeus».",
+   "castellano": "ángel"
   },
   "mus": {
    "antes": [
@@ -111,7 +118,8 @@
     "para ti, que amenazas con grandes cosas y no sacas nada. Aquí mūs es un ratón de verdad, frente a todo un monte. Y de mūsculus, el ratoncito, viene nuestro músculo."
    ],
    "dato": "Músculo viene de mūsculus, «ratoncito», el diminutivo de mūs. El latín ya llamaba así a las dos cosas: al ratón pequeño y al músculo.",
-   "dato_it": "Muscolo viene da mūsculus, «topolino», il diminutivo di mūs. Il latino chiamava già così le due cose: il topolino e il muscolo."
+   "dato_it": "Muscolo viene da mūsculus, «topolino», il diminutivo di mūs. Il latino chiamava già così le due cose: il topolino e il muscolo.",
+   "castellano": "músculo"
   },
   "charakter": {
    "antes": [
@@ -125,7 +133,8 @@
     "Aquí charaktḗr es la marca visible que delataría al malo, como el cuño a la moneda. De esa marca que distingue a cada cual viene nuestro carácter."
    ],
    "dato": "Carácter viene de χαρακτήρ, la marca grabada, el cuño de una moneda, de χαράσσειν, «grabar». Medea se queja aquí de que el oro falso se reconozca y el hombre malo no lleve ningún cuño en el cuerpo.",
-   "dato_it": "Carattere viene da χαρακτήρ, il segno inciso, il conio di una moneta, da χαράσσειν, «incidere». Medea si lamenta qui che l'oro falso si riconosca e l'uomo malvagio non porti alcun conio sul corpo."
+   "dato_it": "Carattere viene da χαρακτήρ, il segno inciso, il conio di una moneta, da χαράσσειν, «incidere». Medea si lamenta qui che l'oro falso si riconosca e l'uomo malvagio non porti alcun conio sul corpo.",
+   "castellano": "carácter"
   },
   "examen": {
    "antes": [
@@ -139,7 +148,8 @@
     "y dejan la colmena, hay que arrancarles las alas a sus reyes, que en realidad son reinas. Aquí exāmina son enjambres: de ahí nuestro enjambre. Pero de ex y agō sale también exigere, que era sacar y, además, pesar con exactitud; por eso exāmen nombraba también el fiel de la balanza, la aguja que marca el equilibrio. De pesar se pasó a examinar, y de ahí nuestro examen."
    ],
    "dato": "Examen y enjambre son la misma palabra latina, exāmen: el enjambre que sale de la colmena (ex + agō). También fue el fiel de la balanza, y de pesar se pasó a examinar.",
-   "dato_it": "Esame e sciame sono la stessa parola latina, exāmen: lo sciame che esce dall'alveare (ex + agō). Fu anche l'ago della bilancia, e dal pesare si passò all'esaminare."
+   "dato_it": "Esame e sciame sono la stessa parola latina, exāmen: lo sciame che esce dall'alveare (ex + agō). Fu anche l'ago della bilancia, e dal pesare si passò all'esaminare.",
+   "castellano": "examen"
   },
   "atomos": {
    "antes": [
@@ -153,7 +163,8 @@
     "Aquí átomos es «sin segar»: nadie ha cortado el prado. Los filósofos llamaron así a lo que no se puede cortar: de ahí nuestro átomo."
    ],
    "dato": "Átomo viene de ἄτομος, «sin cortar», de τέμνειν, «cortar». Además de la partícula indivisible de los filósofos, era lo que nadie ha cortado: en Sófocles, el prado del Eta sin segar.",
-   "dato_it": "Atomo viene da ἄτομος, «non tagliato», da τέμνειν, «tagliare». Oltre alla particella indivisibile dei filosofi, era ciò che nessuno ha tagliato: in Sofocle, il prato dell'Eta mai falciato."
+   "dato_it": "Atomo viene da ἄτομος, «non tagliato», da τέμνειν, «tagliare». Oltre alla particella indivisibile dei filosofi, era ciò che nessuno ha tagliato: in Sofocle, il prato dell'Eta mai falciato.",
+   "castellano": "átomo"
   },
   "pecunia": {
    "antes": [
@@ -167,7 +178,8 @@
     "Si guarda su buen nombre, será bastante rica. Aquí pecūnia ya es dinero, no ganado. De pecus viene también pecūlium, lo que el amo dejaba al esclavo como suyo; y de ahí peculiar, lo propio."
    ],
    "dato": "Pecūnia viene de pecus, «ganado»: la riqueza se contaba en cabezas. Del mismo pecus sale pecūlium, lo que el amo dejaba al esclavo como propio, y de ahí peculiar.",
-   "dato_it": "Pecūnia viene da pecus, «bestiame»: la ricchezza si contava a capi. Dallo stesso pecus viene pecūlium, ciò che il padrone lasciava allo schiavo come proprio, e da qui peculiare."
+   "dato_it": "Pecūnia viene da pecus, «bestiame»: la ricchezza si contava a capi. Dallo stesso pecus viene pecūlium, ciò che il padrone lasciava allo schiavo come proprio, e da qui peculiare.",
+   "castellano": "peculiar"
   },
   "gymnasion": {
    "antes": [
@@ -181,7 +193,8 @@
     "¡y no lo besaste, ni lo saludaste! Lo normal era que un padre alejara de su hijo a los admiradores; éste se queja de lo contrario. Aquí gymnásion es donde se ejercitaban. De ahí nuestro gimnasio."
    ],
    "dato": "Gimnasio viene de γυμνάσιον, el lugar de los ejercicios, de γυμνάζειν, «entrenar desnudo» (γυμνός, «desnudo»): así se entrenaban los griegos. Aquí, en Aristófanes, uno vuelve del gimnasio recién bañado.",
-   "dato_it": "Ginnasio viene da γυμνάσιον, il luogo degli esercizi, da γυμνάζειν, «allenare nudo» (γυμνός, «nudo»): così si allenavano i Greci. Qui, in Aristofane, uno torna dal ginnasio appena lavato."
+   "dato_it": "Ginnasio viene da γυμνάσιον, il luogo degli esercizi, da γυμνάζειν, «allenare nudo» (γυμνός, «nudo»): così si allenavano i Greci. Qui, in Aristofane, uno torna dal ginnasio appena lavato.",
+   "castellano": "gimnasio"
   },
   "homo": {
    "antes": [
@@ -195,7 +208,8 @@
     "Aquí homō es uno más de los hombres: por eso le importa el vecino. De homō viene nuestro hombre."
    ],
    "dato": "Hombre (homo) es pariente de humus, «tierra», como humilde (humilis): el ser humano es el de la tierra, frente a los dioses del cielo. Ya lo decía Isidoro: homo dictus, quia ex humo est factus.",
-   "dato_it": "Uomo (homo) è parente di humus, «terra», come umile (humilis): l'essere umano è quello della terra, di fronte agli dèi del cielo. Lo diceva già Isidoro: homo dictus, quia ex humo est factus."
+   "dato_it": "Uomo (homo) è parente di humus, «terra», come umile (humilis): l'essere umano è quello della terra, di fronte agli dèi del cielo. Lo diceva già Isidoro: homo dictus, quia ex humo est factus.",
+   "castellano": "hombre"
   },
   "ekklesia": {
    "antes": [
@@ -209,7 +223,8 @@
     "Aquí ekklēsía es la multitud del teatro. Los cristianos llamaron así a su comunidad y después a su templo; pasó al latín, y de ahí nuestra iglesia."
    ],
    "dato": "Iglesia viene de ἐκκλησία, la asamblea de los ciudadanos convocados. El Nuevo Testamento la usa todavía en sentido civil: aquí llama así al gentío reunido en el teatro de Éfeso, que el secretario de la ciudad disuelve.",
-   "dato_it": "Chiesa viene da ἐκκλησία, l'assemblea dei cittadini convocati. Il Nuovo Testamento la usa ancora in senso civile: qui chiama così la folla radunata nel teatro di Efeso, che il cancelliere della città scioglie."
+   "dato_it": "Chiesa viene da ἐκκλησία, l'assemblea dei cittadini convocati. Il Nuovo Testamento la usa ancora in senso civile: qui chiama così la folla radunata nel teatro di Efeso, che il cancelliere della città scioglie.",
+   "castellano": "iglesia"
   },
   "monstrum": {
    "antes": [
@@ -223,7 +238,8 @@
     "Y pide a su mano una hazaña mayor que los doce trabajos. Aquí mōnstrum ya no avisa: es un monstruo más que matar, él mismo. De ahí nuestro monstruo."
    ],
    "dato": "Monstruo viene de mōnstrum, una palabra de la religión romana: el prodigio que avisaba de una desgracia. Los antiguos la sacaban de monēre, «avisar», o, como Cicerón, de mōnstrāre, «mostrar».",
-   "dato_it": "Mostro viene da mōnstrum, una parola della religione romana: il prodigio che avvertiva di una sventura. Gli antichi la facevano venire da monēre, «avvertire», o, come Cicerone, da mōnstrāre, «mostrare»."
+   "dato_it": "Mostro viene da mōnstrum, una parola della religione romana: il prodigio che avvertiva di una sventura. Gli antichi la facevano venire da monēre, «avvertire», o, come Cicerone, da mōnstrāre, «mostrare».",
+   "castellano": "monstruo"
   },
   "martys": {
    "antes": [
@@ -237,7 +253,8 @@
     "Aquí mártys es el que lo ha visto y tiene que contarlo. En los Hechos de los Apóstoles, Esteban, muerto a pedradas, es ya el testigo que da la vida. La palabra pasó al latín, y de ahí nuestro mártir."
    ],
    "dato": "Mártir viene de μάρτυς, que propiamente es «testigo». Jesús resucitado se lo dice a los discípulos: «vosotros sois testigos de estas cosas».",
-   "dato_it": "Martire viene da μάρτυς, che propriamente è «testimone». Gesù risorto lo dice ai discepoli: «voi siete testimoni di queste cose»."
+   "dato_it": "Martire viene da μάρτυς, che propriamente è «testimone». Gesù risorto lo dice ai discepoli: «voi siete testimoni di queste cose».",
+   "castellano": "mártir"
   },
   "ambitio": {
    "antes": [
@@ -251,7 +268,8 @@
     "y las Musas le aconsejaban un ocio seguro. Aquí ambitiō es esa carrera de cargos y votos. Servía para subir, y la palabra acabó nombrando el deseo de subir: nuestra ambición."
    ],
    "dato": "Ambición viene de ambitiō, «el ir de un lado a otro»: en la Roma republicana, la ronda del candidato que recorría la ciudad pidiendo el voto a cada ciudadano. Ovidio cuenta aquí que él la huía.",
-   "dato_it": "Ambizione viene da ambitiō, «l'andare intorno»: nella Roma repubblicana, il giro del candidato che percorreva la città chiedendo il voto a ogni cittadino. Ovidio racconta qui che lui la fuggiva."
+   "dato_it": "Ambizione viene da ambitiō, «l'andare intorno»: nella Roma repubblicana, il giro del candidato che percorreva la città chiedendo il voto a ogni cittadino. Ovidio racconta qui che lui la fuggiva.",
+   "castellano": "ambición"
   },
   "idiotes": {
    "antes": [
@@ -265,7 +283,8 @@
     "Aquí idiṓtēs es el particular frente a la ciudad. Era también el profano: en latín pasó a ser el ignorante, y de ahí nuestro idiota."
    ],
    "dato": "Idiota viene de ἰδιώτης, el particular, el que no tiene cargo público; y de ahí el profano, el que no sabe del oficio, frente al médico. Aquí Platón opone el particular a la ciudad.",
-   "dato_it": "Idiota viene da ἰδιώτης, il privato, chi non ha cariche pubbliche; e da qui il profano, chi non è del mestiere, di fronte al medico. Qui Platone oppone il privato alla città."
+   "dato_it": "Idiota viene da ἰδιώτης, il privato, chi non ha cariche pubbliche; e da qui il profano, chi non è del mestiere, di fronte al medico. Qui Platone oppone il privato alla città.",
+   "castellano": "idiota"
   },
   "vicinus": {
    "antes": [
@@ -279,7 +298,8 @@
     "…se puede desde mis ventanas: es Novio. ¿Quién no me envidiaría? Pero no puedo cenar con él, ni verlo, ni oírlo: en toda Roma nadie está tan cerca de mí y tan lejos. Tendré que mudarme más lejos, yo o él. Aquí vīcīnus es el que vive al lado. De ahí nuestro vecino."
    ],
    "dato": "Vecino viene de vīcīnus, el del mismo vīcus, «barrio, aldea». Marcial tenía uno, Novio, al que podía tocar desde su ventana, y no lo veía nunca: «nadie está tan cerca y tan lejos».",
-   "dato_it": "Vicino viene da vīcīnus, quello dello stesso vīcus, «quartiere, villaggio». Marziale ne aveva uno, Novio, che poteva toccare dalla finestra, e non lo vedeva mai: «nessuno è così vicino e così lontano»."
+   "dato_it": "Vicino viene da vīcīnus, quello dello stesso vīcus, «quartiere, villaggio». Marziale ne aveva uno, Novio, che poteva toccare dalla finestra, e non lo vedeva mai: «nessuno è così vicino e così lontano».",
+   "castellano": "vecino"
   },
   "hypokrites": {
    "antes": [
@@ -293,7 +313,8 @@
     "Aquí hypokritḗs ya no es el actor, sino el que hace un papel para engañar: lo alaban para tenderle una trampa. Pasó al latín, y de ahí nuestro hipócrita."
    ],
    "dato": "Hipócrita viene de ὑποκριτής, el actor de teatro: el que hace un papel. En los evangelios ya es el que finge ser lo que no es.",
-   "dato_it": "Ipocrita viene da ὑποκριτής, l'attore di teatro: chi recita una parte. Nei Vangeli è già chi finge di essere ciò che non è."
+   "dato_it": "Ipocrita viene da ὑποκριτής, l'attore di teatro: chi recita una parte. Nei Vangeli è già chi finge di essere ciò che non è.",
+   "castellano": "hipócrita"
   },
   "penso": {
    "antes": [
@@ -307,7 +328,8 @@
     "Aquí pensāre es pagar, compensar: un crimen en la balanza frente a otro. Ya en latín, sopesar llevó a pensar: de pensāre vienen nuestros pesar y pensar."
    ],
    "dato": "Pesar y pensar son la misma palabra latina, pensāre, «pesar con cuidado», «calcular». Pensar fue primero sopesar. Aquí se pregunta quién paga un crimen con otro crimen.",
-   "dato_it": "In spagnolo pesar e pensar («pesare» e «pensare») sono la stessa parola latina, pensāre, «pesare con cura», «calcolare». Pensare fu prima soppesare. Qui ci si chiede chi paga un delitto con un altro delitto."
+   "dato_it": "In spagnolo pesar e pensar («pesare» e «pensare») sono la stessa parola latina, pensāre, «pesare con cura», «calcolare». Pensare fu prima soppesare. Qui ci si chiede chi paga un delitto con un altro delitto.",
+   "castellano": "pensar"
   },
   "diabolos": {
    "antes": [
@@ -321,7 +343,8 @@
     "Aquí diábolos ya es el Diablo, el Calumniador por excelencia. Pasó al latín, y de ahí nuestro diablo."
    ],
    "dato": "Diablo viene de διάβολος, «calumniador». Ya la Biblia griega llamó así a Satanás, el Calumniador por excelencia, y así lo usa el Nuevo Testamento: «resistid al diablo, y huirá de vosotros».",
-   "dato_it": "Diavolo viene da διάβολος, «calunniatore». Già la Bibbia greca chiamò così Satana, il Calunniatore per eccellenza, e così lo usa il Nuovo Testamento: «resistete al diavolo, ed egli fuggirà da voi»."
+   "dato_it": "Diavolo viene da διάβολος, «calunniatore». Già la Bibbia greca chiamò così Satana, il Calunniatore per eccellenza, e così lo usa il Nuovo Testamento: «resistete al diavolo, ed egli fuggirà da voi».",
+   "castellano": "diablo"
   },
   "afflo": {
    "antes": [
@@ -335,7 +358,8 @@
     "Aquí afflātus es tocado por el soplo del rayo. Según la Real Academia, afflāre era también olfatear, y de ahí viene nuestro hallar: dar con lo que se busca."
    ],
    "dato": "Hallar viene de afflāre, por el antiguo fallar: «soplar hacia algo», «rozar con el aliento», «olfatear». Aquí el soplo es el del rayo: un joven «alcanzado por las armas de su abuelo».",
-   "dato_it": "Lo spagnolo hallar («trovare») viene da afflāre, attraverso l'antico fallar: «soffiare verso qualcosa», «sfiorare col fiato», «fiutare». Qui il soffio è quello del fulmine: un giovane «colpito dalle armi del nonno»."
+   "dato_it": "Lo spagnolo hallar («trovare») viene da afflāre, attraverso l'antico fallar: «soffiare verso qualcosa», «sfiorare col fiato», «fiutare». Qui il soffio è quello del fulmine: un giovane «colpito dalle armi del nonno».",
+   "castellano": "hallar"
   },
   "chaos": {
    "antes": [
@@ -349,7 +373,8 @@
     "Aquí cháos es un abismo oscuro, no un desorden. En Ovidio ya es la masa revuelta de antes del mundo: de ahí, por el latín, nuestro caos."
    ],
    "dato": "Caos viene de χάος, que propiamente es «abertura»: el vacío inmenso que, según Hesíodo, fue lo primero de todo. Aquí los Titanes viven «más allá del Caos sombrío».",
-   "dato_it": "Caos viene da χάος, che propriamente è «apertura»: il vuoto immenso che, secondo Esiodo, fu la prima di tutte le cose. Qui i Titani abitano «al di là del Caos tenebroso»."
+   "dato_it": "Caos viene da χάος, che propriamente è «apertura»: il vuoto immenso che, secondo Esiodo, fu la prima di tutte le cose. Qui i Titani abitano «al di là del Caos tenebroso».",
+   "castellano": "caos"
   },
   "rostrum": {
    "antes": [
@@ -363,7 +388,8 @@
     "pero las jabalinas se le clavan en el pecho. Aquí rōstrum es el espolón. Nuestro rostro viene del hocico: ya en latín, en tono familiar o despectivo, se llamaba rōstrum a la cara de una persona."
    ],
    "dato": "Rostro viene de rōstrum, el pico del ave y el hocico; también el espolón de la nave. Los Rostra, la tribuna del Foro, se llamaban así por los espolones de naves enemigas que la adornaban. En castellano acabó siendo la cara.",
-   "dato_it": "Rostro viene da rōstrum, il becco dell'uccello e il muso; anche lo sperone della nave. I Rostra, la tribuna del Foro, si chiamavano così per gli speroni di navi nemiche che la ornavano."
+   "dato_it": "Rostro viene da rōstrum, il becco dell'uccello e il muso; anche lo sperone della nave. I Rostra, la tribuna del Foro, si chiamavano così per gli speroni di navi nemiche che la ornavano.",
+   "castellano": "rostro"
   },
   "theatron": {
    "antes": [
@@ -377,7 +403,8 @@
     "Aquí théatron es el público: poco antes, el mismo esclavo había hablado de los espectadores listos. Pasó al latín, y de ahí nuestro teatro."
    ],
    "dato": "Teatro viene de θέατρον, de θεᾶσθαι, «mirar»: el lugar desde donde se mira. Pero θέατρον era también el público mismo, y así lo usa Aristófanes: «el teatro es listo».",
-   "dato_it": "Teatro viene da θέατρον, da θεᾶσθαι, «guardare»: il luogo da cui si guarda. Ma θέατρον era anche il pubblico stesso, e così lo usa Aristofane: «il teatro è sveglio»."
+   "dato_it": "Teatro viene da θέατρον, da θεᾶσθαι, «guardare»: il luogo da cui si guarda. Ma θέατρον era anche il pubblico stesso, e così lo usa Aristofane: «il teatro è sveglio».",
+   "castellano": "teatro"
   },
   "infans": {
    "antes": [
@@ -391,7 +418,8 @@
     "Aquí īnfāns es Horacio niño: la palabra del que no habla ya nombraba al niño pequeño. De ahí nuestro infante."
    ],
    "dato": "Infante viene de infans: in- + fārī, «el que no habla». Era el niño que todavía no sabe hablar. Aquí es Horacio de pequeño: «niño valiente, no sin los dioses».",
-   "dato_it": "Infante viene da infans: in- + fārī, «colui che non parla». Era il bambino che ancora non sa parlare. Qui è Orazio da piccolo: «bambino coraggioso, non senza gli dèi»."
+   "dato_it": "Infante viene da infans: in- + fārī, «colui che non parla». Era il bambino che ancora non sa parlare. Qui è Orazio da piccolo: «bambino coraggioso, non senza gli dèi».",
+   "castellano": "infante"
   },
   "thesauros": {
    "antes": [
@@ -405,7 +433,8 @@
     "…que ahorra palabras: si dices algo malo, pronto oirás algo peor. Aquí thēsaurós es un tesoro guardado: la lengua que guarda sus palabras en vez de gastarlas. Pasó al latín, y de ahí nuestro tesoro."
    ],
    "dato": "Tesoro viene de θησαυρός, lo que se guarda y la cámara donde se guarda. Hesíodo dice cuál es el mejor: «el mejor tesoro entre los hombres es una lengua que ahorra palabras».",
-   "dato_it": "Tesoro viene da θησαυρός, ciò che si conserva e la camera dove lo si conserva. Esiodo dice qual è il migliore: «il miglior tesoro fra gli uomini è una lingua parsimoniosa»."
+   "dato_it": "Tesoro viene da θησαυρός, ciò che si conserva e la camera dove lo si conserva. Esiodo dice qual è il migliore: «il miglior tesoro fra gli uomini è una lingua parsimoniosa».",
+   "castellano": "tesoro"
   },
   "palatium": {
    "antes": [
@@ -419,7 +448,8 @@
     "y la hija de Evandro tuvo de Hércules al primer Fabio. Allí Palātium es todavía el monte. Augusto vivió en él, y la casa del emperador tomó su nombre: de ahí nuestro palacio."
    ],
    "dato": "Palacio viene de Palātium, el Palatino, una de las colinas de Roma. Augusto vivía allí, y desde entonces palātium fue la casa del príncipe. Aquí, en Silio Itálico, todavía es la colina entre zarzas.",
-   "dato_it": "Palazzo viene da Palātium, il Palatino, uno dei colli di Roma. Augusto viveva lì, e da allora palātium fu la casa del principe. Qui, in Silio Italico, è ancora il colle tra i rovi."
+   "dato_it": "Palazzo viene da Palātium, il Palatino, uno dei colli di Roma. Augusto viveva lì, e da allora palātium fu la casa del principe. Qui, in Silio Italico, è ancora il colle tra i rovi.",
+   "castellano": "palacio"
   },
   "kometes": {
    "antes": [
@@ -433,7 +463,8 @@
     "Y se rinde. Aquí komḗtēs es un espectador de pelo largo, a la moda de los jóvenes jinetes. Aristóteles ya llama así al astro con cabellera: de ahí, por el latín, nuestro cometa."
    ],
    "dato": "Cometa viene de κομήτης, «melenudo», de κόμη, «cabellera»: el astro con cola era el astro de pelo largo. Aristófanes todavía lo dice de un melenudo de carne y hueso.",
-   "dato_it": "Cometa viene da κομήτης, «chiomato», da κόμη, «chioma»: l'astro con la coda era l'astro dai capelli lunghi. Aristofane lo dice ancora di un capellone in carne e ossa."
+   "dato_it": "Cometa viene da κομήτης, «chiomato», da κόμη, «chioma»: l'astro con la coda era l'astro dai capelli lunghi. Aristofane lo dice ancora di un capellone in carne e ossa.",
+   "castellano": "cometa"
   },
   "ausculto": {
    "antes": [
@@ -447,7 +478,8 @@
     "Aquí auscultāre es lo que pide el que suplica: atención. En latín vulgar se decía ascultāre, y de ahí nuestro escuchar."
    ],
    "dato": "Escuchar viene de auscultāre, que el latín vulgar decía ascultāre: «oír con atención». Aquí, en Terencio, un hijo le ruega a su padre que lo escuche.",
-   "dato_it": "Ascoltare viene da auscultāre, che il latino volgare diceva ascultāre: «udire con attenzione». Qui, in Terenzio, un figlio prega il padre di ascoltarlo."
+   "dato_it": "Ascoltare viene da auscultāre, che il latino volgare diceva ascultāre: «udire con attenzione». Qui, in Terenzio, un figlio prega il padre di ascoltarlo.",
+   "castellano": "escuchar"
   },
   "krisis": {
    "antes": [
@@ -461,7 +493,8 @@
     "Y elige a Esquilo. Aquí krísis es el juicio que decide. En español, crisis también quiso decir juicio; y en medicina es el cambio brusco de una enfermedad, a mejor o a peor: el momento en que se decide."
    ],
    "dato": "Crisis viene de κρίσις, de κρίνειν, «separar», «decidir»: la decisión, el juicio. En las Ranas de Aristófanes, Dioniso tiene que decidir entre Esquilo y Eurípides: «este será vuestro juicio».",
-   "dato_it": "Crisi viene da κρίσις, da κρίνειν, «separare», «decidere»: la decisione, il giudizio. Nelle Rane di Aristofane, Dioniso deve decidere tra Eschilo ed Euripide: «questo sarà il vostro giudizio»."
+   "dato_it": "Crisi viene da κρίσις, da κρίνειν, «separare», «decidere»: la decisione, il giudizio. Nelle Rane di Aristofane, Dioniso deve decidere tra Eschilo ed Euripide: «questo sarà il vostro giudizio».",
+   "castellano": "crisis"
   },
   "volumen": {
    "antes": [
@@ -476,7 +509,8 @@
     "Aquí volūmina son los libros de Horacio, enrollados. Como una obra larga ocupaba varios rollos, volumen acabó nombrando cada tomo."
    ],
    "dato": "Volumen viene de volūmen, de volvere, «enrollar»: el libro antiguo era un rollo. Aquí Horacio manda a un tal Vinio a entregarle a Augusto unos rollos sellados.",
-   "dato_it": "Volume viene da volūmen, da volvere, «avvolgere»: il libro antico era un rotolo. Qui Orazio manda un certo Vinio a consegnare ad Augusto dei rotoli sigillati."
+   "dato_it": "Volume viene da volūmen, da volvere, «avvolgere»: il libro antico era un rotolo. Qui Orazio manda un certo Vinio a consegnare ad Augusto dei rotoli sigillati.",
+   "castellano": "volumen"
   },
   "votum": {
    "antes": [
@@ -490,7 +524,8 @@
     "Y los manda al fuego. Aquí vōtum es esa promesa. De vōtum vienen nuestro voto y, por su plural vōta, nuestra boda."
    ],
    "dato": "Boda viene de vōta, el plural de vōtum, «promesa hecha a los dioses». Aquí Catulo da por cumplido el voto que su amada hizo a Venus y a Cupido: quemar lo más escogido del peor poeta.",
-   "dato_it": "Lo spagnolo boda («nozze») viene da vōta, plurale di vōtum, «promessa fatta agli dèi», come l'italiano voto. Qui Catullo dà per sciolto il voto che la sua donna fece a Venere e a Cupido: bruciare gli scritti più scelti del peggior poeta."
+   "dato_it": "Lo spagnolo boda («nozze») viene da vōta, plurale di vōtum, «promessa fatta agli dèi», come l'italiano voto. Qui Catullo dà per sciolto il voto che la sua donna fece a Venere e a Cupido: bruciare gli scritti più scelti del peggior poeta.",
+   "castellano": "boda"
   },
   "fabulor": {
    "antes": [
@@ -504,7 +539,8 @@
     "Aquí no se cuenta ninguna fábula: fābulārī es hablar sin más. Cicerón no la usa; Plauto, a cada paso. Y de ella viene nuestro hablar."
    ],
    "dato": "Hablar viene de fābulārī, «conversar, charlar», de fābula, «lo que se cuenta». Plauto la usa a cada paso, y hasta con el infinitivo viejo fābulārier. Aquí, en el Pseudolo: «Estoy hablando. ¿Qué quieres?».",
-   "dato_it": "Lo spagnolo hablar («parlare») viene da fābulārī, «conversare, chiacchierare», da fābula, «ciò che si racconta». Plauto la usa di continuo, perfino con l'infinito arcaico fābulārier. Qui, nello Pseudolo: «Sto parlando. Che vuoi?»."
+   "dato_it": "Lo spagnolo hablar («parlare») viene da fābulārī, «conversare, chiacchierare», da fābula, «ciò che si racconta». Plauto la usa di continuo, perfino con l'infinito arcaico fābulārier. Qui, nello Pseudolo: «Sto parlando. Che vuoi?».",
+   "castellano": "hablar"
   },
   "stilus": {
    "antes": [
@@ -518,7 +554,8 @@
     "Es decir: borra. Ya los romanos pasaron del punzón a la manera de escribir: de ahí nuestro estilo."
    ],
    "dato": "Estilo viene de stilus, el punzón con que se escribía en las tablillas de cera; con el otro extremo, plano, se borraba. Por eso Horacio aconseja «dar vuelta al estilo» a menudo: borrar.",
-   "dato_it": "Stile viene da stilus, lo stilo con cui si scriveva sulle tavolette di cera; con l'altra estremità, piatta, si cancellava. Per questo Orazio consiglia di «girare lo stilo» spesso: cancellare."
+   "dato_it": "Stile viene da stilus, lo stilo con cui si scriveva sulle tavolette di cera; con l'altra estremità, piatta, si cancellava. Per questo Orazio consiglia di «girare lo stilo» spesso: cancellare.",
+   "castellano": "estilo"
   },
   "liber": {
    "antes": [
@@ -532,7 +569,8 @@
     "Aquí escribir es arar: el estilo, que era el punzón, abre surcos en la cera. Y liber ya es el libro, de donde viene el nuestro."
    ],
    "dato": "Libro viene de liber, que primero fue la corteza interior del árbol: los antiguos escribían sobre ella. Aquí Fedro anuncia su tercer libro, escrito «con el estilo de Esopo».",
-   "dato_it": "Libro viene da liber, che prima fu la corteccia interna dell'albero: gli antichi scrivevano su di essa. Qui Fedro annuncia il suo terzo libro, scritto «con lo stilo di Esopo»."
+   "dato_it": "Libro viene da liber, che prima fu la corteccia interna dell'albero: gli antichi scrivevano su di essa. Qui Fedro annuncia il suo terzo libro, scritto «con lo stilo di Esopo».",
+   "castellano": "libro"
   },
   "rivalis": {
    "antes": [
@@ -546,7 +584,8 @@
     "El soldado paga, y Fedria sigue con ella. Aquí rīvālis es el que quiere a la misma mujer. De ahí nuestro rival."
    ],
    "dato": "Rival viene de rīvālis, «del arroyo» (rīvus): rīvālēs eran los que sacaban agua del mismo arroyo, y podían reñir por ella. De ahí, los que quieren a la misma mujer. En el Eunuco, el parásito propone compartirla: «opino que hay que admitir al soldado como rival».",
-   "dato_it": "Rivale viene da rīvālis, «del ruscello» (rīvus): rīvālēs erano quelli che prendevano l'acqua dallo stesso ruscello, e potevano litigare per essa. Da qui, quelli che amano la stessa donna. Nell'Eunuco il parassita propone di dividerla: «sono del parere che si debba accettare il soldato come rivale»."
+   "dato_it": "Rivale viene da rīvālis, «del ruscello» (rīvus): rīvālēs erano quelli che prendevano l'acqua dallo stesso ruscello, e potevano litigare per essa. Da qui, quelli che amano la stessa donna. Nell'Eunuco il parassita propone di dividerla: «sono del parere che si debba accettare il soldato come rivale».",
+   "castellano": "rival"
   },
   "insula": {
    "antes": [
@@ -560,7 +599,8 @@
     "de Circe, la hija del Sol, que convertía a sus huéspedes en jabalíes y leones. Aquí insula es una isla de verdad. De ahí nuestra isla, que es también la manzana: rodeada de calles como de agua."
    ],
    "dato": "Isla viene de insula. En Roma la palabra nombraba también la casa de vecindad, la que se alquilaba por partes a varias familias, frente a la domus de los ricos.",
-   "dato_it": "Isola viene da insula. A Roma la parola indicava anche il caseggiato, quello che si affittava a parti a più famiglie, di contro alla domus dei ricchi."
+   "dato_it": "Isola viene da insula. A Roma la parola indicava anche il caseggiato, quello che si affittava a parti a più famiglie, di contro alla domus dei ricchi.",
+   "castellano": "isla"
   },
   "bellus": {
    "antes": [
@@ -574,7 +614,8 @@
     "Y remata: el que es un hombre lindo es un hombre pequeño. Aquí bellus es lo lindo, y Marcial lo opone a lo grande. De bellus viene nuestro bello."
    ],
    "dato": "Bello viene de bellus, que Prisciano explicaba como diminutivo de bonus: «buenecito», «lindo». Marcial le advierte aquí a Cotta que el que es bellus homo es un hombre pequeño.",
-   "dato_it": "Bello viene da bellus, che Prisciano spiegava come diminutivo di bonus: «buonino», «carino». Marziale avverte qui Cotta che chi è un bellus homo è un uomo piccolo."
+   "dato_it": "Bello viene da bellus, che Prisciano spiegava come diminutivo di bonus: «buonino», «carino». Marziale avverte qui Cotta che chi è un bellus homo è un uomo piccolo.",
+   "castellano": "bello"
   },
   "otium": {
    "antes": [
@@ -588,7 +629,8 @@
     "Gracias a ese dios, las vacas de Títiro andan sueltas y él toca lo que quiere: ōtia, en plural, es ese tiempo libre y en paz. De ōtium viene nuestro ocio; de negōtium, nuestro negocio."
    ],
    "dato": "Negocio viene del latín negōtium: nec + ōtium, «no-ocio». Ya lo explicaban así los romanos: negotium, quod non sit otium, «el negocio es lo que no es ocio».",
-   "dato_it": "Negozio viene dal latino negōtium: nec + ōtium, «non-ozio». Lo spiegavano già così i Romani: negotium, quod non sit otium, «il negozio è ciò che non è ozio»."
+   "dato_it": "Negozio viene dal latino negōtium: nec + ōtium, «non-ozio». Lo spiegavano già così i Romani: negotium, quod non sit otium, «il negozio è ciò che non è ozio».",
+   "castellano": "negocio"
   },
   "securus": {
    "antes": [
@@ -602,7 +644,8 @@
     "a los que aprovechan el tiempo, que nunca ha de volver. Aquí sēcūrus es «sin preocupaciones»; en otros textos, también «a salvo». De ahí nuestro seguro, «libre de riesgo»."
    ],
    "dato": "Seguro viene de sēcūrus: sē-, «sin», y cūra, «cuidado». Era el que no tiene preocupaciones, y también el descuidado. Séneca: «la quietud sin cuidados conoce a pocos».",
-   "dato_it": "Sicuro viene da sēcūrus: sē-, «senza», e cūra, «preoccupazione». Era chi non ha preoccupazioni, e anche il trascurato. Seneca: «la quiete senza affanni conosce pochi»."
+   "dato_it": "Sicuro viene da sēcūrus: sē-, «senza», e cūra, «preoccupazione». Era chi non ha preoccupazioni, e anche il trascurato. Seneca: «la quiete senza affanni conosce pochi».",
+   "castellano": "seguro"
   },
   "calculus": {
    "antes": [
@@ -616,7 +659,8 @@
     "Aquí calculus es la ficha del juego. Las piedrecitas de contar dieron nuestro cálculo; y los médicos llaman cálculo a la piedra del riñón o de la vejiga, como ya hacían los romanos."
    ],
    "dato": "Cálculo viene de calculus, «piedrecita»: con piedrecitas se contaba en el ábaco y se jugaba a un juego de tablero. Ovidio lo explica aquí: la ficha muere atrapada entre dos enemigas.",
-   "dato_it": "Calcolo viene da calculus, «sassolino»: con i sassolini si contava sull'abaco e si giocava a un gioco da tavolo. Ovidio lo spiega qui: la pedina muore presa tra due nemiche."
+   "dato_it": "Calcolo viene da calculus, «sassolino»: con i sassolini si contava sull'abaco e si giocava a un gioco da tavolo. Ovidio lo spiega qui: la pedina muore presa tra due nemiche.",
+   "castellano": "cálculo"
   },
   "luna": {
    "antes": [
@@ -630,7 +674,8 @@
     "por la medianoche y por Murena, el augur. Aquí la luna nueva es el principio del mes. Los romanos decían diēs Lūnae, «día de la Luna»: de ahí nuestro lunes."
    ],
    "dato": "Lunes es el día de la Luna: diēs Lūnae. Y Horacio brinda por ella: «sirve ya, por la luna nueva».",
-   "dato_it": "Lunedì è il giorno della Luna: diēs Lūnae. E Orazio brinda proprio a lei: «versa subito, per la luna nuova»."
+   "dato_it": "Lunedì è il giorno della Luna: diēs Lūnae. E Orazio brinda proprio a lei: «versa subito, per la luna nuova».",
+   "castellano": "lunes"
   },
   "casa": {
    "antes": [
@@ -644,7 +689,8 @@
     "Las cumbres reciben todos los vientos; en el valle rara vez cae un rayo. Aquí casa es la choza de los humildes, frente a las cumbres. Con los siglos, la palabra de la choza pasó a nombrar cualquier vivienda: nuestra casa."
    ],
    "dato": "Casa viene de casa, que en latín era la choza, la cabaña pobre. Séneca la elogia aquí: «la choza da una vejez sin cuidados».",
-   "dato_it": "Casa viene da casa, che in latino era la capanna, la casupola povera. Seneca qui la loda: «la capanna dà una vecchiaia senza affanni»."
+   "dato_it": "Casa viene da casa, che in latino era la capanna, la casupola povera. Seneca qui la loda: «la capanna dà una vecchiaia senza affanni».",
+   "castellano": "casa"
   },
   "senatus": {
    "antes": [
@@ -658,7 +704,8 @@
     "Senātus era eso, el consejo de los ancianos. Y de senātus viene nuestro senado."
    ],
    "dato": "Senado viene de senātus, de senex, «anciano»: el consejo de los viejos, como la γερουσία griega. En los Fastos de Ovidio lo dice la musa Urania: el nombre del senado venía de la edad.",
-   "dato_it": "Senato viene da senātus, da senex, «vecchio»: il consiglio degli anziani, come la γερουσία greca. Nei Fasti di Ovidio lo dice la musa Urania: il nome del senato veniva dall'età."
+   "dato_it": "Senato viene da senātus, da senex, «vecchio»: il consiglio degli anziani, come la γερουσία greca. Nei Fasti di Ovidio lo dice la musa Urania: il nome del senato veniva dall'età.",
+   "castellano": "senado"
   },
   "villa": {
    "antes": [
@@ -673,7 +720,8 @@
     "Esas villas eran casas de campo. El villano fue el vecino no noble de una villa; hoy, también el ruin y el malo de las películas."
    ],
    "dato": "Villa era en latín la casa de campo. De villa salió el latín tardío villānus, y de ahí villano. Ausonio ve aquí los tejados de las villas asomados a las orillas del Mosela.",
-   "dato_it": "Villa era in latino la casa di campagna. Da villa venne il latino tardo villānus, e da qui villano. Ausonio vede qui i tetti delle ville affacciati sulle rive della Mosella."
+   "dato_it": "Villa era in latino la casa di campagna. Da villa venne il latino tardo villānus, e da qui villano. Ausonio vede qui i tetti delle ville affacciati sulle rive della Mosella.",
+   "castellano": "villano"
   },
   "mundus": {
    "antes": [
@@ -687,7 +735,8 @@
     "Aquí mundus es el cielo, el universo ordenado: de ahí, nuestro mundo. Y de kósmos, cosmos y cosmético."
    ],
    "dato": "Mundo viene de mundus, que el latín calcó del griego κόσμος. Como κόσμος, mundus era también el adorno, el aderezo de la mujer. Aquí, en Séneca, el cielo entero se detiene.",
-   "dato_it": "Mondo viene da mundus, che il latino ricalcò sul greco κόσμος. Come κόσμος, mundus era anche l'ornamento, gli abbellimenti della donna. Qui, in Seneca, il cielo intero si ferma."
+   "dato_it": "Mondo viene da mundus, che il latino ricalcò sul greco κόσμος. Come κόσμος, mundus era anche l'ornamento, gli abbellimenti della donna. Qui, in Seneca, il cielo intero si ferma.",
+   "castellano": "mundo"
   },
   "comedo": {
    "antes": [
@@ -702,7 +751,8 @@
     "Aquí comerse es derrochar la hacienda paterna. De comedere viene nuestro comer, y en español también uno se come los ahorros."
    ],
    "dato": "Comer viene de comedere, «comérselo todo»: com- + edere, «comer». Plauto: «¿pues no se comió lo que tenía y lo que no tenía?».",
-   "dato_it": "Lo spagnolo comer («mangiare») viene da comedere, «mangiarsi tutto»: com- + edere, «mangiare». Plauto: «non s'è forse mangiato quel che aveva e quel che non aveva?»."
+   "dato_it": "Lo spagnolo comer («mangiare») viene da comedere, «mangiarsi tutto»: com- + edere, «mangiare». Plauto: «non s'è forse mangiato quel che aveva e quel che non aveva?».",
+   "castellano": "comer"
   },
   "pontifex": {
    "antes": [
@@ -716,7 +766,8 @@
     "Lo mismo, contesta, que las muñecas que una doncella regala a Venus: un juguete. A los dioses hay que darles un alma justa. En Persio, pontifex es el sacerdote romano; en latín tardío, el obispo; de ahí, el papa."
    ],
    "dato": "Pontífice viene de pontifex, de pons y facere: «el que hace puentes». Ya los romanos dudaban del porqué; Escévola, pontífice máximo, lo sacaba de posse y facere. Persio: «decid, pontífices: ¿qué hace el oro en lo sagrado?».",
-   "dato_it": "Pontefice viene da pontifex, da pons e facere: «colui che fa i ponti». Già i Romani ne dubitavano; Scevola, pontefice massimo, lo faceva venire da posse e facere. Persio: «ditemi, pontefici: che ci fa l'oro nelle cose sacre?»."
+   "dato_it": "Pontefice viene da pontifex, da pons e facere: «colui che fa i ponti». Già i Romani ne dubitavano; Scevola, pontefice massimo, lo faceva venire da posse e facere. Persio: «ditemi, pontefici: che ci fa l'oro nelle cose sacre?».",
+   "castellano": "pontífice"
   },
   "pupula": {
    "antes": [
@@ -730,7 +781,8 @@
     "¿Por qué niña? En los ojos del otro te ves en pequeño, como una muñeca. Igual en griego: en Platón, a esa imagen del que mira la llaman kórē, «muchacha». Y de pupilla, palabra hermana de pūpula, viene nuestra pupila."
    ],
    "dato": "La pupila es la «niña» del ojo, y en latín pasaba lo mismo: pūpula y pupilla eran «niña, muñequita» y también la pupila. Lucrecio la nombra aquí hablando de cómo se ven los colores.",
-   "dato_it": "La pupilla è la «bambina» dell'occhio, e in latino era lo stesso: pūpula e pupilla erano «bambina, bambolina» e anche la pupilla. Lucrezio la nomina qui parlando di come si vedono i colori."
+   "dato_it": "La pupilla è la «bambina» dell'occhio, e in latino era lo stesso: pūpula e pupilla erano «bambina, bambolina» e anche la pupilla. Lucrezio la nomina qui parlando di come si vedono i colori.",
+   "castellano": "pupila"
   },
   "speculum": {
    "antes": [
@@ -744,7 +796,8 @@
     "La criada le pide que se limpie las manos: el espejo es de plata, y en latín plata también es dinero. Si le huelen a plata, el amante sospechará que le han pagado. De speculum viene nuestro espejo."
    ],
    "dato": "Espejo viene de speculum, de specere, «mirar»: aquello en que uno se ve. Ya lo explicaba Varrón: speculum a speciendo. Aquí, en Plauto, la joven le devuelve el espejo a su criada.",
-   "dato_it": "Specchio viene da speculum, da specere, «guardare»: ciò in cui ci si vede. Lo spiegava già Varrone: speculum a speciendo. Qui, in Plauto, la giovane rende lo specchio all'ancella."
+   "dato_it": "Specchio viene da speculum, da specere, «guardare»: ciò in cui ci si vede. Lo spiegava già Varrone: speculum a speciendo. Qui, in Plauto, la giovane rende lo specchio all'ancella.",
+   "castellano": "espejo"
   },
   "lupa": {
    "antes": [
@@ -758,7 +811,8 @@
     "Livio cuenta que, según algunos, la loba era Larentia, la esposa del pastor que los crió: los pastores la llamaban lupa porque se prostituía, y de ahí nació la leyenda. De lupa vienen nuestra loba y nuestro lupanar, el burdel."
    ],
    "dato": "Lupa era la loba, como la que amamantó a Rómulo y Remo, y también la prostituta: de ahí lupānar, el burdel. Aquí, en el escudo de Eneas, la loba recostada con los gemelos.",
-   "dato_it": "Lupa era la lupa, come quella che allattò Romolo e Remo, e anche la prostituta: da qui lupānar, il lupanare. Qui, sullo scudo di Enea, la lupa sdraiata con i gemelli."
+   "dato_it": "Lupa era la lupa, come quella che allattò Romolo e Remo, e anche la prostituta: da qui lupānar, il lupanare. Qui, sullo scudo di Enea, la lupa sdraiata con i gemelli.",
+   "castellano": "lupanar"
   },
   "focus": {
    "antes": [
@@ -772,7 +826,8 @@
     "En latín clásico, el fuego era ignis. Isidoro, siguiendo a Varrón, lo explica: el fuego es la llama misma; focus, lo que la mantiene viva. De focus, el sitio del fuego, salió nuestro fuego; y también foco, fogón y, por un derivado, hogar."
    ],
    "dato": "Fuego viene de focus, que en latín era el hogar, el fogón: «el fuego es la llama misma», explica Isidoro siguiendo a Varrón, y focus lo que la guarda. Horacio, con el Soracte nevado: «deshaz el frío echando leña al hogar».",
-   "dato_it": "Fuoco viene da focus, che in latino era il focolare: «il fuoco è la fiamma stessa», spiega Isidoro sulla scia di Varrone, e focus ciò che la custodisce. Orazio, col Soratte innevato: «sciogli il freddo mettendo legna sul focolare»."
+   "dato_it": "Fuoco viene da focus, che in latino era il focolare: «il fuoco è la fiamma stessa», spiega Isidoro sulla scia di Varrone, e focus ciò che la custodisce. Orazio, col Soratte innevato: «sciogli il freddo mettendo legna sul focolare».",
+   "castellano": "fuego"
   },
   "hostis": {
    "antes": [
@@ -787,7 +842,8 @@
     "Antes de ser el enemigo, hostis fue el extranjero: Cicerón recuerda que así llamaban los antiguos al forastero. De hostis viene nuestra hueste: en el latín tardío, hostis pasó a nombrar también al ejército. Y de su adjetivo, hostīlis, nuestro hostil."
    ],
    "dato": "Hueste viene de hostis, «enemigo»; pero en el latín antiguo hostis era el extranjero, como recuerda Cicerón. Ovidio desea aquí lo peor a sus enemigos: «¡que les toque una vida austera!».",
-   "dato_it": "Lo spagnolo hueste («schiera») viene da hostis, «nemico»; ma nel latino antico hostis era lo straniero, come ricorda Cicerone. Ovidio augura qui il peggio ai suoi nemici: «che tocchi loro una vita austera!»."
+   "dato_it": "Lo spagnolo hueste («schiera») viene da hostis, «nemico»; ma nel latino antico hostis era lo straniero, come ricorda Cicerone. Ovidio augura qui il peggio ai suoi nemici: «che tocchi loro una vita austera!».",
+   "castellano": "hueste"
   },
   "quaero": {
    "antes": [
@@ -801,7 +857,8 @@
     "Pero Erotio ya le había dado el manto al gemelo de Menecmo, creyendo que era él, y le cierra la puerta. De quaerere, «buscar» y «pedir», viene nuestro querer, que acabó por significar desear y amar."
    ],
    "dato": "Querer viene de quaerere, que en latín era «buscar», «pedir»; en castellano pasó a desear y a amar. Plauto: «¿quién me busca aquí?».",
-   "dato_it": "Chiedere viene da quaerere, che in latino era «cercare», «domandare»; e da lì viene anche lo spagnolo querer, «volere», «amare». Plauto: «chi mi cerca qui?»."
+   "dato_it": "Chiedere viene da quaerere, che in latino era «cercare», «domandare»; e da lì viene anche lo spagnolo querer, «volere», «amare». Plauto: «chi mi cerca qui?».",
+   "castellano": "querer"
   },
   "alumnus": {
    "antes": [
@@ -815,7 +872,8 @@
     "Los había parido: eran sus alumni, sus criaturas. Cicerón llama ya Platonis alumni a los discípulos de Platón. De ahí nuestro alumno."
    ],
    "dato": "Alumno viene de alumnus, de alere, «alimentar»: el que alguien cría y alimenta, el hijo de crianza; luego, el discípulo.",
-   "dato_it": "Alunno viene da alumnus, da alere, «nutrire»: colui che qualcuno alleva e nutre come un figlio; poi, il discepolo."
+   "dato_it": "Alunno viene da alumnus, da alere, «nutrire»: colui che qualcuno alleva e nutre come un figlio; poi, il discepolo.",
+   "castellano": "alumno"
   },
   "parabola": {
    "antes": [
@@ -829,7 +887,8 @@
     "En el latín tardío pasó a ser también lo que uno dice: de ahí, por la vía popular, nuestra palabra. Por la vía culta, con su sentido de los Evangelios, nos llegó parábola."
    ],
    "dato": "Palabra viene de parabola, «comparación», que el latín tardío usó para los proverbios y las parábolas. Así empieza el libro de los Proverbios en la Vulgata: «Parábolas de Salomón, hijo de David».",
-   "dato_it": "Parola viene da parabola, «paragone», che il latino tardo usò per i proverbi e le parabole. Così comincia il libro dei Proverbi nella Vulgata: «Parabole di Salomone, figlio di Davide»."
+   "dato_it": "Parola viene da parabola, «paragone», che il latino tardo usò per i proverbi e le parabole. Così comincia il libro dei Proverbi nella Vulgata: «Parabole di Salomone, figlio di Davide».",
+   "castellano": "palabra"
   },
   "moneta": {
    "antes": [
@@ -843,7 +902,8 @@
     "En el templo de Moneta se acuñaba el dinero, y moneta acabó siendo el dinero mismo. De ahí nuestra moneda."
    ],
    "dato": "Moneda viene de Monēta, sobrenombre de Juno: en su templo de Roma se acuñaba el dinero. Ovidio la nombra aquí: «por donde la alta Moneta alza sus gradas».",
-   "dato_it": "Moneta viene da Monēta, soprannome di Giunone: nel suo tempio a Roma si coniava il denaro. Ovidio la nomina qui: «dove l'alta Moneta innalza i suoi gradini»."
+   "dato_it": "Moneta viene da Monēta, soprannome di Giunone: nel suo tempio a Roma si coniava il denaro. Ovidio la nomina qui: «dove l'alta Moneta innalza i suoi gradini».",
+   "castellano": "moneda"
   },
   "salus": {
    "antes": [
@@ -857,7 +917,8 @@
     "Olimpión contesta: «Con hambre, y nada saludable». Aquí salūs es un requiebro, como «vida mía». Y los romanos se mandaban salūtem, «salud», al empezar una carta. De salūs vienen salud, saludar y saludo."
    ],
    "dato": "Salud viene de salūs, «buen estado, salvación»; y saludar, de salūtāre: saludar era desearle a otro la salud. Plauto la usa como requiebro: «¿qué tal, salud mía?».",
-   "dato_it": "Salute viene da salūs, «buono stato, salvezza»; e salutare, da salūtāre: salutare era augurare all'altro la salute. Plauto la usa come vezzeggiativo: «come stai, salute mia?»."
+   "dato_it": "Salute viene da salūs, «buono stato, salvezza»; e salutare, da salūtāre: salutare era augurare all'altro la salute. Plauto la usa come vezzeggiativo: «come stai, salute mia?».",
+   "castellano": "salud"
   },
   "sinister": {
    "antes": [
@@ -871,7 +932,8 @@
     "Aquí sinister es «funesto»: así lo usan los poetas. Pero en los augurios romanos la izquierda era propicia: según Varrón, el augur miraba al sur y tenía a la izquierda el oriente, el lado de la suerte; los griegos miraban al norte y lo tenían a la derecha. De sinister viene siniestro: izquierdo y funesto."
    ],
    "dato": "Siniestro viene de sinister, «izquierdo». En los augurios romanos la izquierda era de buen agüero: miraban al sur, y el oriente les quedaba a la izquierda; los griegos, al revés. Los poetas la hicieron funesta.",
-   "dato_it": "Sinistro viene da sinister, «di sinistra». Negli auspici romani la sinistra era di buon augurio: guardavano a sud, e l'oriente restava a sinistra; i Greci, al contrario. I poeti la resero funesta."
+   "dato_it": "Sinistro viene da sinister, «di sinistra». Negli auspici romani la sinistra era di buon augurio: guardavano a sud, e l'oriente restava a sinistra; i Greci, al contrario. I poeti la resero funesta.",
+   "castellano": "siniestro"
   },
   "formosus": {
    "antes": [
@@ -885,7 +947,8 @@
     "Y, solo, les canta a los montes y a los bosques. De formōsus viene nuestro hermoso: la f inicial latina se volvió h, igual que en horma, que viene del latín forma."
    ],
    "dato": "Hermoso viene de formōsus, «de buena forma», de forma, «figura». Así empieza la segunda égloga de Virgilio: «el pastor Coridón ardía por el hermoso Alexis».",
-   "dato_it": "Lo spagnolo hermoso («bello») viene da formōsus, «di bella forma», da forma, «figura». Così comincia la seconda egloga di Virgilio: «il pastore Coridone ardeva per il bell'Alessi»."
+   "dato_it": "Lo spagnolo hermoso («bello») viene da formōsus, «di bella forma», da forma, «figura». Così comincia la seconda egloga di Virgilio: «il pastore Coridone ardeva per il bell'Alessi».",
+   "castellano": "hermoso"
   },
   "colloco": {
    "antes": [
@@ -899,7 +962,8 @@
     "Es decir, acostadla en el lecho. Collocāre era la palabra propia: lo dice Donato, un gramático antiguo, comentando a Terencio, y añade que corresponde a las madrinas. Por la vía culta, collocāre nos dio colocar; por la popular, colgar."
    ],
    "dato": "Colocar y colgar son la misma palabra latina, collocāre, «poner en su sitio». En el canto de bodas de Catulo es acostar a la novia: «colocad a la muchachita».",
-   "dato_it": "Collocare e lo spagnolo colgar («appendere») sono la stessa parola latina, collocāre, «mettere al suo posto». Nel canto nuziale di Catullo è coricare la sposa: «collocate la fanciullina»."
+   "dato_it": "Collocare e lo spagnolo colgar («appendere») sono la stessa parola latina, collocāre, «mettere al suo posto». Nel canto nuziale di Catullo è coricare la sposa: «collocate la fanciullina».",
+   "castellano": "colocar"
   },
   "vulgus": {
    "antes": [
@@ -913,7 +977,8 @@
     "La gente corriente quiere al amigo mientras le sirve. De vulgus vienen vulgo y vulgar; de divulgāre, «extender entre la gente», divulgar; y la Vulgata, la Biblia latina que se remonta a san Jerónimo, es la vulgāta, la «divulgada», la de uso común."
    ],
    "dato": "Vulgo y vulgar vienen de vulgus, «la gente común, la multitud». Ovidio, desde el destierro: «el vulgo aprecia las amistades por lo que rinden».",
-   "dato_it": "Volgo e volgare vengono da vulgus, «la gente comune, la moltitudine». Ovidio, dall'esilio: «il volgo apprezza le amicizie per quel che rendono»."
+   "dato_it": "Volgo e volgare vengono da vulgus, «la gente comune, la moltitudine». Ovidio, dall'esilio: «il volgo apprezza le amicizie per quel che rendono».",
+   "castellano": "vulgar"
   },
   "computo": {
    "antes": [
@@ -927,7 +992,8 @@
     "Computāre era sumar, echar la cuenta; Palestrión la echa con los dedos. Por la vía popular nos dio contar; por la culta, computar. Contar acabó significando también narrar; y de compŭtus, «la cuenta», viene nuestro cuento."
    ],
    "dato": "Contar viene de computāre, «sumar, echar cuentas», y de la misma palabra viene computar. Plauto pinta aquí a un esclavo que piensa: «hace la cuenta con los dedos de la derecha, se golpea el muslo».",
-   "dato_it": "Contare viene da computāre, «sommare, fare i conti», come computare. Plauto dipinge qui uno schiavo che pensa: «fa il conto con le dita della destra, si batte la coscia»."
+   "dato_it": "Contare viene da computāre, «sommare, fare i conti», come computare. Plauto dipinge qui uno schiavo che pensa: «fa il conto con le dita della destra, si batte la coscia».",
+   "castellano": "contar"
   },
   "magister": {
    "antes": [
@@ -941,7 +1007,8 @@
     "Aquí magister es el nuevo piloto. Su gemelo es minister, de minus, «menos»: el que sirve. Magister era también el que enseña: de ahí nuestro maestro; de minister, ministro, que en latín era el criado."
    ],
    "dato": "Maestro viene de magister, y ministro de minister: los dos son comparativos, de magis, «más», y de minus, «menos». El magister manda; el minister sirve. Aquí es el piloto sin experiencia que tomó el timón de la nave Argo cuando murió Tifis.",
-   "dato_it": "Maestro viene da magister, e ministro da minister: sono due comparativi, da magis, «più», e da minus, «meno». Il magister comanda; il minister serve. Qui è il pilota senza esperienza che prese il timone della nave Argo alla morte di Tifi."
+   "dato_it": "Maestro viene da magister, e ministro da minister: sono due comparativi, da magis, «più», e da minus, «meno». Il magister comanda; il minister serve. Qui è il pilota senza esperienza che prese il timone della nave Argo alla morte di Tifi.",
+   "castellano": "maestro"
   },
   "plico": {
    "antes": [
@@ -955,7 +1022,8 @@
     "Ahí plicāre es plegarse la serpiente. Su compuesto applicāre se decía de la nave que se arrima a la orilla: de ahí le viene a llegar su sentido, con la pl hecha ll, como plōrāre dio llorar y plēnus, lleno. Plegar guardó la pl."
    ],
    "dato": "Llegar viene de plicāre, «plegar»; y el latín ya decía applicāre de la nave que se arrima a la orilla. Virgilio: la serpiente herida «plegándose sobre sus propios miembros».",
-   "dato_it": "Lo spagnolo llegar («arrivare») viene da plicāre, «piegare», come l'italiano piegare; e il latino diceva già applicāre della nave che approda. Virgilio: il serpente ferito «che si piega sulle sue membra»."
+   "dato_it": "Lo spagnolo llegar («arrivare») viene da plicāre, «piegare», come l'italiano piegare; e il latino diceva già applicāre della nave che approda. Virgilio: il serpente ferito «che si piega sulle sue membra».",
+   "castellano": "llegar"
   },
   "caballus": {
    "antes": [
@@ -969,7 +1037,8 @@
     "Le dijo lo que era. Horacio usa caballus, la palabra llana de la conversación. Esa palabra humilde ganó: de caballus viene nuestro caballo. De equus nos quedan palabras cultas, como ecuestre. Su femenino, equa, dio yegua."
    ],
    "dato": "Caballo viene de caballus, que en latín era el jamelgo, el caballo de carga. Horacio niega aquí que pasee sus tierras «en un caballo de Apulia».",
-   "dato_it": "Cavallo viene da caballus, che in latino era il ronzino, il cavallo da soma. Orazio nega qui di girare per le sue terre «su un cavallo di Puglia»."
+   "dato_it": "Cavallo viene da caballus, che in latino era il ronzino, il cavallo da soma. Orazio nega qui di girare per le sue terre «su un cavallo di Puglia».",
+   "castellano": "caballo"
   },
   "civitas": {
    "antes": [
@@ -983,7 +1052,443 @@
     "y Pisístrato se hizo tirano. Aquí «la ciudad» son los ciudadanos de Atenas; las casas y las calles eran urbs. Con el tiempo, cīvitās pasó a ser la ciudad misma: de ahí nuestra ciudad."
    ],
    "dato": "Ciudad viene de cīvitās, que primero fue el conjunto de los ciudadanos (cīvēs) y la ciudadanía; luego, la ciudad. Fedro, antes de la fábula de las ranas que pidieron rey: «la libertad sin freno revolvió la ciudad».",
-   "dato_it": "Città viene da cīvitās, che prima fu l'insieme dei cittadini (cīvēs) e la cittadinanza; poi, la città. Fedro, prima della favola delle rane che chiesero un re: «la libertà sfrenata sconvolse la città»."
+   "dato_it": "Città viene da cīvitās, che prima fu l'insieme dei cittadini (cīvēs) e la cittadinanza; poi, la città. Fedro, prima della favola delle rane che chiesero un re: «la libertà sfrenata sconvolse la città».",
+   "castellano": "ciudad"
+  },
+  "spathe": {
+   "antes": [
+    "Una espada y una espátula se parecen poco. En griego tenían el mismo nombre.",
+    "Spáthē es la palabra del día de Carmina. Era la paleta plana con que se aprieta la trama en el telar.",
+    "En Las coéforas de Esquilo, Orestes se presenta ante su hermana Electra junto a la tumba de su padre. Ella lo toma por un extranjero que la engaña. Él le recuerda el mechón de pelo y las huellas que ella acaba de encontrar, y le enseña una tela que ella misma tejió: «Mira esta tela, obra de tu mano,»"
+   ],
+   "verso": "σπάθης τε πληγὰς ἠδὲ θήρειον γραφήν.",
+   "traduccion": "«los golpes de la espátula y el dibujo de fieras.»",
+   "despues": [
+    "Y Electra lo reconoce: «hermano fiel», lo llama. Aquí spáthē es la herramienta del telar: los golpes con que Electra apretó la trama siguen en la tela. La palabra nombraba también la hoja ancha de la espada; pasó al latín como spatha, y de ahí nuestra espada. De su diminutivo latino, spathula, viene la espátula."
+   ],
+   "dato": "Espada viene de σπάθη, que era la paleta plana con que el tejedor aprieta la trama en el telar, y también la hoja ancha de la espada. De su diminutivo latino, spathula, sale espátula. Aquí, en Esquilo, Orestes enseña a Electra una tela tejida por ella: «los golpes de la espátula y el dibujo de fieras».",
+   "dato_it": "Spada viene da σπάθη, la spatola piatta con cui il tessitore batte la trama nel telaio, e anche la lama larga della spada. Dal suo diminutivo latino, spathula, viene spatola. Qui, in Eschilo, Oreste mostra a Elettra un tessuto fatto da lei: «i colpi della spatola e il disegno di fiere».",
+   "castellano": "espada"
+  },
+  "stomachos": {
+   "antes": [
+    "El estómago está lejos de la boca. Su nombre, no tanto.",
+    "Stómachos es la palabra del día de Carmina. Viene de stóma, «boca».",
+    "En el canto tercero de la Ilíada, griegos y troyanos sellan un pacto: Paris y Menelao lucharán en duelo por Helena y sus riquezas. Agamenón corta pelo de las cabezas de los corderos, alza las manos y pide a Zeus, al Sol, a los ríos y a la tierra que sean testigos. Termina su plegaria:"
+   ],
+   "verso": "ἦ, καὶ ἀπὸ στομάχους ἀρνῶν τάμε νηλέϊ χαλκῷ·",
+   "traduccion": "«Dijo, y con el bronce despiadado les cortó la garganta a los corderos.»",
+   "despues": [
+    "Aquí stómachos es la garganta: la abertura que su nombre compara con una boca. Sólo en griego tardío pasó a nombrar la boca del estómago y el estómago mismo; el latín lo tomó como stomachus, y de ahí nuestro estómago."
+   ],
+   "dato": "Estómago viene de στόμαχος, de στόμα, «boca»: era la boca de un órgano, la garganta. Sólo en griego tardío pasó a nombrar el estómago. Aquí, en la Ilíada, Agamenón degüella los corderos del juramento: les corta la garganta.",
+   "dato_it": "Stomaco viene da στόμαχος, da στόμα, «bocca»: era la bocca di un organo, la gola. Solo nel greco tardo passò a indicare lo stomaco. Qui, nell'Iliade, Agamennone sgozza gli agnelli del giuramento: taglia loro la gola.",
+   "castellano": "estómago"
+  },
+  "kentron": {
+   "antes": [
+    "El centro de un círculo y el aguijón de una abeja se llamaban igual en griego.",
+    "Kéntron es la palabra del día de Carmina. Era cualquier punta afilada: el aguijón, la aguijada con que se pincha a los bueyes.",
+    "En Las bacantes de Eurípides, Dioniso ha llegado a Tebas con figura de mortal. El rey Penteo no sabe quién es: lo encadenó, el extranjero se escapó, y ahora el rey quiere marchar con su ejército contra las bacantes. El extranjero le aconseja no levantar las armas contra un dios. Penteo lo amenaza, y él contesta: «Yo le ofrecería sacrificios antes que, enfurecido,»"
+   ],
+   "verso": "πρὸς κέντρα λακτίζοιμι θνητὸς ὢν θεῷ.",
+   "traduccion": "«dar coces contra el aguijón, mortal contra un dios.»",
+   "despues": [
+    "Aquí kéntron es la aguijada: el buey que cocea contra ella sólo consigue herirse. Kéntron era también la punta fija del compás, la que se apoya mientras la otra traza el círculo; de ahí, el centro del círculo. Por el latín centrum llegó a nuestro centro."
+   ],
+   "dato": "Centro viene de κέντρον, que era el aguijón, la aguijada de los bueyes, y también la punta fija del compás: el centro del círculo. Aquí, en Las bacantes, Dioniso, con figura de mortal, dice que antes ofrecería sacrificios que «dar coces contra el aguijón». El refrán está también en Esquilo y en los Hechos de los Apóstoles.",
+   "dato_it": "Centro viene da κέντρον, che era il pungiglione, il pungolo dei buoi, e anche la punta fissa del compasso: il centro del cerchio. Qui, nelle Baccanti, Dioniso, in forma di mortale, dice che piuttosto offrirebbe sacrifici che «tirare calci contro il pungolo». Il proverbio è anche in Eschilo e negli Atti degli Apostoli.",
+   "castellano": "centro"
+  },
+  "eleemosyne": {
+   "antes": [
+    "Una limosna no siempre fue dinero. En griego, la palabra era compasión.",
+    "Eleēmosýnē es la palabra del día de Carmina. Viene de eleḗmōn, «compasivo», de la familia de éleos, «compasión».",
+    "En el Evangelio de Mateo, Jesús sube al monte y enseña a sus discípulos. Les dice que no hagan el bien para que los vean: cuando den limosna, que no lo pregonen a son de trompeta, como hacen los hipócritas en las sinagogas y en las calles. Y sigue:"
+   ],
+   "verso": "σοῦ δὲ ποιοῦντος ἐλεημοσύνην μὴ γνώτω ἡ ἀριστερά σου τί ποιεῖ ἡ δεξιά σου,",
+   "traduccion": "«Tú, en cambio, cuando des limosna, que no sepa tu izquierda lo que hace tu derecha,»",
+   "despues": [
+    "para que tu limosna quede en secreto. Aquí eleēmosýnē ya es la limosna: lo que se da por compasión. El latín tardío la tomó como eleemosyna y, perdiendo sílabas por el camino, llegó a nuestra limosna."
+   ],
+   "dato": "Limosna viene de ἐλεημοσύνη, «compasión», de ἐλεήμων, «compasivo», de la familia de ἔλεος, «piedad». En el griego de los Evangelios ya es lo que se da por compasión: aquí, en Mateo, «que no sepa tu izquierda lo que hace tu derecha».",
+   "dato_it": "Elemosina viene da ἐλεημοσύνη, «compassione», da ἐλεήμων, «compassionevole», della famiglia di ἔλεος, «pietà». Nel greco dei Vangeli è già ciò che si dà per compassione: qui, in Matteo, «non sappia la tua sinistra ciò che fa la tua destra».",
+   "castellano": "limosna"
+  },
+  "eros": {
+   "antes": [
+    "Erótico viene del nombre de un dios.",
+    "Érōs es la palabra del día de Carmina: el amor, el deseo, y también el dios que lo encarna.",
+    "En las Traquinias de Sófocles, Licas, el enviado de Heracles, ha traído a casa a una cautiva. Un mensajero descubre la verdad: Heracles arrasó una ciudad por amor a ella, a Yole. Licas lo niega. Deyanira, la mujer de Heracles, le pide que no le oculte nada: ella sabe que nadie se alegra siempre con lo mismo."
+   ],
+   "verso": "Ἔρωτι μέν νυν ὅστις ἀντανίσταται",
+   "traduccion": "«Pues bien, quien se alza contra Eros»",
+   "despues": [
+    "como un púgil, cuerpo a cuerpo, no está en su juicio: Eros manda hasta en los dioses como quiere, y en ella también. Aquí Érōs es el dios, y a la vez la pasión de Heracles por Yole: una fuerza a la que nadie resiste. De érōs salió el adjetivo erōtikós, «amoroso», que por el latín eroticus llegó a nuestro erótico."
+   ],
+   "dato": "Erótico viene de ἐρωτικός, «amoroso», derivado de ἔρως: el amor, el deseo, y también Eros, el dios que lo encarna. Aquí, en las Traquinias de Sófocles, Deyanira dice que no está en su juicio «quien se alza contra Eros».",
+   "dato_it": "Erotico viene dal latino tardo eroticus, e questo da ἐρωτικός, «amoroso», derivato di ἔρως: l'amore, il desiderio, e anche Eros, il dio che lo incarna. Qui, nelle Trachinie di Sofocle, Deianira dice che non è in senno «chi si leva contro Eros».",
+   "castellano": "erótico"
+  },
+  "symbolon": {
+   "antes": [
+    "En griego, un símbolo podía ser algo muy concreto: una contraseña, una señal convenida.",
+    "Sýmbolon es la palabra del día de Carmina. Viene de symbállein, «juntar».",
+    "El Agamenón de Esquilo empieza de noche, en el tejado del palacio de los Atridas. Un vigía lleva un año echado allí, como un perro, mirando las estrellas. Pide a los dioses que se acabe su fatiga, y explica qué espera:"
+   ],
+   "verso": "καὶ νῦν φυλάσσω λαμπάδος τό σύμβολον,",
+   "traduccion": "«Y ahora vigilo la señal de la antorcha,»",
+   "despues": [
+    "el resplandor del fuego que traerá de Troya la noticia de su caída. Aquí sýmbolon es la señal convenida: cuando se vea el fuego, Troya habrá caído. Sýmbolon era también la tésera partida en dos: cada uno guardaba una mitad, y al juntarlas se reconocían. En general, era la señal por la que se reconoce algo; por el latín llegó a nuestro símbolo, lo que representa otra cosa."
+   ],
+   "dato": "Símbolo viene de σύμβολον, de συμβάλλειν, «juntar»: la tésera partida en dos, cada mitad en manos de una persona, y en general la señal por la que se reconoce algo. Aquí, en el Agamenón de Esquilo, el vigía espera «la señal de la antorcha».",
+   "dato_it": "Simbolo viene da σύμβολον, da συμβάλλειν, «mettere insieme»: la tessera spezzata in due, ogni metà nelle mani di una persona, e in generale il segno da cui si riconosce qualcosa. Qui, nell'Agamennone di Eschilo, la sentinella aspetta «il segnale della fiaccola».",
+   "castellano": "símbolo"
+  },
+  "elektron": {
+   "antes": [
+    "La electricidad lleva dentro el nombre griego del ámbar.",
+    "Ḗlektron es la palabra del día de Carmina: el ámbar, y también una aleación de oro y plata.",
+    "En el canto cuarto de la Odisea, Telémaco, el hijo de Ulises, llega con el hijo de Néstor al palacio de Menelao, en Esparta. Después de comer, acerca la cabeza a su compañero para que no lo oigan los demás, y le pide que mire el brillo del bronce por las salas,"
+   ],
+   "verso": "χρυσοῦ τʼ ἠλέκτρου τε καὶ ἀργύρου ἠδʼ ἐλέφαντος.",
+   "traduccion": "«y del oro, del ámbar, de la plata y del marfil.»",
+   "despues": [
+    "Así debe de ser por dentro la casa de Zeus, le dice. Aquí ḗlektron es, probablemente, el ámbar, uno de los lujos del palacio. Plutarco explica que el ámbar, frotado, atrae las cosas más ligeras. En 1600, el inglés William Gilbert usó en su latín científico la palabra electricus, «ambarino», y de ahí vienen eléctrico y nuestra electricidad."
+   ],
+   "dato": "Electricidad viene de eléctrico, y éste del latín electricus, «ambarino»: de ἤλεκτρον, el ámbar, que frotado atrae las cosas ligeras. Ἤλεκτρον era también una aleación de oro y plata. Aquí, en la Odisea, brilla en el palacio de Menelao, entre el oro, la plata y el marfil.",
+   "dato_it": "Elettricità ed elettrico vengono dal latino scientifico di William Gilbert (1600), electricus, da electrum: ἤλεκτρον, l'ambra, che strofinata attira i corpi leggeri. Ἤλεκτρον era anche una lega d'oro e d'argento. Qui, nell'Odissea, brilla nella reggia di Menelao, tra l'oro, l'argento e l'avorio.",
+   "castellano": "electricidad"
+  },
+  "eremos": {
+   "antes": [
+    "Una ermita suele estar en despoblado. Su nombre lo recuerda: viene del desierto.",
+    "Érēmos es la palabra del día de Carmina: «solitario, desierto».",
+    "En el Evangelio de Marcos, Juan bautiza en el desierto, y en el río Jordán bautiza también a Jesús. Al salir del agua, una voz del cielo lo llama «mi hijo amado». Y entonces:"
+   ],
+   "verso": "Καὶ εὐθὺς τὸ πνεῦμα αὐτὸν ἐκβάλλει εἰς τὴν ἔρημον.",
+   "traduccion": "«Y en seguida el Espíritu lo empuja al desierto.»",
+   "despues": [
+    "Allí pasa cuarenta días, tentado por Satanás, entre las fieras. Aquí érēmos es el desierto: el lugar donde no vive nadie. El que se retiraba a vivir en un lugar así era un erēmítēs, un eremita; y la capilla en despoblado tomó su nombre: la ermita. Del mismo érēmos, por el latín, viene nuestro yermo."
+   ],
+   "dato": "Ermita viene del latín eremīta, «ermitaño», y éste del griego ἐρημίτης, el que vive en soledad, de la familia de ἔρημος, «solitario, desierto». De ἔρημος, también por el latín, viene yermo. Aquí, en el Evangelio de Marcos, el Espíritu empuja a Jesús «al desierto».",
+   "dato_it": "Eremo viene dal latino erēmus, e questo da ἔρημος, «solitario, deserto»: il luogo appartato dove ci si ritira a vita religiosa. Lo spagnolo ermita («cappella in luogo isolato») viene invece da eremīta, in greco ἐρημίτης. Qui, nel Vangelo di Marco, lo Spirito spinge Gesù «nel deserto».",
+   "castellano": "ermita"
+  },
+  "kybernetes": {
+   "antes": [
+    "Gobernar un país y llevar el timón de un barco eran, en griego, la misma palabra.",
+    "Kybernḗtēs es la palabra del día de Carmina: «timonel». Viene de kybernân, «llevar el timón».",
+    "En Edipo rey, de Sófocles, Edipo, rey de Tebas, se angustia con cada cosa terrible que oye. Yocasta, su mujer, no consigue calmarlo con consejos, y va a pedirle a Apolo una salida. Edipo está aterrado, y todos tienen miedo,"
+   ],
+   "verso": "κεῖνον βλέποντες ὡς κυβερνήτην νεώς.",
+   "traduccion": "«viéndolo a él como al timonel de la nave.»",
+   "despues": [
+    "Aquí kybernḗtēs es el timonel, y Edipo lo es de su ciudad: si el que lleva el timón se asusta, se asustan todos los de a bordo. Del verbo kybernân salió el latín gubernāre, y de ahí nuestro gobernar; del arte del timonel, la kybernētikḗ, por el francés y el inglés, la cibernética."
+   ],
+   "dato": "Gobernar viene del latín gubernāre, y éste de κυβερνᾶν, «llevar el timón»: el κυβερνήτης era el timonel. De la misma familia, a través del francés y el inglés, viene cibernética. Aquí, en Edipo rey, Yocasta ve aterrado a Edipo y lo compara con «el timonel de la nave».",
+   "dato_it": "Governare viene dal latino gubernāre, e questo da κυβερνᾶν, «reggere il timone»: il κυβερνήτης era il timoniere. Qui, nell'Edipo re, Giocasta vede Edipo atterrito e lo paragona al «timoniere della nave».",
+   "castellano": "gobernar"
+  },
+  "kolpos": {
+   "antes": [
+    "Seno es el pecho, y seno es también un golfo del mar. En griego pasaba lo mismo.",
+    "Kólpos es la palabra del día de Carmina: el seno, el regazo, el pliegue del vestido, y también el golfo.",
+    "En Los persas, de Esquilo, un mensajero le cuenta a la reina Atosa, madre de Jerjes, la derrota en Salamina, y luego la huida por tierra: muchos mueren de sed en Beocia, y los que quedan, sin aliento, cruzan a la Fócide"
+   ],
+   "verso": "καὶ Δωρίδ᾽ αἶαν, Μηλιᾶ τε κόλπον, οὗ",
+   "traduccion": "«y a la tierra dórica, y al golfo Malíaco, donde»",
+   "despues": [
+    "el río Esperqueo riega la llanura. Aquí kólpos es el golfo: el mar que entra en la tierra y la abraza como un regazo. Por el latín vulgar colphus llegó a nuestro golfo; y nuestro seno, del latín sinus, sigue juntando los dos sentidos: el pecho y el golfo."
+   ],
+   "dato": "Golfo viene, por el latín vulgar colphus, de κόλπος, que era el seno: el pecho, el regazo, el pliegue del vestido, y también un golfo del mar. En castellano, seno tiene los dos sentidos. Aquí, en Los persas de Esquilo, el ejército vencido huye por el golfo Malíaco.",
+   "dato_it": "Golfo viene da κόλπος, che era il seno: il petto, il grembo, la piega della veste, e anche un golfo del mare. Anche in italiano seno è insieme petto e insenatura. Qui, nei Persiani di Eschilo, l'esercito sconfitto fugge lungo il golfo Maliaco.",
+   "castellano": "golfo"
+  },
+  "entheos": {
+   "antes": [
+    "Hoy el entusiasmo es alegría y empuje. En griego era tener un dios dentro.",
+    "Éntheos es la palabra del día de Carmina: «lleno del dios», de en, «en», y theós, «dios».",
+    "En el Hipólito de Eurípides, las mujeres de Trecén que forman el coro han oído que la reina, Fedra, lleva tres días en cama sin comer, queriendo morir sin decir por qué. Se preguntan qué le pasa:"
+   ],
+   "verso": "— ἦ σὺ γ’ ἔνθεος, ὦ κούρα,",
+   "traduccion": "«¿Es que estás poseída por un dios, muchacha,»",
+   "despues": [
+    "por Pan, por Hécate, por los venerables Coribantes o por la Madre de los montes? Aquí éntheos es poseída: con un dios dentro que la gobierna. El coro acierta a medias: es Afrodita, que la ha enamorado de su hijastro, Hipólito. De éntheos salió enthousiasmós, la posesión divina, y de ahí nuestro entusiasmo, que ya no necesita al dios."
+   ],
+   "dato": "Entusiasmo viene, por el latín moderno enthusiasmus, de ἐνθουσιασμός, la posesión divina, de ἐνθουσιάζω, «estar poseído por el dios», y éste de ἔνθεος, «con el dios dentro» (ἐν, «en», y θεός, «dios»). Aquí, en el Hipólito de Eurípides, el coro se pregunta si Fedra está poseída por un dios.",
+   "dato_it": "Entusiasmo viene da ἐνθουσιασμός, la possessione divina, da ἐνθουσιάζω, «essere posseduto dal dio», e questo da ἔνθεος, «con il dio dentro» (ἐν, «in», e θεός, «dio»). Qui, nell'Ippolito di Euripide, il coro si chiede se Fedra sia posseduta da un dio.",
+   "castellano": "entusiasmo"
+  },
+  "obeliskos": {
+   "antes": [
+    "Un obelisco es un pilar de piedra altísimo. Su nombre griego quiere decir «asadorcito».",
+    "Obelískos es la palabra del día de Carmina: diminutivo de obelós, «asador».",
+    "En Las nubes, de Aristófanes, Estrepsíades, ahogado de deudas, llama a la puerta del Pensadero de Sócrates. Un discípulo le cuenta prodigios del maestro: anoche no tenían cena, y Sócrates esparció ceniza fina sobre la mesa,"
+   ],
+   "verso": "κάμψας ὀβελίσκον εἶτα διαβήτην λαβὼν",
+   "traduccion": "«dobló un asadorcito, luego, tomándolo por compás,»",
+   "despues": [
+    "le birló un manto a la palestra. Aquí obelískos es un asador de cocina, doblado para hacer de compás. Heródoto llamaba a los obeliscos de Egipto «asadores de piedra», y Diodoro cuenta que a uno así, en Babilonia, algunos lo llamaban obelískos por su forma. Del diminutivo, dicho con ironía, por el latín obeliscus, viene nuestro obelisco."
+   ],
+   "dato": "Obelisco viene de ὀβελίσκος, «asadorcito», diminutivo de ὀβελός, «asador». Llamar así a un pilar de piedra era una ironía; Heródoto ya llama a los de Egipto «asadores de piedra». Aquí, en Las nubes de Aristófanes, es un asador de cocina: Sócrates dobla uno y lo usa de compás.",
+   "dato_it": "Obelisco viene da ὀβελίσκος, «piccolo spiedo», diminutivo di ὀβελός, «spiedo». Chiamare così un pilastro di pietra era un'ironia; già Erodoto chiama quelli d'Egitto «spiedi di pietra». Qui, nelle Nuvole di Aristofane, è uno spiedo da cucina: Socrate ne piega uno e lo usa come compasso.",
+   "castellano": "obelisco"
+  },
+  "barbaros": {
+   "antes": [
+    "Para los griegos, bárbaro no era el cruel: era el que no hablaba griego.",
+    "Bárbaros es la palabra del día de Carmina: «extranjero, no griego».",
+    "En el Áyax de Sófocles, Teucro quiere enterrar a su hermano Áyax, y Agamenón quiere impedírselo. Para humillarlo, le recuerda que es hijo de una cautiva, y le dice que traiga a un hombre libre que hable por él, porque a él no lo entiende:"
+   ],
+   "verso": "τὴν βάρβαρον γὰρ γλῶσσαν οὐκ ἐπαΐω.",
+   "traduccion": "«Pues la lengua bárbara no la entiendo.»",
+   "despues": [
+    "Teucro es griego, hijo de Telamón; pero su madre era hija de Laomedonte, el rey de Troya. Aquí bárbaros es extranjero, y es un insulto. El origen de la palabra se discute: ya Estrabón pensaba que imitaba el habla torpe y áspera de los extranjeros. Por el latín barbărus llegó a nuestro bárbaro."
+   ],
+   "dato": "Bárbaro viene, por el latín barbărus, de βάρβαρος, el que no era griego. Su origen se discute: ya Estrabón creía que imitaba el habla torpe y áspera de los extranjeros, y el DLE la da por onomatopeya. Aquí, en el Áyax de Sófocles, Agamenón insulta a Teucro, hijo de una cautiva: «la lengua bárbara no la entiendo».",
+   "dato_it": "Barbaro viene dal latino barbărus, e questo da βάρβαρος, chi non era greco. L'origine è discussa: già Strabone pensava che imitasse il parlare stentato e aspro degli stranieri. Qui, nell'Aiace di Sofocle, Agamennone insulta Teucro, figlio di una prigioniera: «la lingua barbara non la capisco».",
+   "castellano": "bárbaro"
+  },
+  "ephemeros": {
+   "antes": [
+    "Algo efímero dura poco. En griego, un solo día.",
+    "Ephḗmeros es la palabra del día de Carmina. Viene de epí, «sobre», y hēméra, «día»: «de un día».",
+    "En el Prometeo encadenado de Esquilo, Prometeo está clavado a una roca por orden de Zeus. Las hijas de Océano, que forman el coro, le preguntan qué hizo. Prometeo les cuenta que quitó a los mortales la facultad de prever su muerte, que puso en ellos esperanzas ciegas y que, además, les dio el fuego. Ellas se asombran:"
+   ],
+   "verso": "καὶ νῦν φλογωπὸν πῦρ ἔχουσ᾽ ἐφήμεροι;",
+   "traduccion": "«¿Y ahora los seres de un día tienen el fuego llameante?»",
+   "despues": [
+    "Aquí ephḗmeros son los hombres: criaturas de un día, como los llamaban Píndaro y el propio Esquilo. Con ese fuego aprenderán muchas artes, y por todo esto castiga Zeus a Prometeo. De ephḗmeros, «de un día», viene nuestro efímero."
+   ],
+   "dato": "Efímero viene de ἐφήμερος, «de un día» (ἐπί y ἡμέρα, «día»). Píndaro y Esquilo llamaban así a los hombres: criaturas de un día. Aquí, en el Prometeo encadenado, el coro se asombra de que los efímeros tengan ya el fuego.",
+   "dato_it": "Effimero viene dal latino tardo ephemĕrus, e questo da ἐφήμερος, «di un giorno» (ἐπί e ἡμέρα, «giorno»). Pindaro ed Eschilo chiamavano così gli uomini: creature di un giorno. Qui, nel Prometeo incatenato, il coro si stupisce che gli effimeri abbiano ormai il fuoco.",
+   "castellano": "efímero"
+  },
+  "paradeisos": {
+   "antes": [
+    "Para nosotros, el paraíso es el cielo. La palabra empezó siendo un jardín con valla.",
+    "Parádeisos es la palabra del día de Carmina. Es una palabra irania: así se llamaban los parques cercados de los reyes persas, y Jenofonte la trajo al griego. Después se llamó así al jardín del Edén.",
+    "En el Evangelio de Lucas, Jesús está crucificado entre dos malhechores. Uno se burla de él: si eres el Cristo, sálvate y sálvanos. El otro lo reprende, dice que ellos sufren lo que merecen y éste no ha hecho nada malo, y le pide: «Jesús, acuérdate de mí cuando llegues a tu reino». Jesús le contesta:"
+   ],
+   "verso": "καὶ εἶπεν αὐτῷ Ἀμήν σοι λέγω, σήμερον μετʼ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ.",
+   "traduccion": "«Y le dijo: En verdad te digo, hoy estarás conmigo en el paraíso.»",
+   "despues": [
+    "Aquí parádeisos ya no es el parque de un rey: es el lugar donde Jesús le promete a ese hombre que estará con él ese mismo día. Pasó al latín como paradisus, y de ahí nuestro paraíso, que es también el cielo."
+   ],
+   "dato": "Paraíso viene de παράδεισος, una palabra irania: el parque cercado de los reyes persas, que Jenofonte trajo al griego. Después se llamó así al jardín del Edén. Aquí, en Lucas, Jesús en la cruz se lo promete a uno de los malhechores: «hoy estarás conmigo en el paraíso».",
+   "dato_it": "Paradiso viene da παράδεισος, una parola iranica: il parco recintato dei re persiani, che Senofonte introdusse nel greco. Poi fu chiamato così il giardino dell'Eden. Qui, in Luca, Gesù sulla croce lo promette a uno dei malfattori: «oggi sarai con me in paradiso».",
+   "castellano": "paraíso"
+  },
+  "talanton": {
+   "antes": [
+    "Tener talento es tener capacidad. En griego, el tálanton era una balanza.",
+    "Tálanton es la palabra del día de Carmina: primero la balanza; después, lo que se pesaba en ella, un peso fijo y una suma de dinero.",
+    "En el libro octavo de la Ilíada, troyanos y aqueos chocan y se matan desde la mañana, y la tierra corre de sangre. Cuando el sol llega a lo más alto del cielo, Zeus, el padre de los dioses, saca su balanza:"
+   ],
+   "verso": "καὶ τότε δὴ χρύσεια πατὴρ ἐτίταινε τάλαντα·",
+   "traduccion": "«Y entonces el padre desplegó la balanza de oro.»",
+   "despues": [
+    "Pone en ella dos destinos de muerte, el de los troyanos y el de los aqueos, la alza sujetándola por el medio, y el platillo del día fatal de los aqueos se hunde. Aquí tálanta, en plural, son los dos platillos de la balanza. Del peso y la moneda vino el latín talentum. En la parábola de Mateo, un señor reparte talentos a sus siervos «a cada uno según su capacidad»; los Padres de la Iglesia vieron en esos talentos dones como la inteligencia y el ingenio, y de ahí nuestro talento."
+   ],
+   "dato": "Talento viene de τάλαντον, la balanza, y luego lo que se pesaba en ella: un peso fijo y una suma de dinero. El talento como capacidad viene de la parábola de los talentos de Mateo, tal como la explicaron los Padres de la Iglesia. Aquí, en la Ilíada, Zeus despliega su balanza de oro.",
+   "dato_it": "Talento viene da τάλαντον, la bilancia, e poi ciò che vi si pesava: un peso fisso e una somma di denaro. Il talento come capacità viene dalla parabola dei talenti di Matteo, così come la spiegarono i Padri della Chiesa. Qui, nell'Iliade, Zeus dispiega la sua bilancia d'oro.",
+   "castellano": "talento"
+  },
+  "asylos": {
+   "antes": [
+    "Pedir asilo es pedir un lugar donde nadie pueda ponerte la mano encima. Eso dice la palabra griega.",
+    "Ásylos es la palabra del día de Carmina. Viene de a-, «sin», y de sylân, «despojar, saquear»: lo inviolable, lo que nadie puede saquear.",
+    "En la Medea de Eurípides, Creonte, rey de Corinto, destierra a Medea, pero le concede un día más. Ella decide matar ese mismo día a Creonte, a su hija y a Jasón, que la ha dejado para casarse con la princesa. Y piensa en lo que vendrá después:"
+   ],
+   "verso": "τίς γῆν ἄσυλον καὶ δόμους ἐχεγγύους",
+   "traduccion": "«¿Quién, ofreciéndome una tierra de asilo y una casa segura,»",
+   "despues": [
+    "me acogerá como huésped y me pondrá a salvo? «No hay nadie», se contesta. Aquí ásylos es la tierra donde nadie podrá prenderla. Más adelante se la ofrece Egeo, rey de Atenas: si llega a su casa, se quedará allí ásylos, y él no la entregará a nadie. De ásylon, «sitio inviolable», viene, por el latín, nuestro asilo."
+   ],
+   "dato": "Asilo viene de ἄσυλον, «sitio inviolable»: de ἀ-, «sin», y συλᾶν, «despojar, saquear». Ἄσυλος era lo que estaba a salvo de la violencia, lo inviolable, y se decía de quien buscaba protección. Aquí, en Eurípides, Medea se pregunta quién le dará una tierra de asilo.",
+   "dato_it": "Asilo viene da ἄσυλον, «luogo inviolabile»: da ἀ-, «senza», e συλᾶν, «spogliare, saccheggiare». Ἄσυλος era ciò che stava al riparo dalla violenza, l'inviolabile, e si diceva di chi cercava protezione. Qui, in Euripide, Medea si chiede chi le darà una terra d'asilo.",
+   "castellano": "asilo"
+  },
+  "problema": {
+   "antes": [
+    "Un problema es algo que se nos pone delante. En griego, lo que se ponía delante podía ser un escudo.",
+    "Próblēma es la palabra del día de Carmina. Viene de probállein, «echar delante».",
+    "En Los siete contra Tebas, de Esquilo, un explorador le describe a Eteocles, uno por uno, a los guerreros que atacan las puertas de la ciudad. El quinto es Partenopeo, de Arcadia: un muchacho al que apenas le asoma la barba, de mirada feroz, que no llega a la puerta sin jactarse. Lleva la deshonra de la ciudad sobre el bronce:"
+   ],
+   "verso": "σάκει, κυκλωτῷ σώματος προβλήματι,",
+   "traduccion": "«… en su escudo, redonda defensa de su cuerpo,»",
+   "despues": [
+    "la Esfinge que come carne cruda, sujeta con remaches. Aquí próblēma es lo que el guerrero pone delante de su cuerpo. Después fue también lo que se pone delante de alguien para que lo resuelva, una cuestión; Platón lo usa para los problemas de geometría. Por el latín problēma llegó a nuestro problema."
+   ],
+   "dato": "Problema viene de πρόβλημα, de προβάλλειν, «echar delante»: lo que se pone delante, una defensa, un escudo; y también lo que se propone, una cuestión. Aquí, en Esquilo, es el escudo redondo de Partenopeo, «defensa de su cuerpo».",
+   "dato_it": "Problema viene da πρόβλημα, da προβάλλειν, «gettare davanti»: ciò che si mette davanti, una difesa, uno scudo; e anche ciò che si propone, una questione. Qui, in Eschilo, è lo scudo rotondo di Partenopeo, «difesa del suo corpo».",
+   "castellano": "problema"
+  },
+  "kathedra": {
+   "antes": [
+    "Una cátedra es el puesto de un profesor. Y la cadera, aunque no lo parezca, es la misma palabra.",
+    "Kathédra es la palabra del día de Carmina: «asiento».",
+    "En el Evangelio de Mateo, Jesús acaba de dejar sin respuesta a los fariseos, y desde ese día nadie se atreve a preguntarle más. Entonces habla a la gente y a sus discípulos:"
+   ],
+   "verso": "Ἐπὶ τῆς Μωυσέως καθέδρας ἐκάθισαν οἱ γραμματεῖς καὶ οἱ Φαρισαῖοι.",
+   "traduccion": "«En la cátedra de Moisés se sentaron los escribas y los fariseos.»",
+   "despues": [
+    "Y sigue: haced y guardad todo lo que os digan, pero no hagáis lo que ellos hacen, porque dicen y no hacen. Aquí kathédra es el asiento de quien enseña en nombre de Moisés: por eso Jesús manda hacer lo que digan, aunque no lo que hagan. Del latín cathedra viene nuestra cátedra, el asiento del maestro. Y como la palabra quería decir también «trasero», por el latín vulgar salió de ella la cadera."
+   ],
+   "dato": "Cátedra viene de καθέδρα, «asiento», de κατά y ἕδρα. Por el latín vulgar dio también cadera, porque la palabra quería decir además «trasero». Aquí, en Mateo, es el asiento desde el que se enseña: «en la cátedra de Moisés se sentaron los escribas y los fariseos».",
+   "dato_it": "Cattedra viene da καθέδρα, «sedile», da κατά e ἕδρα. Lo spagnolo cadera, «anca», viene dalla stessa parola attraverso il latino volgare, perché indicava anche il sedere. Qui, in Matteo, è il seggio da cui si insegna: «sulla cattedra di Mosè si sono seduti gli scribi e i farisei».",
+   "castellano": "cátedra"
+  },
+  "mathema": {
+   "antes": [
+    "La palabra matemáticas viene de una griega que quería decir, sencillamente, lo que se aprende.",
+    "Máthēma es la palabra del día de Carmina. Viene de manthánein, «aprender».",
+    "En Las aves de Aristófanes, dos atenienses han llegado al país de los pájaros, y los pájaros se lanzan a despedazarlos: los hombres son sus enemigos de siempre. La abubilla los defiende: son parientes de su mujer, y vienen a enseñarles algo útil. Los sabios, dice, aprenden mucho de los enemigos. No fue de los amigos, sino de los enemigos, de quienes las ciudades aprendieron a levantar murallas altas y a tener naves de guerra;"
+   ],
+   "verso": "τὸ δὲ μάθημα τοῦτο σῴζει παῖδας οἶκον χρήματα.",
+   "traduccion": "«y esta lección salva hijos, casa y bienes.»",
+   "despues": [
+    "Aquí máthēma es una lección: lo aprendido. Más tarde, en plural, fueron los conocimientos, las ciencias, y sobre todo las matemáticas; de mathēmatiká, por el latín, vienen nuestras matemáticas."
+   ],
+   "dato": "Matemáticas viene de τὰ μαθηματικά, y éste de μάθημα, «lo que se aprende», de μανθάνειν, «aprender». Primero fue cualquier lección; ya en Platón, sobre todo las ciencias matemáticas. Aquí, en Aristófanes, la lección es que también de los enemigos se aprende.",
+   "dato_it": "Matematica viene da τὰ μαθηματικά, e questo da μάθημα, «ciò che si impara», da μανθάνειν, «imparare». Prima fu qualunque lezione; già in Platone, soprattutto le scienze matematiche. Qui, in Aristofane, la lezione è che anche dai nemici si impara.",
+   "castellano": "matemáticas"
+  },
+  "tyrannos": {
+   "antes": [
+    "Hoy un tirano es un gobernante cruel. En griego, al principio, no tenía por qué serlo.",
+    "Týrannos es la palabra del día de Carmina: el que manda solo, sin ley ni constitución que lo limiten. El nombre miraba a cómo se había llegado al poder, no a cómo se usaba: llamaron tirano incluso al templado Pisístrato.",
+    "En Edipo rey, de Sófocles, Edipo empieza a temer que fue él quien mató al rey Layo, y Yocasta, para calmarlo, dice que no hay que hacer caso de los oráculos. Cuando se van, el coro pide que el destino le conceda guardar la pureza en palabras y en obras, y canta:"
+   ],
+   "verso": "ὕβρις φυτεύει τύραννον·",
+   "traduccion": "«La soberbia engendra al tirano.»",
+   "despues": [
+    "Y sigue: la soberbia, harta de lo que no le conviene, sube a lo más alto y se despeña. Aquí týrannos ya es nuestro tirano: el que se ha creído por encima de todo. Pasó al latín como tyrannus, y de ahí nuestro tirano."
+   ],
+   "dato": "Tirano viene de τύραννος, el soberano absoluto, no sujeto a ley ni constitución. El nombre miraba a cómo se había llegado al poder, no a cómo se ejercía: se le dio al templado Pisístrato. Pronto fue un reproche, y aquí, en Sófocles, ya es nuestro tirano: «la soberbia engendra al tirano».",
+   "dato_it": "Tiranno viene da τύραννος, il sovrano assoluto, non soggetto a legge né costituzione. Il nome guardava a come si era preso il potere, non a come lo si esercitava: fu dato al mite Pisistrato. Presto divenne un rimprovero, e qui, in Sofocle, è già il nostro tiranno: «la tracotanza genera il tiranno».",
+   "castellano": "tirano"
+  },
+  "biblion": {
+   "antes": [
+    "Una biblioteca es, si se mira la palabra, una caja de libros.",
+    "Biblíon es la palabra del día de Carmina: el rollo escrito, el libro. Es diminutivo de bíblos, la corteza del papiro en la que se escribía.",
+    "En el Filebo de Platón, Sócrates le explica a Protarco cómo nos formamos una opinión. Uno ve de lejos algo junto a una roca, bajo un árbol, y se pregunta qué es; se contesta que es un hombre, o, si se equivoca, una estatua de unos pastores. Si está solo, se lo sigue diciendo por dentro. Y Sócrates propone una imagen:"
+   ],
+   "verso": "δοκεῖ μοι τότε ἡμῶν ἡ ψυχὴ βιβλίῳ τινὶ προσεοικέναι.",
+   "traduccion": "«Me parece que entonces nuestra alma se asemeja a un libro.»",
+   "despues": [
+    "La memoria, con las sensaciones, escribe en el alma como un escribano: si escribe lo verdadero, tenemos opiniones verdaderas; si escribe lo falso, falsas. Aquí biblíon es un libro en el que se escribe. Con thḗkē, «caja», formó bibliothḗkē, y de ahí nuestra biblioteca; su plural, biblía, «los libros», es la Biblia."
+   ],
+   "dato": "Biblioteca viene de βιβλιοθήκη: βιβλίον, «rollo escrito, libro», y θήκη, «caja». Βιβλίον es diminutivo de βίβλος, la corteza del papiro, y su plural, τὰ βιβλία, «los libros», es nuestra Biblia. Aquí, en Platón, Sócrates dice que el alma se parece a un libro.",
+   "dato_it": "Biblioteca viene da βιβλιοθήκη: βιβλίον, «rotolo scritto, libro», e θήκη, «custodia». Βιβλίον è diminutivo di βίβλος, la corteccia del papiro, e il suo plurale, τὰ βιβλία, «i libri», è la nostra Bibbia. Qui, in Platone, Socrate dice che l'anima somiglia a un libro.",
+   "castellano": "biblioteca"
+  },
+  "kithara": {
+   "antes": [
+    "Guitarra y cítara son la misma palabra griega, llegada hasta nosotros por dos caminos.",
+    "Kithára es la palabra del día de Carmina: la cítara, una especie de lira.",
+    "En la Antología Palatina hay un epitafio para Telefanes, un flautista. Antes de nombrarlo, el poema repasa a los mejores en cada arte: Néstor, por la sabiduría de su lengua; el divino Homero, por sus versos. Y empieza por Orfeo:"
+   ],
+   "verso": "Ὀρφεὺς μὲν κιθάρᾳ πλεῖστον γέρας εἵλετο θνητῶν,",
+   "traduccion": "«Orfeo, con la cítara, se llevó el mayor honor entre los mortales,»",
+   "despues": [
+    "y Telefanes, cuya tumba es ésta, con sus flautas. Aquí kithára es el instrumento de cuerda de Orfeo, el que le dio su fama. El latín la tomó como cithara, y de ahí nuestra cítara; el árabe, a través del arameo, como qīṯārah, y de ahí nuestra guitarra."
+   ],
+   "dato": "Guitarra viene de κιθάρα, la cítara griega, una especie de lira, que pasó al arameo y de ahí al árabe; del árabe la tomamos nosotros. Por el latín cithara, la misma palabra nos dio también cítara. Aquí, en un epitafio de la Antología Palatina, Orfeo se lleva con la cítara el mayor honor entre los mortales.",
+   "dato_it": "Chitarra e cetra vengono da κιθάρα, la cetra greca, una specie di lira. Lo spagnolo guitarra, invece, è passato per l'arabo. Qui, in un epitaffio dell'Antologia Palatina, Orfeo ottiene con la cetra il più grande onore tra i mortali.",
+   "castellano": "guitarra"
+  },
+  "labyrinthos": {
+   "antes": [
+    "Un laberinto es un lugar del que cuesta salir. Los griegos contaban que de uno, en Creta, Teseo salió con vida.",
+    "Labýrinthos es la palabra del día de Carmina. De dónde viene, no se sabe con certeza.",
+    "En su himno a la isla de Delos, Calímaco cuenta que Teseo y los jóvenes que lo acompañaban se detuvieron allí al volver de Creta. Habían escapado del bramido feroz y del hijo salvaje"
+   ],
+   "verso": "Πασιφάης καὶ γναμπτὸν ἕδος σκολιοῦ λαβυρίνθου,",
+   "traduccion": "«de Pasífae, y de la morada curva del retorcido laberinto,»",
+   "despues": [
+    "y alrededor del altar de la isla, al son de la cítara, bailaron en corro, con Teseo al frente del coro. Aquí labýrinthos es la morada del Minotauro, el hijo de Pasífae: un edificio de pasillos que se tuercen. El latín lo tomó como labyrinthus, y de ahí nuestro laberinto."
+   ],
+   "dato": "Laberinto viene, por el latín labyrinthus, de λαβύρινθος, un edificio de pasillos tortuosos; de dónde sale la palabra griega no se sabe con certeza. Aquí, en Calímaco, Teseo y los jóvenes bailan en Delos, después de escapar del hijo de Pasífae y del «retorcido laberinto».",
+   "dato_it": "Labirinto viene, attraverso il latino labyrinthus, da λαβύρινθος, un edificio di corridoi tortuosi; da dove venga la parola greca non si sa con certezza. Qui, in Callimaco, Teseo e i giovani danzano a Delo, dopo essere sfuggiti al figlio di Pasifae e al «tortuoso labirinto».",
+   "castellano": "laberinto"
+  },
+  "mechane": {
+   "antes": [
+    "Una máquina es un aparato. En griego, la palabra era también el ingenio que lo inventa, y hasta la astucia.",
+    "Mēchanḗ es la palabra del día de Carmina: artificio, ingenio, recurso.",
+    "En la Teogonía, Hesíodo cuenta el nacimiento de los Cíclopes, hijos de la Tierra y del Cielo. Le dieron a Zeus el trueno y le fabricaron el rayo; tenían un solo ojo, redondo, en mitad de la frente, y de ahí su nombre. Y dice de ellos:"
+   ],
+   "verso": "ἰσχὺς δʼ ἠδὲ βίη καὶ μηχαναὶ ἦσαν ἐπʼ ἔργοις.",
+   "traduccion": "«Había fuerza, vigor e ingenio en sus obras.»",
+   "despues": [
+    "Aquí mēchanaí son los ingenios, las artes con que los Cíclopes hacían su trabajo. En dórico, la palabra era machaná: de ahí el latín machina y nuestra máquina. Y en el teatro griego, la mēchanḗ era la grúa que hacía aparecer a los dioses en el aire: el deus ex machina."
+   ],
+   "dato": "Máquina viene, por el latín machina, de μαχανά, la forma dórica de μηχανή: cualquier artificio, ingenio o recurso. De la misma familia, por μηχανικός, viene mecánica. Aquí, en Hesíodo, los Cíclopes, que fabricaron el rayo de Zeus, tenían «fuerza, vigor e ingenio» en sus obras.",
+   "dato_it": "Macchina viene dal latino machina, e questo dal greco dorico μαχανά, attico μηχανή: qualsiasi congegno, espediente o ingegno. Dalla stessa famiglia, attraverso μηχανικός, viene meccanica. Qui, in Esiodo, i Ciclopi, che fabbricarono il fulmine di Zeus, avevano «forza, vigore e ingegno» nelle loro opere.",
+   "castellano": "máquina"
+  },
+  "narke": {
+   "antes": [
+    "Un narcótico adormece. La palabra griega de la que viene nombraba también a un pez.",
+    "Nárkē es la palabra del día de Carmina: el entumecimiento, y también el torpedo, la raya eléctrica.",
+    "En el Menón de Platón, Menón le dice a Sócrates que se parece al torpedo: deja entumecido a quien se le acerca, y él ya no sabe qué contestar. Más tarde, Sócrates interroga a un esclavo de Menón sobre un problema de geometría. El muchacho creía saber la respuesta y descubre que no la sabe. Entonces Sócrates pregunta:"
+   ],
+   "verso": "ἀπορεῖν οὖν αὐτὸν ποιήσαντες καὶ ναρκᾶν ὥσπερ ἡ νάρκη, μῶν τι ἐβλάψαμεν;",
+   "traduccion": "«Al dejarlo perplejo y entumecido, como hace el torpedo, ¿acaso le hemos hecho algún daño?»",
+   "despues": [
+    "Menón contesta que no. Aquí nárkē es el pez que paraliza, y el entumecimiento es el de quien se queda sin respuesta. De nárkē salió narkōtikós, «adormecedor», y de ahí, por el francés, nuestro narcótico."
+   ],
+   "dato": "Narcótico viene, por el francés narcotique, de ναρκωτικός, «adormecedor», y éste de νάρκη, el entumecimiento. Νάρκη era también el torpedo, la raya eléctrica, que entumece a quien la toca. Aquí, en el Menón de Platón, Sócrates ha dejado a un esclavo perplejo y entumecido «como el torpedo».",
+   "dato_it": "Narcotico viene da ναρκωτικός, «che fa intorpidire», e in fondo da νάρκη, il torpore. Νάρκη era anche la torpedine, il pesce che intorpidisce chi lo tocca. Qui, nel Menone di Platone, Socrate ha lasciato uno schiavo perplesso e intorpidito «come la torpedine».",
+   "castellano": "narcótico"
+  },
+  "kleros": {
+   "antes": [
+    "El clero es el conjunto de los clérigos, los que han recibido las órdenes sagradas. En griego, klḗros era la suerte: la china que se echaba para decidir algo.",
+    "Klḗros es la palabra del día de Carmina: «suerte», y luego «lo que toca en suerte».",
+    "En los Hechos de los Apóstoles, Pedro recuerda a los hermanos reunidos que Judas, que había obtenido su parte en este ministerio, ha muerto, y que hay que elegir a otro. Proponen a dos, José Barsabás y Matías, y piden al Señor que muestre a cuál ha elegido para el puesto que dejó Judas. Entonces lo echan a suertes:"
+   ],
+   "verso": "καὶ ἔδωκαν κλήρους αὐτοῖς, καὶ ἔπεσεν ὁ κλῆρος ἐπὶ Μαθθίαν, καὶ συνκατεψηφίσθη μετὰ τῶν ἕνδεκα ἀποστόλων.",
+   "traduccion": "«Y les echaron suertes, y la suerte cayó sobre Matías, y fue contado junto con los once apóstoles.»",
+   "despues": [
+    "Aquí klḗros es la suerte que se echa. Unos versículos antes, Pedro llamaba también klḗros a la parte de Judas en el ministerio: lo que le había tocado. Con el tiempo, en la Iglesia, klḗros nombró a los ministros del culto, frente a los laicos. Pasó al latín, clerus, y de ahí nuestro clero."
+   ],
+   "dato": "Clero viene de κλῆρος, la suerte: la china que se echaba a suertes y luego el lote que tocaba. Aquí, en los Hechos de los Apóstoles, se echan suertes para sustituir a Judas, y la suerte cae sobre Matías. De la misma familia, κληρικός, viene clérigo.",
+   "dato_it": "Clero viene da κλῆρος, la sorte: la tessera del sorteggio e poi la porzione assegnata. Qui, negli Atti degli Apostoli, si tira a sorte per sostituire Giuda, e la sorte cade su Mattia.",
+   "castellano": "clero"
+  },
+  "automatos": {
+   "antes": [
+    "Llamamos automático a lo que funciona solo. Homero ya imaginó objetos que se movían por sí mismos.",
+    "Autómatos es la palabra del día de Carmina: «que se mueve por sí mismo».",
+    "En el canto XVIII de la Ilíada, Tetis va a casa de Hefesto, el dios herrero, a pedirle armas para su hijo Aquiles. Lo encuentra sudando junto a los fuelles: está haciendo veinte trípodes, y bajo cada uno pone ruedas de oro"
+   ],
+   "verso": "ὄφρά οἱ αὐτόματοι θεῖον δυσαίατʼ ἀγῶνα",
+   "traduccion": "«para que, por sí solos, entraran en la asamblea de los dioses»",
+   "despues": [
+    "y volvieran después a casa: una maravilla de ver. Aquí autómatos es lo que se mueve solo, sin que nadie lo empuje. De esta palabra viene nuestro automático; y de su plural, por el latín, autómata: un aparato que se mueve por sí mismo, como estos trípodes."
+   ],
+   "dato": "Automático viene de αὐτόματος, «que actúa por sí mismo»: de las personas, que obran por su propia voluntad; de las cosas, que se mueven solas. Aquí, en la Ilíada, son los trípodes de Hefesto, con ruedas de oro para ir solos a la asamblea de los dioses.",
+   "dato_it": "Automatico viene da automato, forma antica di automa, e questo, attraverso il latino automatus, dal greco αὐτόματος, «che si muove da sé»: delle persone, che agiscono di propria volontà; delle cose, che si muovono da sole. Qui, nell'Iliade, sono i tripodi di Efesto, con ruote d'oro per andare da soli all'assemblea degli dèi.",
+   "castellano": "automático"
+  },
+  "apotheke": {
+   "antes": [
+    "Una bodega guarda vino; una botica, medicinas. Las dos palabras son en el fondo la misma, y vienen del griego.",
+    "Apothḗkē es la palabra del día de Carmina. Viene de apotíthēmi, «poner aparte», «guardar».",
+    "En el Deuteronomio, Moisés habla a todo Israel al otro lado del Jordán. Si escucha la voz del Señor y cumple sus mandatos, le llegarán las bendiciones: bendito en la ciudad y en el campo, benditos sus hijos, sus vacas y sus ovejas. Y sigue:"
+   ],
+   "verso": "εὐλογημέναι αἱ ἀποθῆκαί σου καὶ τὰ ἐνκαταλίμματά σου.",
+   "traduccion": "«Benditos tus graneros y tus artesas.»",
+   "despues": [
+    "Aquí apothḗkē es el granero, el sitio donde se guarda la cosecha. El latín la tomó como apotheca, y de ahí nuestra bodega; y del griego bizantino vino botica. Las dos son, como la apothḗkē, un lugar donde se guarda algo."
+   ],
+   "dato": "Bodega viene del latín apotheca, y éste de ἀποθήκη, «depósito, almacén», de ἀποτίθημι, «poner aparte, guardar». Por el griego bizantino, la misma palabra nos dio también botica. Aquí, en el Deuteronomio, Moisés le promete a Israel: «benditos tus graneros».",
+   "dato_it": "Bottega viene dal latino apotheca, e questo da ἀποθήκη, «ripostiglio, magazzino», da ἀποτίθημι, «mettere da parte». Dalla stessa parola greca lo spagnolo ha tratto bodega, la cantina, e botica, la farmacia. Qui, nel Deuteronomio, Mosè promette a Israele: «benedetti i tuoi granai».",
+   "castellano": "bodega"
   }
  }
 }
